@@ -1,7 +1,7 @@
 import { loadFromStorage, saveToStorage } from './storage';
 
 const SETTINGS_KEY = 'slowkaAISettings';
-const defaults = { endpoint: '', accessToken: '', provider: 'auto' };
+const defaults = { endpoint: 'https://slowniczek.kamilgl.workers.dev', accessToken: '', provider: 'auto' };
 export const getAISettings = () => ({ ...defaults, ...(loadFromStorage(SETTINGS_KEY) || {}) });
 
 export function saveAISettings(settings) {
