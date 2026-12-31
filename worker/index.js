@@ -4,6 +4,11 @@ const providers = {
     url: 'https://openrouter.ai/api/v1/chat/completions',
     model: 'openai/gpt-oss-120b:free',
   },
+  free: {
+    key: 'OPENROUTER_API_KEY',
+    url: 'https://openrouter.ai/api/v1/chat/completions',
+    model: 'openrouter/free',
+  },
   groq: {
     key: 'GROQ_API_KEY',
     url: 'https://api.groq.com/openai/v1/chat/completions',
@@ -20,7 +25,7 @@ function validate(body) {
     languages.has(body.language) && levels.has(body.level) &&
     ['word','sentence'].includes(body.type) && ['simple','complex'].includes(body.complexity) &&
     Number.isInteger(body.wordCount) && body.wordCount >= 1 && body.wordCount <= 25 &&
-    ['auto','openrouter','groq'].includes(body.provider) &&
+    ['auto','openrouter','free','groq'].includes(body.provider) &&
     Array.isArray(body.exclude) && body.exclude.length <= 100 &&
     body.exclude.every(v => typeof v === 'string' && v.length <= 500);
 }
@@ -33,23 +38,50 @@ function prompt(body) {
     meaning, 'CEFR level: ' + body.level + '. Sentence complexity: ' + body.complexity + '.',
     'Topic: ' + JSON.stringify(body.description),
     'Avoid repeating these answers: ' + JSON.stringify(body.exclude),
-    'Return only a JSON array with objects containing two nonempty string fields: "hint" and "answer". No Markdown or other text.',
+    'Return only valid JSON in the following shape: {"words":[{"hint":"...","answer":"..."}]}. No Markdown. Use exactly the requested number of pairs.',
   ].join('\n');
 }
 
 function parseWords(content, body) {
-  if (typeof content !== 'string') throw new Error('Invalid response');
-  const cleaned = content.trim().replace(/^\x60\x60\x60(?:json)?\s*/i, '').replace(/\s*\x60\x60\x60$/, '');
-  const raw = JSON.parse(cleaned);
-  if (!Array.isArray(raw) || raw.length !== body.wordCount) throw new Error('Invalid count');
-  const seen = new Set(body.exclude.map(x => x.trim().toLocaleLowerCase()));
-  return raw.map(item => {
-    if (!item || typeof item.hint !== 'string' || typeof item.answer !== 'string') throw new Error('Invalid item');
-    const hint = item.hint.trim(), answer = item.answer.trim(), id = answer.toLocaleLowerCase();
-    if (!hint || !answer || hint.length > 500 || answer.length > 500 || seen.has(id)) throw new Error('Invalid or duplicate item');
+  if (typeof content !== 'string' || !content.trim()) throw new Error('empty');
+  const cleaned = content.trim().replace(/^<think>[\s\S]*?<\/think>/i, '').trim();
+  const start = cleaned.search(/[\[{]/);
+  if (start < 0) throw new Error('format');
+  const end = cleaned.lastIndexOf(cleaned[start] === '[' ? ']' : '}');
+  const raw = JSON.parse(cleaned.slice(start, end + 1));
+  const entries = Array.isArray(raw) ? raw : raw?.words ?? raw?.items ?? raw?.cards;
+  if (!Array.isArray(entries)) throw new Error('format');
+  const seen = new Set(body.exclude.map(x => x.trim().toLowerCase()));
+  const words = [];
+  for (const item of entries) {
+    if (typeof item?.hint !== 'string' || typeof item.answer !== 'string') continue;
+    const hint = item.hint.trim(), answer = item.answer.trim(), id = answer.toLowerCase();
+    if (!hint || !answer || hint.length > 500 || answer.length > 500 || seen.has(id)) continue;
     seen.add(id);
-    return { hint, answer, type: body.type };
-  });
+    words.push({ hint, answer, type: body.type });
+    if (words.length === body.wordCount) break;
+  }
+  return words;
+}
+
+function diagnose(e) {
+  const messages = {
+    400: 'Odrzucone parametry zapytania.',
+    401: 'Sprawdź klucz API dostawcy w Cloudflare.',
+    402: 'Dostawca odrzucił zapytanie z powodu limitu środków.',
+    403: 'Dostawca odmówił dostępu. Sprawdź uprawnienia konta.',
+    404: 'Brak dostępnej trasy do modelu. Sprawdź ustawienia prywatności lub wybierz inny model.',
+    429: 'Limit zapytań lub przeciążenie. Spróbuj później.',
+    502: 'Błąd serwera modelu.',
+    503: 'Brak dostępnego serwera modelu.',
+  };
+  if (e.status) return 'HTTP ' + e.status + ' — ' + (messages[e.status] || 'Błąd usługi AI.');
+  if (e.name === 'TimeoutError' || e.name === 'AbortError') return 'Przekroczono czas oczekiwania na odpowiedź.';
+  if (e.message === 'empty') return 'Model zwrócił pustą odpowiedź.';
+  if (e.message === 'length') return 'Model przerwał odpowiedź po osiągnięciu limitu tokenów.';
+  if (e.message === 'partial') return 'Za mało unikalnych par po uzupełnieniu zestawu.';
+  if (e instanceof SyntaxError || e.message === 'format') return 'Nieprawidłowy format JSON odpowiedzi.';
+  return 'Nie udało się połączyć z dostawcą.';
 }
 
 // Compare digests without an early exit. The access code is independent of provider secrets.
@@ -65,20 +97,21 @@ async function authorized(request, env) {
   return different === 0;
 }
 
-async function generate(name, body, env) {
+async function generate(name, body, env, signal) {
   const p = providers[name];
   const response = await fetch(p.url, {
     method: 'POST',
-    headers: { Authorization: 'Bearer ' + env[p.key], 'Content-Type': 'application/json' },
+    headers: { Authorization: 'Bearer ' + env[p.key].trim(), 'Content-Type': 'application/json' },
     body: JSON.stringify({
       model: p.model,
       messages: [
         { role: 'system', content: 'You are a language tutor. Produce accurate, practical language flashcards in the requested JSON format.' },
         { role: 'user', content: prompt(body) },
       ],
-      max_tokens: 6000,
+      max_tokens: Math.min(6000, 1600 + body.wordCount * 175),
+      ...(name === 'openrouter' ? { reasoning: { effort: 'low' } } : {}),
     }),
-    signal: AbortSignal.timeout(45000),
+    signal,
   });
   if (!response.ok) {
     const err = new Error('Provider failed');
@@ -86,7 +119,15 @@ async function generate(name, body, env) {
     throw err;
   }
   const data = await response.json();
-  return parseWords(data?.choices?.[0]?.message?.content, body);
+  const choice = data?.choices?.[0];
+  const error = data?.error || choice?.error;
+  if (error) {
+    const err = new Error('provider');
+    err.status = Number(error.code) || 502;
+    throw err;
+  }
+  if (choice?.finish_reason === 'length') throw new Error('length');
+  return parseWords(choice?.message?.content, body);
 }
 
 export default {
@@ -115,14 +156,23 @@ export default {
     const candidates = (body.provider === 'auto' ? ['openrouter','groq'] : [body.provider]).filter(p => env[providers[p].key]);
     if (!candidates.length) return json({ error: 'Brak klucza wybranego dostawcy na serwerze.' }, 503);
     let limited = false;
+    const failures = [];
     for (const name of candidates) {
       try {
-        const words = await generate(name, body, env);
+        const signal = AbortSignal.timeout(45000);
+        const words = await generate(name, body, env, signal);
+        if (words.length < body.wordCount) {
+          const missing = { ...body, wordCount: body.wordCount - words.length,
+            exclude: [...body.exclude, ...words.map(w => w.answer)] };
+          words.push(...await generate(name, missing, env, signal));
+        }
+        if (words.length !== body.wordCount) throw new Error('partial');
         return json({ words, provider: name, model: providers[name].model });
       } catch (e) {
         limited ||= e.status === 429;
+        failures.push((name === 'groq' ? 'Groq' : 'OpenRouter') + ' — ' + diagnose(e));
       }
     }
-    return json({ error: limited ? 'Limit darmowego AI lub przeciążenie. Spróbuj później albo wybierz innego dostawcę.' : 'AI nie zwróciło poprawnego pakietu. Spróbuj ponownie lub wybierz mniej pozycji.' }, limited ? 429 : 502);
+    return json({ error: failures.join(' / ') }, limited ? 429 : 502);
   },
 };

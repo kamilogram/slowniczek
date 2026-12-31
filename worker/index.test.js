@@ -44,3 +44,21 @@ test('rejects duplicate or partial AI responses', async t => {
   t.mock.method(globalThis,'fetch',async () => Response.json({choices:[{message:{content:'[{"hint":"kot","answer":"cat"}]'}}]}));
   assert.equal((await worker.fetch(make({...body,provider:'openrouter'}),env)).status,502);
 });
+
+test('fills missing pairs after removing duplicates in wrapped JSON', async t => {
+  const entries = [{hint:'kot',answer:'cat'},{hint:'kot',answer:'CAT'}];
+  let calls = 0;
+  t.mock.method(globalThis,'fetch',async () => Response.json({choices:[{message:{content:JSON.stringify({words: calls++ ? [{hint:'pies',answer:'dog'}] : entries})}}]}));
+  const r = await worker.fetch(make({...body,provider:'free'}),env);
+  const result = await r.json();
+  assert.equal(result.model,'openrouter/free');
+  assert.deepEqual(result.words.map(w=>w.answer),['cat','dog']);
+  assert.equal(calls,2);
+});
+test('reports provider errors without echoing credentials', async t => {
+  t.mock.method(globalThis,'fetch',async () => Response.json({error:{code:401,message:'test-openrouter'}}));
+  const r = await worker.fetch(make({...body,provider:'openrouter'}),env);
+  const msg = (await r.json()).error;
+  assert.match(msg,/HTTP 401/);
+  assert.ok(!msg.includes('test-openrouter'));
+});

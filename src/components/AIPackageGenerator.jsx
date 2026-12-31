@@ -137,6 +137,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
             <select id="ai-provider" value={settings.provider} disabled={loading} onChange={e => setSettings(s => ({ ...s, provider: e.target.value }))}>
               <option value="auto">Automatycznie — OpenRouter, potem Groq</option>
               <option value="openrouter">OpenAI GPT-OSS-120B (OpenRouter, darmowy)</option>
+              <option value="free">OpenRouter — dowolny darmowy model</option>
               <option value="groq">GPT-OSS-120B (Groq)</option>
             </select>
             <button type="button" disabled={loading} onClick={() => setShowSettings(v => !v)} aria-expanded={showSettings}>Ustawienia połączenia AI</button>

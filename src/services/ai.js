@@ -8,7 +8,7 @@ export function saveAISettings(settings) {
   const clean = {
     endpoint: String(settings.endpoint || '').trim().replace(/\/+$/, ''),
     accessToken: String(settings.accessToken || '').trim(),
-    provider: ['auto','openrouter','groq'].includes(settings.provider) ? settings.provider : 'auto',
+    provider: ['auto','openrouter','free','groq'].includes(settings.provider) ? settings.provider : 'auto',
   };
   if (clean.endpoint) {
     const url = new URL(clean.endpoint);
