@@ -1,104 +1,38 @@
-# 🤖 AI Package Generator
+# Generator AI – OpenRouter i Groq
 
-Generuj nowe pakiety słówek/zdań za pomocą sztucznej inteligencji!
+Aplikacja używa **OpenAI GPT-OSS-120B** przez OpenRouter (model `openai/gpt-oss-120b:free`). W trybie automatycznym po nieudanej odpowiedzi próbuje Groq, o ile jego klucz jest skonfigurowany. Można także wybrać jednego dostawcę ręcznie. Bez zmian w pozostałych trybach nauki.
 
-## Setup
+## Instalacja prywatnego serwera (jednorazowa)
 
-### 1. Zdobądź darmowy API key od Groq
+1. Utwórz bezpłatne konto OpenRouter na https://openrouter.ai/keys i wygeneruj klucz. Opcjonalnie zachowaj własny klucz Groq. Nie wpisuj tych kluczy do aplikacji ani do GitHuba.
+2. Utwórz konto Cloudflare, wybierz Workers Free i zaloguj się lokalnie przez Wrangler. Z katalogu repozytorium wykonaj:
+   ```sh
+   cd worker
+   npx wrangler login
+   npx wrangler deploy
+   npx wrangler secret put OPENROUTER_API_KEY
+   npx wrangler secret put APP_ACCESS_TOKEN
+   # Opcjonalnie:
+   npx wrangler secret put GROQ_API_KEY
+   ```
+   Jako APP_ACCESS_TOKEN użyj niezależnego losowego hasła o długości co najmniej 24 znaków, np. wygenerowanego w menedżerze haseł. Nie używaj klucza OpenRouter jako hasła. Wrangler zapyta o wartości sekretów; nie wklejaj ich do poleceń, repozytorium lub czatu.
+3. Skopiuj adres HTTPS Workera wypisany przez Wrangler (bez końcowej ścieżki).
+4. Na telefonie w Słowappce wybierz **Generuj pakiet z AI**, podaj adres Workera oraz osobisty kod APP_ACCESS_TOKEN i zapisz ustawienia. Kod jest przechowywany lokalnie w przeglądarce; nie jest to klucz dostawcy. Jeśli zmienisz telefon lub wyczyścisz dane przeglądarki, skonfiguruj go ponownie. Nie udostępniaj kodu innym.
+5. W ustawieniach AI wybierz OpenRouter lub tryb automatyczny i wygeneruj pakiet.
 
-1. Wejdź na https://console.groq.com
-2. Zaloguj się (lub załóż konto)
-3. Skopiuj API key z dashboard
+Worker akceptuje tylko wskazane źródła (domyślnie https://kamilogram.github.io i http://localhost:5173) i wymaga prywatnego kodu również przy bezpośrednim wywołaniu API. Dla innego hostingu uzupełnij ALLOWED_ORIGINS w worker/wrangler.toml przed wdrożeniem. Klucze API dostawców istnieją tylko jako sekrety Workera. Nie publikuj plików z sekretami.
 
-### 2. Dodaj API key do projektu
+## Limity i koszty
 
-Utwórz plik `.env.local` w głównym folderze projektu:
+Bezpłatne modele i hosting mają limity i nie gwarantują dostępności. Aplikacja nie przełącza na płatne modele OpenRouter. Groq awaryjnie używa modelu openai/gpt-oss-120b i rozliczanie zależy od konfiguracji Twojego konta Groq; jeśli chcesz uniknąć jakichkolwiek opłat, nie włączaj płatnego planu dostawcy i wybierz OpenRouter bez Groq. Żądania generowania są dzielone na maksymalnie 25 wpisów, a każdy fragment liczy się do limitu API. W razie błędu nie zapisujemy niekompletnego pakietu.
 
-```
-VITE_GROQ_API_KEY=your_api_key_here
-```
+## Testy
 
-Zamiast `your_api_key_here` wklej swój API key z Groq.
-
-### 3. Start
-
-```bash
+```sh
+node --test worker/index.test.js
+npm ci
+npm run build
 npm run dev
 ```
 
-## Jak używać
-
-1. **Otwórz StartScreen** - przejdź do sekcji wyboru pakietów
-2. **Kliknij button** 🤖 "Generuj pakiet z AI"
-3. **Wypełnij formularz:**
-   - **Opisz czego się nauczysz:** np. "Słówka o zwierzętach leśnych"
-   - **Nazwa pakietu:** np. "Zwierzęta lasu B1"
-   - **Język:** wybierz z listy (polski, angielski, niemiecki, etc.)
-   - **Ilość słówek/zdań:** 10, 20, 30, 50 lub 100
-   - **Typ:** słówka lub zdania
-
-4. **Kliknij "Generuj"** - czekaj 5-10 sekund
-5. **Preview** - zobacz 5 pierwszych wpisów
-6. **Dodaj do pakietów** - pakiet zostaje zapisany w localStorage
-7. **Ćwicz** - pakiet pojawia się na liście dostępnych pakietów
-
-## Limity Groq (darmowy tier)
-
-- ✅ 60 requestów na minutę
-- ✅ Bez limitów na całkowity ruch
-- ✅ Model: Mixtral 8x7B (szybki i dokładny)
-
-Dla większości użytkowników tego więcej niż wystarczy!
-
-## Techniczne detale
-
-- **Model AI:** Mixtral 8x7B (na Groq)
-- **Format:** Generuje JSON z polami `front` i `back`
-- **Przechowywanie:** localStorage w przeglądarce
-- **Offline:** Po wygenerowaniu - pakiet pracuje offline
-
-## Troubleshooting
-
-**P: "VITE_GROQ_API_KEY nie jest ustawiony"**
-O: Utwórz `.env.local` w głównym folderze z kluczem API
-
-**P: "Request timeout"**
-O: Groq mogą być przytłoczeni. Czekaj minutę i spróbuj ponownie. Lub zmień ilość słówek na mniejszą (10 zamiast 100)
-
-**P: "Invalid JSON response"**
-O: Czasem AI nie generuje czystego JSON. Spróbuj zmienić opis lub zmniejszyć ilość słówek
-
-**P: Jak usunąć wygenerowany pakiet?**
-O: Przytrzymaj pakiet, naciśnij "Usuń" w edytorze
-
-## API Reference
-
-Jeśli chcesz integrować z innym AI:
-
-```javascript
-// src/services/ai.js
-export async function generatePackage({
-  description,    // string: opis czego uczeń chce się nauczyć
-  language,       // string: język docelowy
-  wordCount,      // number: ile słów/zdań
-  type,           // string: 'word' lub 'sentence'
-  packageName     // string: nazwa pakietu
-})
-
-// Returns: Promise<{
-//   name: string,
-//   language: string,
-//   type: string,
-//   words: [{front, back}, ...],
-//   count: number
-// }>
-```
-
-## Szybkie tipy
-
-- ✨ Bardzo szczegółowe opisy → lepsze rezultaty
-- 🎯 "Słówka o jedzeniu" > "jedzenie"
-- 🌍 Specyficzny język → lepsze dopasowanie
-- ⏱️ 20-30 słów = najszybciej generuje
-- 🔄 Nie bój się generować kilka razy, czasem pierwszy wynik nie jest idealny
-
+Publikacja GitHub Pages jest ograniczona do master. Do czasu skonfigurowania Workera i świadomego połączenia gałęzi obecna wersja produkcyjna pozostaje bez zmian. Jeśli wcześniejszy klucz Groq znajdował się w opublikowanym bundle Vite, unieważnij go i utwórz nowy po przejściu na Worker.

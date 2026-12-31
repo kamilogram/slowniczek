@@ -227,15 +227,8 @@ export default function StartScreen({
       // Save to localStorage in background
       await saveSet(packageData.name, packageData.words, packageData.language, packageData.type);
       
-      // Convert AI package format to app format
-      const words = packageData.words.map(w => ({
-        hint: w.hint,
-        answer: w.answer
-      }));
-      
-      // Start quiz directly with these words
-      const customWordsJson = JSON.stringify(words);
-      await onStart([], customWordsJson, []);
+      await refreshRemoteSets();
+      await onStart([], '', [packageData.name]);
     } catch (error) {
       alert(`Błąd uruchamiania quizu: ${error.message}`);
     }

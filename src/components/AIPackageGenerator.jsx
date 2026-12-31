@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { generatePackage } from '../services/ai';
+import { generatePackage, getAISettings, saveAISettings } from '../services/ai';
 import './AIPackageGenerator.css';
 
 export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggleGenerator }) {
@@ -14,6 +14,15 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [showGenerator, setShowGenerator] = useState(false);
+  const [settings, setSettings] = useState(getAISettings);
+  const [showSettings, setShowSettings] = useState(false);
+  const [settingsStatus, setSettingsStatus] = useState('');
+  const saveSettings = () => {
+    try {
+      setSettings(saveAISettings(settings));
+      setSettingsStatus('Zapisano ustawienia AI na tym urządzeniu.');
+    } catch (err) { setSettingsStatus(err.message); }
+  };
 
   const languages = [
     'polski',
@@ -43,6 +52,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
 
     setLoading(true);
     setError(null);
+    try { saveAISettings(settings); } catch (err) { setLoading(false); setError(err.message); return; }
     setPreview(null);
 
     try {
@@ -88,6 +98,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
     setPackageName('');
     setPreview(null);
     setShowGenerator(false);
+    onToggleGenerator?.(false);
   };
 
   const handleStartQuiz = () => {
@@ -98,6 +109,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
     setPackageName('');
     setPreview(null);
     setShowGenerator(false);
+    onToggleGenerator?.(false);
   };
 
   const handleToggle = () => {
@@ -120,6 +132,26 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
       {showGenerator && (
         <div className="generator-form">
           <h3>Generuj pakiet z AI</h3>
+          <div className="form-group">
+            <label htmlFor="ai-provider">Dostawca AI</label>
+            <select id="ai-provider" value={settings.provider} disabled={loading} onChange={e => setSettings(s => ({ ...s, provider: e.target.value }))}>
+              <option value="auto">Automatycznie — OpenRouter, potem Groq</option>
+              <option value="openrouter">OpenAI GPT-OSS-120B (OpenRouter, darmowy)</option>
+              <option value="groq">GPT-OSS-120B (Groq)</option>
+            </select>
+            <button type="button" disabled={loading} onClick={() => setShowSettings(v => !v)} aria-expanded={showSettings}>Ustawienia połączenia AI</button>
+            {(!settings.endpoint || !settings.accessToken || showSettings) && (
+              <>
+                <label htmlFor="ai-endpoint">Adres serwera AI (HTTPS)</label>
+                <input id="ai-endpoint" type="url" placeholder="https://slowappka-ai…workers.dev" value={settings.endpoint} onChange={e => setSettings(s => ({ ...s, endpoint: e.target.value }))} disabled={loading} />
+                <label htmlFor="ai-token">Osobisty kod dostępu do serwera (nie klucz API)</label>
+                <input id="ai-token" type="password" autoComplete="off" value={settings.accessToken} onChange={e => setSettings(s => ({ ...s, accessToken: e.target.value }))} disabled={loading} />
+                <p>Kod dostępu jest zapisywany lokalnie na tym urządzeniu. Klucze dostawców pozostają na serwerze.</p>
+                <button type="button" onClick={saveSettings} disabled={loading}>Zapisz ustawienia</button>
+                {settingsStatus && <p role="status">{settingsStatus}</p>}
+              </>
+            )}
+          </div>
 
           <div className="form-group">
             <label htmlFor="description">Opisz czego chcesz się nauczyć:</label>
@@ -225,7 +257,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
             )}
           </div>
 
-          {error && <div className="error-message">{error}</div>}
+          {error && <div role="alert" className="error-message">{error}</div>}
 
           <button
             className="btn-generate"
@@ -237,7 +269,8 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
 
           {preview && (
             <div className="preview-section">
-              <h4>Preview:</h4>
+              <h4>Podgląd pakietu</h4>
+              <p>Wygenerowano przez: {preview.provider}</p>
               <div className="preview-info">
                 <p>
                   <strong>{preview.name}</strong> - {preview.language} ({preview.count} {type === 'word' ? 'słówek' : 'zdań'})

@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import worker from './index.js';
+
+const env = { APP_ACCESS_TOKEN: 'test-secret-token-1234567890', OPENROUTER_API_KEY: 'test-openrouter', GROQ_API_KEY: 'test-groq', ALLOWED_ORIGINS: 'https://kamilogram.github.io' };
+const body = { description: 'podróże', language: 'angielski', level: 'B1', type: 'word', complexity: 'simple', wordCount: 2, provider: 'auto', exclude: [] };
+const make = (data=body, token=env.APP_ACCESS_TOKEN, origin=env.ALLOWED_ORIGINS) => new Request('https://worker.example/generate', { method:'POST', headers:{ Origin: origin, Authorization: 'Bearer '+token, 'Content-Type':'application/json' }, body: JSON.stringify(data) });
+const success = () => Response.json({ choices: [{ message: { content: JSON.stringify([{hint:'pociąg',answer:'train'},{hint:'lotnisko',answer:'airport'}]) } }] });
+
+test('rejects unauthorized and incorrect origins without requesting AI', async () => {
+  assert.equal((await worker.fetch(make(body,'invalid'), env)).status,401);
+  assert.equal((await worker.fetch(make(body,env.APP_ACCESS_TOKEN,'https://other.example'),env)).status,403);
+  assert.equal((await worker.fetch(make({...body,wordCount:100}),env)).status,400);
+});
+test('handles CORS preflight', async () => {
+  const r = await worker.fetch(new Request('https://worker.example/generate',{method:'OPTIONS',headers:{Origin:env.ALLOWED_ORIGINS}}),env);
+  assert.equal(r.status,204);
+  assert.equal(r.headers.get('Access-Control-Allow-Origin'),env.ALLOWED_ORIGINS);
+});
+test('OpenRouter only requests the free model and returns validated cards', async t => {
+  t.mock.method(globalThis,'fetch',async (url, opts) => {
+    assert.equal(url,'https://openrouter.ai/api/v1/chat/completions');
+    assert.equal(JSON.parse(opts.body).model,'openai/gpt-oss-120b:free');
+    return success();
+  });
+  const r = await worker.fetch(make({...body,provider:'openrouter'}),env);
+  assert.equal(r.status,200);
+  assert.equal((await r.json()).provider,'openrouter');
+});
+test('automatic fallback on rate limit', async t => {
+  t.mock.method(globalThis,'fetch',async url => url.includes('openrouter') ? new Response(null,{status:429}) : success());
+  const r = await worker.fetch(make(),env);
+  assert.equal(r.status,200);
+  assert.equal((await r.json()).provider,'groq');
+});
+test('no fallback for manual provider and no secret in errors', async t => {
+  t.mock.method(globalThis,'fetch',async () => Response.json({error:'secret test-openrouter'},{status:429}));
+  const r = await worker.fetch(make({...body,provider:'openrouter'}),env);
+  assert.equal(r.status,429);
+  assert.ok(!(await r.text()).includes('test-openrouter'));
+  assert.equal(globalThis.fetch.mock.callCount(),1);
+});
+test('rejects duplicate or partial AI responses', async t => {
+  t.mock.method(globalThis,'fetch',async () => Response.json({choices:[{message:{content:'[{"hint":"kot","answer":"cat"}]'}}]}));
+  assert.equal((await worker.fetch(make({...body,provider:'openrouter'}),env)).status,502);
+});
