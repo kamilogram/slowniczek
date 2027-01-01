@@ -20,6 +20,20 @@ export function saveAISettings(settings) {
   return clean;
 }
 
+export async function getCaptions(id, lang, signal) {
+  const { endpoint, accessToken } = getAISettings();
+  if (!accessToken) throw new Error('Najpierw ustaw kod dostępu w generatorze AI lub wklej napisy.');
+  const url = new URL(endpoint);
+  if (url.protocol !== 'https:' || url.username || url.password || url.search || url.hash || url.pathname !== '/') throw new Error('Sprawdź adres serwera AI.');
+  const res = await fetch(new URL('/captions',url), {
+    method:'POST', signal, headers:{Authorization:'Bearer '+accessToken,'Content-Type':'application/json'},
+    body:JSON.stringify({id,lang})
+  });
+  const result = await res.json();
+  if (!res.ok || !result.lines) throw new Error(result.error || 'Nie pobrano napisów.');
+  return result.lines;
+}
+
 export async function generatePackage({ description, language, wordCount, type, level, complexity, lessonMode, packageName }, { signal, onProgress, onPartial } = {}) {
   const { endpoint, accessToken, provider } = getAISettings();
   if (!endpoint || !accessToken) throw new Error('Skonfiguruj adres i kod dostępu w ustawieniach AI.');

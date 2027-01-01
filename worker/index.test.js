@@ -99,3 +99,22 @@ test('teacher modes have distinct tasks and reject arbitrary modes', async t => 
   assert.ok(prompts.every(p=>p.includes(body.description) && p.includes(body.level)));
   assert.equal((await worker.fetch(make({...body,lessonMode:'constructor'}),env)).status,400);
 });
+
+test('captions endpoint restricts URLs, requires credentials, uses native timed subtitles', async t=>{
+  const data={id:'AbC12345678',lang:'en'};
+  const req=(payload=data,token)=>new Request('https://worker.example/captions',make(payload,token));
+  const configured={...env,SUPADATA_API_KEY:'fake'};
+  t.mock.method(globalThis,'fetch',async(url,opts)=>{
+    assert.equal(url.host,'api.supadata.ai');
+    assert.equal(url.searchParams.get('mode'),'native');
+    assert.equal(url.searchParams.get('url'),'https://www.youtube.com/watch?v='+data.id);
+    assert.equal(opts.headers['x-api-key'],'fake');
+    return Response.json({lang:'en',content:[{text:'Fresh water',offset:62100}]});
+  });
+  assert.equal((await worker.fetch(req(data,'bad'),configured)).status,401);
+  assert.equal((await worker.fetch(req(),env)).status,503);
+  assert.equal((await worker.fetch(req({...data,id:'https://abc'}),configured)).status,400);
+  const result=await worker.fetch(req(),configured);
+  assert.equal((await result.json()).lines,'1:02 Fresh water');
+  assert.equal(globalThis.fetch.mock.callCount(),1);
+});

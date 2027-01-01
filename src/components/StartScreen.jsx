@@ -1,3 +1,4 @@
+import MovieQuiz from './MovieQuiz';
 import './PackageTools.css';
 import Daily from './Daily';
 import React, { useState, useEffect, useRef, useMemo } from 'react';
@@ -362,6 +363,7 @@ export default function StartScreen({
 
       <div className="start-card">
         <Daily openSession={openSession} toggleTheme={toggleTheme}/>
+        <MovieQuiz openSession={openSession}/>
         <h2 className="library-title" id="packages">Pakiety słówek</h2>
         <p className="start-description">Wybierz pakiet, wygeneruj nowy lub wklej własne słówka.</p>
 

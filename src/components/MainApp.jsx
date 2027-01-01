@@ -1,3 +1,4 @@
+import { videoLink, clock } from '../services/movie';
 import React, { useEffect, useState } from 'react';
 import FlashCard from './FlashCard';
 import Controls, { MemoryButtons } from './Controls';
@@ -100,6 +101,12 @@ export default function MainApp({
           onTextSelected={handleTextSelected}
         />
 
+        {current?.movieId && videoLink(current.movieId,current.time) && (
+          <p><a className="movie-link" href={videoLink(current.movieId,current.time)} target="_blank" rel="noopener noreferrer">
+            ▶ YouTube {Number.isFinite(current.time) ? '· '+clock(current.time) : ''}
+          </a></p>
+        )}
+        {wasSkipped && current?.movieContext && <p>{current.movieContext}</p>}
         <Controls
           onSkip={showAnswer}
           onNext={nextWord}
