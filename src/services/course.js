@@ -80,6 +80,12 @@ export function catalog(packs) {
       const card={hint:entry.hint.trim(),answer:entry.answer.trim(),type:entry.type||pack.type||'word',language};
       const key=normalize(card.answer);
       if(!key) continue;
+      // Authored lessons have an explicit sequence and level in both practice packs.
+      if(language==='en-US' && bands.includes(pack.level) && entry.lesson && Number.isInteger(entry.unit)){
+        items.set(key,{...card,key,progressKey:key,source:pack.name,band:bands.indexOf(pack.level),
+          sentence:card.type==='sentence',topic:entry.lesson,unit:entry.unit,order:entry.order});
+        continue;
+      }
       const anchor=anchors.get(language+':'+key);
       const sortAnswer=anchor?.answer ?? card.answer;
       const classified=classify(pack,{...card,answer:sortAnswer},language);
@@ -91,6 +97,36 @@ export function catalog(packs) {
   return Object.fromEntries(Object.entries(groups).filter(([,items])=>items.size).map(([lang,items])=>[lang,build([...items.values()])]));
 }
 function build(cards){
+  const authored=cards.filter(c=>c.unit!=null);
+  if(!authored.length)return automaticCourse(cards);
+  // Keep the original groups and their saved IDs independent of new lesson sizes.
+  const legacy=automaticCourse(cards.filter(c=>c.unit==null));
+  const steps=[];
+  let number=0;
+  for(let band=0;band<bands.length;band++){
+    const block=authored.filter(c=>c.band===band).sort((a,b)=>a.unit-b.unit||a.order-b.order);
+    const original=legacy.steps.filter(s=>s.band===band);
+    const exam=original.find(s=>s.test);
+    const lessons=original.filter(s=>!s.test);
+    const additions=Array.from(new Set(block.map(c=>c.unit)),unit=>{
+      const core=block.filter(c=>c.unit===unit);
+      return {id:bands[band]+'-practice-'+unit,band,core,title:core[0].topic,authored:true};
+    });
+    for(const step of [...additions,...lessons])steps.push({...step,number:++number});
+    if(!block.length){
+      if(exam)steps.push(exam);
+      continue;
+    }
+    // Sample across all new topics, keeping half the test for existing lessons.
+    const count=Math.min(exam?10:20,block.length);
+    const sample=Array.from({length:count},(_,i)=>block[Math.floor((i+.5)*block.length/count)]);
+    const prior=exam?exam.core.filter((_,i)=>i%2===0):[];
+    steps.push({band,id:exam?.id??'test-'+band+'-practice',core:[...sample,...prior],
+      test:true,title:band%2?'Boss poziomu':'Test końcowy'});
+  }
+  return {cards,steps};
+}
+function automaticCourse(cards){
   const steps=[];
   // Fold sparse bands into their nearest neighbour before dividing into lessons.
   for(let band=0;band<bands.length;band++){
@@ -126,6 +162,16 @@ export function nextStep(steps,progress){
   const i=steps.findIndex(s=>s.band>=(progress.start||0) && !stars(progress.best?.[s.id]||0));
   return i===-1?steps.length:i;
 }
+// A new unit should not lock a lesson the learner had already reached.
+export function unlockedThrough(steps,progress){
+  const current=nextStep(steps,progress);
+  let reached=current;
+  for(let i=0;i<steps.length;i++){
+    const score=progress.best?.[steps[i].id];
+    if(score!=null)reached=Math.max(reached,i+Number(score>=80));
+  }
+  return reached;
+}
 export function placement(cards){
   return bands.flatMap((_,band)=>shuffled(cards.filter(c=>c.band===band)).slice(0,4));
 }
@@ -146,6 +192,8 @@ export function lessonDeck(course,step,rows,progress){
   const hard=new Map(rows.filter(r=>r.language===step.core[0].language && (r.due||r.misses)).map(r=>[normalize(r.answer),r.misses+Number(r.due)*10]));
   const review=previous.filter(x=>hard.has(x.key)&&!seen.has(x.key)).sort((a,b)=>hard.get(b.key)-hard.get(a.key)).slice(0,5);
   review.forEach(x=>seen.add(x.key));
+  // The authored lessons already contain examples pitched at this level.
+  if(step.authored)return [...step.core,...review.map(c=>({...c,extra:'Powtórka'}))];
   const vocabulary=new Set([...step.core,...review,...previous.slice(-40)].filter(x=>!x.sentence && x.key.length>2).map(x=>x.key));
   const examples=course.cards.filter(x=>x.sentence && !seen.has(x.key) && x.band<=step.band+1 && x.key.split(/[^\p{L}]+/u).some(w=>vocabulary.has(w))).slice(0,3);
   return [...step.core,...review.map(c=>({...c,extra:'Powtórka'})),...examples.map(c=>({...c,extra:'Przykład'}))];

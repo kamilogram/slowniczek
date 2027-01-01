@@ -1,0 +1,344 @@
+{
+  "name": "C2 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "C2",
+  "type": "word",
+  "words": [
+    {
+      "answer": "all but impossible",
+      "hint": "praktycznie niemożliwe",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 0
+    },
+    {
+      "answer": "anything but obvious",
+      "hint": "wszystko, tylko nie oczywiste",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 1
+    },
+    {
+      "answer": "by no means certain",
+      "hint": "wcale nie takie pewne",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 2
+    },
+    {
+      "answer": "a faint possibility",
+      "hint": "nikła możliwość",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 3
+    },
+    {
+      "answer": "a subtle distinction",
+      "hint": "subtelne rozróżnienie",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 4
+    },
+    {
+      "answer": "a qualified endorsement",
+      "hint": "poparcie z zastrzeżeniami",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 5
+    },
+    {
+      "answer": "a backhanded compliment",
+      "hint": "komplement z ukrytą złośliwością",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 0
+    },
+    {
+      "answer": "a veiled dig",
+      "hint": "zawoalowana uszczypliwość",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 1
+    },
+    {
+      "answer": "a pointed silence",
+      "hint": "wymowne milczenie wyrażające dezaprobatę",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 2
+    },
+    {
+      "answer": "a wry smile",
+      "hint": "krzywy uśmiech z nutą ironii",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 3
+    },
+    {
+      "answer": "tongue in cheek",
+      "hint": "z przymrużeniem oka",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 4
+    },
+    {
+      "answer": "to damn with faint praise",
+      "hint": "pozornie chwalić tak chłodno, że brzmi to jak krytyka",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 5
+    },
+    {
+      "answer": "to broach a delicate subject",
+      "hint": "poruszyć delikatną kwestię",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 0
+    },
+    {
+      "answer": "to soften the blow",
+      "hint": "złagodzić przykre skutki wiadomości",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 1
+    },
+    {
+      "answer": "to spare someone's feelings",
+      "hint": "oszczędzić komuś przykrości",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 2
+    },
+    {
+      "answer": "to mince one's words",
+      "hint": "owijać w bawełnę, dobierając łagodne słowa",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 3
+    },
+    {
+      "answer": "an offhand remark",
+      "hint": "mimochodem rzucona uwaga",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 4
+    },
+    {
+      "answer": "an ill-judged aside",
+      "hint": "niefortunna uwaga na marginesie",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 5
+    },
+    {
+      "answer": "a straw man",
+      "hint": "zniekształcona wersja cudzego argumentu, którą łatwiej obalić",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 0
+    },
+    {
+      "answer": "a false dichotomy",
+      "hint": "fałszywa alternatywa ograniczająca wybór do dwóch opcji",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 1
+    },
+    {
+      "answer": "a red herring",
+      "hint": "kwestia odwracająca uwagę od sedna",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 2
+    },
+    {
+      "answer": "a non sequitur",
+      "hint": "wniosek niewynikający z przesłanek",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 3
+    },
+    {
+      "answer": "the burden of proof",
+      "hint": "ciężar dowodu",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 4
+    },
+    {
+      "answer": "to beg the question",
+      "hint": "zakładać prawdziwość tego, co należy dopiero udowodnić (logika)",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 5
+    },
+    {
+      "answer": "to split hairs",
+      "hint": "dzielić włos na czworo",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 0
+    },
+    {
+      "answer": "to muddy the waters",
+      "hint": "zaciemniać obraz sytuacji",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 1
+    },
+    {
+      "answer": "to move the goalposts",
+      "hint": "zmieniać reguły w trakcie gry na swoją korzyść",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 2
+    },
+    {
+      "answer": "to paper over the cracks",
+      "hint": "powierzchownie maskować głębsze problemy",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 3
+    },
+    {
+      "answer": "to steal someone's thunder",
+      "hint": "przyćmić kogoś, odbierając mu należną uwagę",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 4
+    },
+    {
+      "answer": "to take the wind out of someone's sails",
+      "hint": "odebrać komuś impet, zbić go z tropu",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 5
+    },
+    {
+      "answer": "an unreliable narrator",
+      "hint": "narrator, którego relacji nie można w pełni ufać",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 0
+    },
+    {
+      "answer": "a shift in perspective",
+      "hint": "zmiana perspektywy narracyjnej",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 1
+    },
+    {
+      "answer": "a telling detail",
+      "hint": "znaczący, wiele mówiący szczegół",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 2
+    },
+    {
+      "answer": "a haunting refrain",
+      "hint": "refren, który nie daje o sobie zapomnieć",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 3
+    },
+    {
+      "answer": "to foreshadow a reversal",
+      "hint": "zapowiadać późniejszy zwrot sytuacji",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 4
+    },
+    {
+      "answer": "to evoke a sense of loss",
+      "hint": "przywołać poczucie straty",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 5
+    },
+    {
+      "answer": "a material omission",
+      "hint": "istotne pominięcie zmieniające obraz sprawy",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 0
+    },
+    {
+      "answer": "a competing interpretation",
+      "hint": "konkurencyjna interpretacja",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 1
+    },
+    {
+      "answer": "a seemingly irreconcilable difference",
+      "hint": "pozornie niemożliwa do pogodzenia różnica",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 2
+    },
+    {
+      "answer": "a tacit assumption",
+      "hint": "milcząco przyjęte założenie",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 3
+    },
+    {
+      "answer": "to qualify a claim",
+      "hint": "ograniczyć zakres twierdzenia przez dodanie zastrzeżenia",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 4
+    },
+    {
+      "answer": "to tease apart",
+      "hint": "starannie rozdzielić splecione ze sobą kwestie",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 5
+    },
+    {
+      "answer": "a double entendre",
+      "hint": "dwuznaczne sformułowanie, często z podtekstem erotycznym",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 0
+    },
+    {
+      "answer": "a slip of the tongue",
+      "hint": "przejęzyczenie",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 1
+    },
+    {
+      "answer": "a loaded question",
+      "hint": "pytanie zawierające ukryte, kontrowersyjne założenie",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 2
+    },
+    {
+      "answer": "a deliberate ambiguity",
+      "hint": "celowa dwuznaczność",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 3
+    },
+    {
+      "answer": "a fine line",
+      "hint": "cienka granica między podobnymi rzeczami",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 4
+    },
+    {
+      "answer": "to read too much into something",
+      "hint": "doszukiwać się w czymś zbyt wiele",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 5
+    }
+  ]
+}

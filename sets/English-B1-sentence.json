@@ -1,0 +1,260 @@
+{
+  "name": "B1 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "B1",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "If it rains, we'll stay indoors.",
+      "hint": "Jeśli będzie padać, zostaniemy w środku.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 6
+    },
+    {
+      "answer": "I'll call you as soon as I land.",
+      "hint": "Zadzwonię do ciebie, jak tylko wyląduję.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 7
+    },
+    {
+      "answer": "We won't get in unless we book ahead.",
+      "hint": "Nie wejdziemy, jeśli wcześniej nie zrobimy rezerwacji.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 8
+    },
+    {
+      "answer": "Take a map in case your phone dies.",
+      "hint": "Weź mapę na wypadek, gdyby rozładował ci się telefon.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 9
+    },
+    {
+      "answer": "If I were you, I'd ask for a refund.",
+      "hint": "Na twoim miejscu poprosiłbym o zwrot pieniędzy.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 10
+    },
+    {
+      "answer": "What would you do if you lost your passport?",
+      "hint": "Co byś zrobił, gdybyś zgubił paszport?",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 11
+    },
+    {
+      "answer": "I'd cycle more if the roads were safer.",
+      "hint": "Jeździłbym więcej rowerem, gdyby drogi były bezpieczniejsze.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 12
+    },
+    {
+      "answer": "You'd better leave before rush hour.",
+      "hint": "Lepiej wyjdź przed godzinami szczytu.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 13
+    },
+    {
+      "answer": "If you heat ice, it melts.",
+      "hint": "Kiedy ogrzewasz lód, topi się.",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 14
+    },
+    {
+      "answer": "I used to live above a bakery.",
+      "hint": "Kiedyś mieszkałem nad piekarnią.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 6
+    },
+    {
+      "answer": "By the time I arrived, the shop had closed.",
+      "hint": "Kiedy dotarłem na miejsce, sklep był już zamknięty.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 7
+    },
+    {
+      "answer": "She said she was looking for a new job.",
+      "hint": "Powiedziała, że szuka nowej pracy.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 8
+    },
+    {
+      "answer": "He told me he had lost the key.",
+      "hint": "Powiedział mi, że zgubił klucz.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 9
+    },
+    {
+      "answer": "They asked me where I lived.",
+      "hint": "Zapytali mnie, gdzie mieszkam.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 10
+    },
+    {
+      "answer": "She asked if I could help.",
+      "hint": "Zapytała, czy mógłbym pomóc.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 11
+    },
+    {
+      "answer": "He reminded us to lock the gate.",
+      "hint": "Przypomniał nam, żeby zamknąć bramę na klucz.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 12
+    },
+    {
+      "answer": "It turned out that we were neighbors.",
+      "hint": "Okazało się, że jesteśmy sąsiadami.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 13
+    },
+    {
+      "answer": "I've lived here for three years.",
+      "hint": "Mieszkam tu od trzech lat.",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 14
+    },
+    {
+      "answer": "I'm afraid there's been a mistake.",
+      "hint": "Obawiam się, że zaszła pomyłka.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 6
+    },
+    {
+      "answer": "I ordered a lamp, but I received a mirror.",
+      "hint": "Zamówiłem lampę, ale dostałem lustro.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 7
+    },
+    {
+      "answer": "The screen was damaged in transit.",
+      "hint": "Ekran został uszkodzony podczas transportu.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 8
+    },
+    {
+      "answer": "Could you tell me how to return it?",
+      "hint": "Czy może mi pan powiedzieć, jak to zwrócić?",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 9
+    },
+    {
+      "answer": "Do you mind if I check the receipt?",
+      "hint": "Czy mogę sprawdzić paragon?",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 10
+    },
+    {
+      "answer": "I'd prefer a replacement to a refund.",
+      "hint": "Wolałbym wymianę niż zwrot pieniędzy.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 11
+    },
+    {
+      "answer": "Who will pay for the return shipping?",
+      "hint": "Kto zapłaci za przesyłkę zwrotną?",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 12
+    },
+    {
+      "answer": "I've been waiting for a reply for a week.",
+      "hint": "Od tygodnia czekam na odpowiedź.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 13
+    },
+    {
+      "answer": "Thanks for dealing with this so quickly.",
+      "hint": "Dziękuję za tak szybkie zajęcie się sprawą.",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 14
+    },
+    {
+      "answer": "I see what you mean, but I disagree.",
+      "hint": "Rozumiem, co masz na myśli, ale się nie zgadzam.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 6
+    },
+    {
+      "answer": "What makes you think so?",
+      "hint": "Co sprawia, że tak myślisz?",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 7
+    },
+    {
+      "answer": "One advantage is that it saves time.",
+      "hint": "Jedną z zalet jest to, że oszczędza to czas.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 8
+    },
+    {
+      "answer": "Although it's cheap, it breaks easily.",
+      "hint": "Chociaż to tanie, łatwo się psuje.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 9
+    },
+    {
+      "answer": "The bus was late, so I took a taxi.",
+      "hint": "Autobus się spóźniał, więc wziąłem taksówkę.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 10
+    },
+    {
+      "answer": "It's a tool that helps you plan meals.",
+      "hint": "To narzędzie, które pomaga planować posiłki.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 11
+    },
+    {
+      "answer": "She's the person who taught me to drive.",
+      "hint": "To ona nauczyła mnie prowadzić samochód.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 12
+    },
+    {
+      "answer": "What I mean is that we need more time.",
+      "hint": "Chodzi mi o to, że potrzebujemy więcej czasu.",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 13
+    },
+    {
+      "answer": "Could you give me an example?",
+      "hint": "Czy mógłbyś podać mi przykład?",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 14
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import React,{useMemo,useRef,useState} from 'react';
-import {catalog,bands,stars,nextStep,placement,estimate,lessonDeck} from '../services/course';
+import {catalog,bands,stars,nextStep,unlockedThrough,placement,estimate,lessonDeck} from '../services/course';
 import {choices,normalize} from '../services/arena';
 import {record,languages,history} from '../services/learning';
 import {loadFromStorage,saveToStorage} from '../services/storage';
@@ -45,6 +45,7 @@ export default function Course({packages,onExit}){
   const course=courses?.[lang];
   const steps=course?.steps||[];
   const current=nextStep(steps,progress);
+  const unlocked=unlockedThrough(steps,progress);
   const next=steps[current];
   const run=progress.run;
   const step=steps.find(x=>x.id===run?.id);
@@ -114,7 +115,7 @@ export default function Course({packages,onExit}){
           return <details key={lang+name} open={b===next?.band}>
             <summary>{name} · {list.filter(x=>!x.test).length} lekcji {b<progress.start?'· pominięto':''}</summary>
             <div className="trail">{list.map(s=>{
-              const locked=steps.indexOf(s)>current;
+              const locked=steps.indexOf(s)>unlocked;
               const best=progress.best[s.id];
               return <button key={s.id} disabled={!!paused||locked} className={s===next?'accent':s.test?'boss':''} onClick={()=>play(s)}>
                 {s.test?'◆':s.number+'.'} {s.title}

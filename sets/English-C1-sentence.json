@@ -1,0 +1,512 @@
+{
+  "name": "C1 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "C1",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "The evidence is suggestive rather than conclusive.",
+      "hint": "Dowody coś sugerują, ale nie rozstrzygają sprawy.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 6
+    },
+    {
+      "answer": "There is reason to doubt the accuracy of the estimates.",
+      "hint": "Są podstawy, by wątpić w dokładność szacunków.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 7
+    },
+    {
+      "answer": "The results are broadly consistent with our hypothesis.",
+      "hint": "Wyniki są zasadniczo zgodne z naszą hipotezą.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 8
+    },
+    {
+      "answer": "This may well be an isolated incident.",
+      "hint": "Całkiem możliwe, że to odosobniony incydent.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 9
+    },
+    {
+      "answer": "It would be premature to draw firm conclusions.",
+      "hint": "Byłoby za wcześnie na wyciąganie stanowczych wniosków.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 10
+    },
+    {
+      "answer": "The data do little to support that claim.",
+      "hint": "Dane w niewielkim stopniu potwierdzają tę tezę.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 11
+    },
+    {
+      "answer": "I wouldn't go so far as to call it a failure.",
+      "hint": "Nie posunąłbym się do nazwania tego porażką.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 12
+    },
+    {
+      "answer": "To some extent, the outcome was foreseeable.",
+      "hint": "Do pewnego stopnia wynik można było przewidzieć.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 13
+    },
+    {
+      "answer": "That explanation is plausible, albeit incomplete.",
+      "hint": "To wyjaśnienie jest wiarygodne, choć niepełne.",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 14
+    },
+    {
+      "answer": "Rarely have I seen such dedication.",
+      "hint": "Rzadko widywałem takie oddanie.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 6
+    },
+    {
+      "answer": "Never before had she spoken so openly.",
+      "hint": "Nigdy wcześniej nie mówiła tak otwarcie.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 7
+    },
+    {
+      "answer": "Only later did we realize what was at stake.",
+      "hint": "Dopiero później zrozumieliśmy, jaka była stawka.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 8
+    },
+    {
+      "answer": "Not once did he question her judgment.",
+      "hint": "Ani razu nie zakwestionował jej osądu.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 9
+    },
+    {
+      "answer": "Hardly had we sat down when the alarm went off.",
+      "hint": "Ledwie usiedliśmy, gdy włączył się alarm.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 10
+    },
+    {
+      "answer": "Not only did she object, but she also proposed an alternative.",
+      "hint": "Nie tylko zgłosiła sprzeciw, ale też zaproponowała inne rozwiązanie.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 11
+    },
+    {
+      "answer": "So compelling was his account that nobody interrupted.",
+      "hint": "Jego relacja była tak wciągająca, że nikt nie przerywał.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 12
+    },
+    {
+      "answer": "It was the timing that bothered me.",
+      "hint": "To właśnie moment, w którym to się stało, mi przeszkadzał.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 13
+    },
+    {
+      "answer": "What struck me most was her composure.",
+      "hint": "Najbardziej uderzyło mnie jej opanowanie.",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 14
+    },
+    {
+      "answer": "Had I known the risks, I would have declined.",
+      "hint": "Gdybym znał wtedy ryzyko, odmówiłbym.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 6
+    },
+    {
+      "answer": "Were it not for her support, I would be lost.",
+      "hint": "Gdyby nie jej wsparcie, nie wiedziałbym, co robić.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 7
+    },
+    {
+      "answer": "Should you require assistance, please contact reception.",
+      "hint": "Gdyby potrzebowali Państwo pomocy, proszę skontaktować się z recepcją.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 8
+    },
+    {
+      "answer": "Had it not been for the delay, we would have met.",
+      "hint": "Gdyby nie opóźnienie, spotkalibyśmy się wtedy.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 9
+    },
+    {
+      "answer": "Even if the plan were feasible, it would be costly.",
+      "hint": "Nawet gdyby plan był wykonalny, byłby kosztowny.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 10
+    },
+    {
+      "answer": "Supposing the grant falls through, what then?",
+      "hint": "Załóżmy, że nie dostaniemy dotacji. Co wtedy?",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 11
+    },
+    {
+      "answer": "But for a minor error, the figures would match.",
+      "hint": "Gdyby nie drobny błąd, liczby by się zgadzały.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 12
+    },
+    {
+      "answer": "We can proceed insofar as the rules permit.",
+      "hint": "Możemy działać w takim zakresie, w jakim pozwalają przepisy.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 13
+    },
+    {
+      "answer": "Whether we succeed hinges on how quickly we adapt.",
+      "hint": "Nasz sukces zależy od tego, jak szybko się dostosujemy.",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 14
+    },
+    {
+      "answer": "Both accounts converge on one crucial point.",
+      "hint": "Obie relacje są zbieżne w jednej kluczowej kwestii.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 6
+    },
+    {
+      "answer": "The authors differ over what caused the decline.",
+      "hint": "Autorzy różnią się w ocenie przyczyn spadku.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 7
+    },
+    {
+      "answer": "The latter study calls the former into question.",
+      "hint": "Drugie z badań podważa pierwsze.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 8
+    },
+    {
+      "answer": "Her argument rests on an untested assumption.",
+      "hint": "Jej argumentacja opiera się na niesprawdzonym założeniu.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 9
+    },
+    {
+      "answer": "The report draws a distinction between access and ownership.",
+      "hint": "Raport rozróżnia dostęp i własność.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 10
+    },
+    {
+      "answer": "This apparent contradiction can be resolved by looking at the dates.",
+      "hint": "Tę pozorną sprzeczność można wyjaśnić, przyglądając się datom.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 11
+    },
+    {
+      "answer": "The article glosses over the cost of implementation.",
+      "hint": "Artykuł pobieżnie traktuje koszty wdrożenia.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 12
+    },
+    {
+      "answer": "Taken together, the findings point to a wider trend.",
+      "hint": "Ustalenia rozpatrywane łącznie wskazują na szerszą tendencję.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 13
+    },
+    {
+      "answer": "The question remains whether the benefits will last.",
+      "hint": "Otwarta pozostaje kwestia trwałości korzyści.",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 14
+    },
+    {
+      "answer": "I'm not entirely convinced that this is workable.",
+      "hint": "Nie jestem do końca przekonany, że to da się zrealizować.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 6
+    },
+    {
+      "answer": "I take your point about staffing.",
+      "hint": "Rozumiem twój argument dotyczący obsady.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 7
+    },
+    {
+      "answer": "Might we be overlooking a simpler solution?",
+      "hint": "Czy przypadkiem nie przeoczamy prostszego rozwiązania?",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 8
+    },
+    {
+      "answer": "That's not quite what I had in mind.",
+      "hint": "Niezupełnie to miałem na myśli.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 9
+    },
+    {
+      "answer": "I'd be reluctant to commit to a date just yet.",
+      "hint": "Na razie wolałbym nie zobowiązywać się do konkretnego terminu.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 10
+    },
+    {
+      "answer": "Perhaps we could revisit this once the figures are in.",
+      "hint": "Może wrócimy do tego, gdy otrzymamy dane?",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 11
+    },
+    {
+      "answer": "I wouldn't dismiss the idea out of hand.",
+      "hint": "Nie odrzucałbym tego pomysłu z góry.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 12
+    },
+    {
+      "answer": "I fear we're talking at cross purposes.",
+      "hint": "Obawiam się, że mówimy o różnych rzeczach i się nie rozumiemy.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 13
+    },
+    {
+      "answer": "Let's see where our priorities overlap.",
+      "hint": "Sprawdźmy, w czym pokrywają się nasze priorytety.",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 14
+    },
+    {
+      "answer": "The announcement sparked widespread debate.",
+      "hint": "Ogłoszenie wywołało szeroką debatę.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 6
+    },
+    {
+      "answer": "The reforms fell short of expectations.",
+      "hint": "Reformy nie spełniły oczekiwań.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 7
+    },
+    {
+      "answer": "The inquiry shed light on a series of errors.",
+      "hint": "Dochodzenie rzuciło światło na serię błędów.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 8
+    },
+    {
+      "answer": "Their actions undermined public confidence.",
+      "hint": "Ich działania podważyły zaufanie społeczne.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 9
+    },
+    {
+      "answer": "The decision has far-reaching implications.",
+      "hint": "Ta decyzja ma daleko idące konsekwencje.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 10
+    },
+    {
+      "answer": "She bore the brunt of the criticism.",
+      "hint": "To na nią spadła największa fala krytyki.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 11
+    },
+    {
+      "answer": "He went to great lengths to protect his sources.",
+      "hint": "Zadał sobie wiele trudu, żeby chronić swoje źródła.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 12
+    },
+    {
+      "answer": "The proposal gained traction among voters.",
+      "hint": "Propozycja zaczęła zyskiwać poparcie wyborców.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 13
+    },
+    {
+      "answer": "We need to bridge the gap between theory and practice.",
+      "hint": "Musimy zmniejszyć rozdźwięk między teorią a praktyką.",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 14
+    },
+    {
+      "answer": "Having reviewed the evidence, we revised our estimate.",
+      "hint": "Po przeanalizowaniu dowodów skorygowaliśmy nasze szacunki.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 6
+    },
+    {
+      "answer": "Faced with rising costs, the firm cut production.",
+      "hint": "W obliczu rosnących kosztów firma ograniczyła produkcję.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 7
+    },
+    {
+      "answer": "Left unchecked, the problem could spread.",
+      "hint": "Jeśli problem pozostanie bez kontroli, może się rozszerzyć.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 8
+    },
+    {
+      "answer": "Once approved, the policy will apply to all staff.",
+      "hint": "Po zatwierdzeniu zasady obejmą wszystkich pracowników.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 9
+    },
+    {
+      "answer": "The bridge collapsed, leaving the village cut off.",
+      "hint": "Most się zawalił, odcinając wieś od świata.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 10
+    },
+    {
+      "answer": "Given the circumstances, his reaction was understandable.",
+      "hint": "Biorąc pod uwagę okoliczności, jego reakcja była zrozumiała.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 11
+    },
+    {
+      "answer": "Much as I admire her, I question her methods.",
+      "hint": "Choć bardzo ją podziwiam, mam wątpliwości co do jej metod.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 12
+    },
+    {
+      "answer": "The plan is costly. Even so, it deserves consideration.",
+      "hint": "Plan jest kosztowny. Mimo to warto go rozważyć.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 13
+    },
+    {
+      "answer": "There being no objections, the motion was carried.",
+      "hint": "Wobec braku sprzeciwu wniosek został przyjęty.",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 14
+    },
+    {
+      "answer": "Let me rephrase that without the jargon.",
+      "hint": "Ujmę to inaczej, bez fachowego żargonu.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 6
+    },
+    {
+      "answer": "What this boils down to is a question of trust.",
+      "hint": "Wszystko to sprowadza się do kwestii zaufania.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 7
+    },
+    {
+      "answer": "The figure includes tax but excludes delivery.",
+      "hint": "Kwota obejmuje podatek, ale nie obejmuje dostawy.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 8
+    },
+    {
+      "answer": "Think of it as a filter rather than a barrier.",
+      "hint": "Wyobraź to sobie jako filtr, a nie barierę.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 9
+    },
+    {
+      "answer": "The analogy breaks down at this point.",
+      "hint": "W tym miejscu analogia przestaje się sprawdzać.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 10
+    },
+    {
+      "answer": "If I understand you correctly, the deadline is flexible.",
+      "hint": "Jeśli dobrze rozumiem, termin można zmienić.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 11
+    },
+    {
+      "answer": "You're both concerned about access, though for different reasons.",
+      "hint": "Oboje obawiacie się o dostęp, choć z różnych powodów.",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 12
+    },
+    {
+      "answer": "May I briefly sum up where we stand?",
+      "hint": "Czy mogę krótko podsumować, na czym stoimy?",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 13
+    },
+    {
+      "answer": "Does that address the concern you raised?",
+      "hint": "Czy to odpowiada na zgłoszoną przez ciebie wątpliwość?",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 14
+    }
+  ]
+}

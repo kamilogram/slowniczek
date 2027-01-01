@@ -1,0 +1,540 @@
+{
+  "name": "A1 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "A1",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "What's your name?",
+      "hint": "Jak masz na imię?",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 7
+    },
+    {
+      "answer": "My name is Anna.",
+      "hint": "Mam na imię Anna.",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 8
+    },
+    {
+      "answer": "Nice to meet you.",
+      "hint": "Miło cię poznać.",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 9
+    },
+    {
+      "answer": "Where are you from?",
+      "hint": "Skąd jesteś?",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 10
+    },
+    {
+      "answer": "I'm from Poland.",
+      "hint": "Jestem z Polski.",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 11
+    },
+    {
+      "answer": "How old are you?",
+      "hint": "Ile masz lat?",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 12
+    },
+    {
+      "answer": "I'm twenty years old.",
+      "hint": "Mam dwadzieścia lat.",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 13
+    },
+    {
+      "answer": "This is my friend Tom.",
+      "hint": "To mój przyjaciel Tom.",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 14
+    },
+    {
+      "answer": "Do you speak English?",
+      "hint": "Czy mówisz po angielsku?",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 7
+    },
+    {
+      "answer": "A little.",
+      "hint": "Trochę.",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 8
+    },
+    {
+      "answer": "I don't understand.",
+      "hint": "Nie rozumiem.",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 9
+    },
+    {
+      "answer": "Can you repeat that?",
+      "hint": "Czy możesz to powtórzyć?",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 10
+    },
+    {
+      "answer": "Please speak slowly.",
+      "hint": "Proszę, mów powoli.",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 11
+    },
+    {
+      "answer": "How do you spell it?",
+      "hint": "Jak to się literuje?",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 12
+    },
+    {
+      "answer": "What does this word mean?",
+      "hint": "Co znaczy to słowo?",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 13
+    },
+    {
+      "answer": "You're welcome.",
+      "hint": "Nie ma za co.",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 14
+    },
+    {
+      "answer": "How much is this?",
+      "hint": "Ile to kosztuje?",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 11
+    },
+    {
+      "answer": "It's five dollars.",
+      "hint": "To kosztuje pięć dolarów.",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 12
+    },
+    {
+      "answer": "Two tickets, please.",
+      "hint": "Poproszę dwa bilety.",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 13
+    },
+    {
+      "answer": "I have ten euros.",
+      "hint": "Mam dziesięć euro.",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 14
+    },
+    {
+      "answer": "What time is it?",
+      "hint": "Która godzina?",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 9
+    },
+    {
+      "answer": "It's half past two.",
+      "hint": "Jest wpół do trzeciej.",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 10
+    },
+    {
+      "answer": "It's a quarter to six.",
+      "hint": "Jest za kwadrans szósta.",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 11
+    },
+    {
+      "answer": "What day is it today?",
+      "hint": "Jaki dziś dzień tygodnia?",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 12
+    },
+    {
+      "answer": "We meet on Fridays.",
+      "hint": "Spotykamy się w piątki.",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 13
+    },
+    {
+      "answer": "See you tomorrow!",
+      "hint": "Do zobaczenia jutro!",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 14
+    },
+    {
+      "answer": "I get up at seven.",
+      "hint": "Wstaję o siódmej.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 7
+    },
+    {
+      "answer": "She has breakfast at home.",
+      "hint": "Ona je śniadanie w domu.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 8
+    },
+    {
+      "answer": "He goes to school by bus.",
+      "hint": "On jeździ do szkoły autobusem.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 9
+    },
+    {
+      "answer": "Do you work here?",
+      "hint": "Czy tutaj pracujesz?",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 10
+    },
+    {
+      "answer": "I don't drink coffee.",
+      "hint": "Nie piję kawy.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 11
+    },
+    {
+      "answer": "She doesn't eat meat.",
+      "hint": "Ona nie je mięsa.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 12
+    },
+    {
+      "answer": "When do you go to bed?",
+      "hint": "O której kładziesz się spać?",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 13
+    },
+    {
+      "answer": "We often read together.",
+      "hint": "Często razem czytamy.",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 14
+    },
+    {
+      "answer": "Where is the station?",
+      "hint": "Gdzie jest dworzec?",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 7
+    },
+    {
+      "answer": "Go straight ahead.",
+      "hint": "Idź prosto.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 8
+    },
+    {
+      "answer": "Turn left here.",
+      "hint": "Tutaj skręć w lewo.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 9
+    },
+    {
+      "answer": "Is there a bank nearby?",
+      "hint": "Czy w pobliżu jest bank?",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 10
+    },
+    {
+      "answer": "There are two shops here.",
+      "hint": "Są tu dwa sklepy.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 11
+    },
+    {
+      "answer": "The cat is under the bed.",
+      "hint": "Kot jest pod łóżkiem.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 12
+    },
+    {
+      "answer": "My keys are in my bag.",
+      "hint": "Moje klucze są w torbie.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 13
+    },
+    {
+      "answer": "It's opposite the park.",
+      "hint": "To jest naprzeciwko parku.",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 14
+    },
+    {
+      "answer": "I'd like some tea, please.",
+      "hint": "Poproszę herbatę.",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 8
+    },
+    {
+      "answer": "Can I have the menu?",
+      "hint": "Czy mogę prosić o menu?",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 9
+    },
+    {
+      "answer": "Do you like fish?",
+      "hint": "Czy lubisz ryby?",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 10
+    },
+    {
+      "answer": "No sugar, please.",
+      "hint": "Bez cukru, proszę.",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 11
+    },
+    {
+      "answer": "Is this your sandwich?",
+      "hint": "Czy to twoja kanapka?",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 12
+    },
+    {
+      "answer": "I'm hungry.",
+      "hint": "Chce mi się jeść.",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 13
+    },
+    {
+      "answer": "The bill, please.",
+      "hint": "Poproszę rachunek.",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 14
+    },
+    {
+      "answer": "What color is your bag?",
+      "hint": "Jakiego koloru jest twoja torba?",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 8
+    },
+    {
+      "answer": "I'm wearing a blue shirt.",
+      "hint": "Mam na sobie niebieską koszulę.",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 9
+    },
+    {
+      "answer": "These shoes are too big.",
+      "hint": "Te buty są za duże.",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 10
+    },
+    {
+      "answer": "Whose coat is this?",
+      "hint": "Czyj to płaszcz?",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 11
+    },
+    {
+      "answer": "What are you wearing?",
+      "hint": "Co masz na sobie?",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 12
+    },
+    {
+      "answer": "She's trying on a dress.",
+      "hint": "Ona przymierza sukienkę.",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 13
+    },
+    {
+      "answer": "They aren't sleeping.",
+      "hint": "Oni teraz nie śpią.",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 14
+    },
+    {
+      "answer": "What's the weather like?",
+      "hint": "Jaka jest pogoda?",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 8
+    },
+    {
+      "answer": "It's raining now.",
+      "hint": "Teraz pada deszcz.",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 9
+    },
+    {
+      "answer": "It's cold outside.",
+      "hint": "Na dworze jest zimno.",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 10
+    },
+    {
+      "answer": "I love summer.",
+      "hint": "Uwielbiam lato.",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 11
+    },
+    {
+      "answer": "We can swim here.",
+      "hint": "Możemy tutaj pływać.",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 12
+    },
+    {
+      "answer": "Can you ski?",
+      "hint": "Czy umiesz jeździć na nartach?",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 13
+    },
+    {
+      "answer": "I can't swim.",
+      "hint": "Nie umiem pływać.",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 14
+    },
+    {
+      "answer": "When is your birthday?",
+      "hint": "Kiedy masz urodziny?",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 12
+    },
+    {
+      "answer": "It's on May first.",
+      "hint": "To jest pierwszego maja.",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 13
+    },
+    {
+      "answer": "There are twelve months in a year.",
+      "hint": "Rok ma dwanaście miesięcy.",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 14
+    },
+    {
+      "answer": "My birthday is in June.",
+      "hint": "Mam urodziny w czerwcu.",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 12
+    },
+    {
+      "answer": "School starts in September.",
+      "hint": "Szkoła zaczyna się we wrześniu.",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 13
+    },
+    {
+      "answer": "Is it March already?",
+      "hint": "Czy to już marzec?",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 14
+    },
+    {
+      "answer": "This is our flat.",
+      "hint": "To nasze mieszkanie.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 8
+    },
+    {
+      "answer": "It has three rooms.",
+      "hint": "Ma trzy pokoje.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 9
+    },
+    {
+      "answer": "There isn't a TV in my room.",
+      "hint": "W moim pokoju nie ma telewizora.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 10
+    },
+    {
+      "answer": "Are these your keys?",
+      "hint": "Czy to twoje klucze?",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 11
+    },
+    {
+      "answer": "That towel is mine.",
+      "hint": "Tamten ręcznik jest mój.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 12
+    },
+    {
+      "answer": "Their garden is small.",
+      "hint": "Ich ogród jest mały.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 13
+    },
+    {
+      "answer": "Please close the window.",
+      "hint": "Zamknij proszę okno.",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 14
+    }
+  ]
+}

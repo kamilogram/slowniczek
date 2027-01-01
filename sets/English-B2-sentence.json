@@ -1,0 +1,386 @@
+{
+  "name": "B2 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "B2",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "The benefits outweigh the risks in this case.",
+      "hint": "W tym przypadku korzyści przeważają nad ryzykiem.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 6
+    },
+    {
+      "answer": "Some prefer stability, whereas others value freedom.",
+      "hint": "Jedni wolą stabilność, podczas gdy inni cenią wolność.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 7
+    },
+    {
+      "answer": "Despite the cost, the scheme is worth trying.",
+      "hint": "Mimo kosztów warto wypróbować ten program.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 8
+    },
+    {
+      "answer": "The cheaper option may cost us more in the long run.",
+      "hint": "Tańsza opcja może nas na dłuższą metę więcej kosztować.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 9
+    },
+    {
+      "answer": "I agree up to a point.",
+      "hint": "Zgadzam się do pewnego stopnia.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 10
+    },
+    {
+      "answer": "That's a fair point, but what about safety?",
+      "hint": "To słuszna uwaga, ale co z bezpieczeństwem?",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 11
+    },
+    {
+      "answer": "We need to weigh the pros and cons.",
+      "hint": "Musimy rozważyć wszystkie za i przeciw.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 12
+    },
+    {
+      "answer": "It's not just a matter of money.",
+      "hint": "Nie chodzi tylko o pieniądze.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 13
+    },
+    {
+      "answer": "On balance, I'd vote against the proposal.",
+      "hint": "Po rozważeniu wszystkich argumentów zagłosowałbym przeciwko tej propozycji.",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 14
+    },
+    {
+      "answer": "You must have been exhausted after the flight.",
+      "hint": "Po locie musiałeś być wyczerpany.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 6
+    },
+    {
+      "answer": "She can't have read the whole report in a minute.",
+      "hint": "Niemożliwe, żeby przeczytała cały raport w minutę.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 7
+    },
+    {
+      "answer": "He might have taken the wrong train.",
+      "hint": "Być może wsiadł do złego pociągu.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 8
+    },
+    {
+      "answer": "We should have booked a table.",
+      "hint": "Trzeba było zarezerwować stolik.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 9
+    },
+    {
+      "answer": "You needn't have bought any milk.",
+      "hint": "Niepotrzebnie kupiłeś mleko.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 10
+    },
+    {
+      "answer": "If I'd seen the sign, I would have stopped.",
+      "hint": "Gdybym wtedy zauważył znak, zatrzymałbym się.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 11
+    },
+    {
+      "answer": "I wish I had taken your advice.",
+      "hint": "Żałuję, że nie posłuchałem twojej rady.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 12
+    },
+    {
+      "answer": "If only we knew the answer!",
+      "hint": "Gdybyśmy tylko znali odpowiedź!",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 13
+    },
+    {
+      "answer": "If I had taken that job, I'd be living abroad now.",
+      "hint": "Gdybym przyjął tamtą pracę, mieszkałbym teraz za granicą.",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 14
+    },
+    {
+      "answer": "Would you be willing to extend the deadline?",
+      "hint": "Czy byliby Państwo skłonni przesunąć termin na później?",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 6
+    },
+    {
+      "answer": "We can agree provided that delivery is included.",
+      "hint": "Możemy się zgodzić pod warunkiem, że dostawa jest w cenie.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 7
+    },
+    {
+      "answer": "That's as far as we can go.",
+      "hint": "To wszystko, na co możemy przystać.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 8
+    },
+    {
+      "answer": "I'd rather you didn't share these figures yet.",
+      "hint": "Wolałbym, żebyś jeszcze nie udostępniał tych liczb.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 9
+    },
+    {
+      "answer": "What would it take to reach an agreement?",
+      "hint": "Co musiałoby się stać, żebyśmy doszli do porozumienia?",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 10
+    },
+    {
+      "answer": "Could we settle on a fixed price?",
+      "hint": "Czy moglibyśmy uzgodnić stałą cenę?",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 11
+    },
+    {
+      "answer": "We're open to alternatives.",
+      "hint": "Jesteśmy otwarci na inne rozwiązania.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 12
+    },
+    {
+      "answer": "Let's put the agreement in writing.",
+      "hint": "Spiszmy nasze ustalenia.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 13
+    },
+    {
+      "answer": "Neither side is prepared to give in.",
+      "hint": "Żadna ze stron nie jest gotowa ustąpić.",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 14
+    },
+    {
+      "answer": "Sales rose by ten percent.",
+      "hint": "Sprzedaż wzrosła o dziesięć procent.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 6
+    },
+    {
+      "answer": "The rate fell to five percent.",
+      "hint": "Wskaźnik spadł do pięciu procent.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 7
+    },
+    {
+      "answer": "Demand has been rising steadily since March.",
+      "hint": "Od marca popyt systematycznie rośnie.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 8
+    },
+    {
+      "answer": "The number of visitors doubled in a year.",
+      "hint": "W ciągu roku liczba odwiedzających się podwoiła.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 9
+    },
+    {
+      "answer": "Rent accounts for a third of my income.",
+      "hint": "Czynsz pochłania jedną trzecią moich dochodów.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 10
+    },
+    {
+      "answer": "The gap is wider than we expected.",
+      "hint": "Różnica jest większa, niż się spodziewaliśmy.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 11
+    },
+    {
+      "answer": "Sales peaked in July before falling slightly.",
+      "hint": "Sprzedaż osiągnęła szczyt w lipcu, po czym nieznacznie spadła.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 12
+    },
+    {
+      "answer": "The fall was partly due to higher prices.",
+      "hint": "Spadek wynikał częściowo z wyższych cen.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 13
+    },
+    {
+      "answer": "The figures should be treated with caution.",
+      "hint": "Do tych danych należy podchodzić ostrożnie.",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 14
+    },
+    {
+      "answer": "I'm writing to enquire about the vacancy.",
+      "hint": "Piszę z zapytaniem o wolne stanowisko.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 6
+    },
+    {
+      "answer": "I'd appreciate it if you could confirm receipt.",
+      "hint": "Byłbym wdzięczny za potwierdzenie odbioru.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 7
+    },
+    {
+      "answer": "Please find the revised schedule attached.",
+      "hint": "W załączeniu przesyłam poprawiony harmonogram.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 8
+    },
+    {
+      "answer": "I regret to inform you that your application was unsuccessful.",
+      "hint": "Z przykrością informuję, że Państwa wniosek został odrzucony.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 9
+    },
+    {
+      "answer": "We apologize for any inconvenience caused.",
+      "hint": "Przepraszamy za wszelkie spowodowane niedogodności.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 10
+    },
+    {
+      "answer": "The matter is being investigated.",
+      "hint": "Sprawa jest obecnie badana.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 11
+    },
+    {
+      "answer": "You'll be notified once a decision has been made.",
+      "hint": "Gdy zapadnie decyzja, otrzymają Państwo powiadomienie.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 12
+    },
+    {
+      "answer": "Please let me know whether this arrangement suits you.",
+      "hint": "Proszę dać mi znać, czy takie rozwiązanie Państwu odpowiada.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 13
+    },
+    {
+      "answer": "I look forward to hearing from you.",
+      "hint": "Czekam z zainteresowaniem na Państwa odpowiedź.",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 14
+    },
+    {
+      "answer": "I used to take the bus, but now I cycle.",
+      "hint": "Dawniej jeździłem autobusem, a teraz jeżdżę rowerem.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 6
+    },
+    {
+      "answer": "I'm used to working under pressure.",
+      "hint": "Jestem przyzwyczajony do pracy pod presją.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 7
+    },
+    {
+      "answer": "It took me a while to get used to driving on the left.",
+      "hint": "Trochę trwało, zanim przywykłem do jazdy lewą stroną.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 8
+    },
+    {
+      "answer": "By Friday, I'll have finished the course.",
+      "hint": "Do piątku skończę kurs.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 9
+    },
+    {
+      "answer": "This time tomorrow, we'll be flying over Italy.",
+      "hint": "Jutro o tej porze będziemy lecieć nad Włochami.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 10
+    },
+    {
+      "answer": "I had my bike repaired yesterday.",
+      "hint": "Wczoraj naprawiono mi rower.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 11
+    },
+    {
+      "answer": "My hours have been cut in half.",
+      "hint": "Liczbę moich godzin pracy zmniejszono o połowę.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 12
+    },
+    {
+      "answer": "The more I practise, the easier it gets.",
+      "hint": "Im więcej ćwiczę, tym łatwiejsze się to staje.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 13
+    },
+    {
+      "answer": "It's about time we changed our approach.",
+      "hint": "Najwyższy czas zmienić podejście.",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 14
+    }
+  ]
+}

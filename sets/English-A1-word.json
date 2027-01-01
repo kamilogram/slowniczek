@@ -1,0 +1,736 @@
+{
+  "name": "A1 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "A1",
+  "type": "word",
+  "words": [
+    {
+      "answer": "hello",
+      "hint": "cześć (na powitanie)",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 0
+    },
+    {
+      "answer": "goodbye",
+      "hint": "do widzenia",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 1
+    },
+    {
+      "answer": "first name",
+      "hint": "imię",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 2
+    },
+    {
+      "answer": "last name",
+      "hint": "nazwisko",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 3
+    },
+    {
+      "answer": "country",
+      "hint": "kraj",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 4
+    },
+    {
+      "answer": "city",
+      "hint": "miasto (duże)",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 5
+    },
+    {
+      "answer": "age",
+      "hint": "wiek osoby",
+      "lesson": "Poznajmy się",
+      "unit": 1,
+      "order": 6
+    },
+    {
+      "answer": "yes",
+      "hint": "tak (potwierdzenie)",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 0
+    },
+    {
+      "answer": "no",
+      "hint": "nie (odpowiedź przecząca)",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 1
+    },
+    {
+      "answer": "please",
+      "hint": "proszę (przy prośbie)",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 2
+    },
+    {
+      "answer": "thank you",
+      "hint": "dziękuję",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 3
+    },
+    {
+      "answer": "sorry",
+      "hint": "przepraszam (wyrażając żal)",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 4
+    },
+    {
+      "answer": "slowly",
+      "hint": "powoli",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 5
+    },
+    {
+      "answer": "again",
+      "hint": "ponownie",
+      "lesson": "Pierwsza rozmowa po angielsku",
+      "unit": 2,
+      "order": 6
+    },
+    {
+      "answer": "zero",
+      "hint": "zero",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 0
+    },
+    {
+      "answer": "one",
+      "hint": "jeden",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 1
+    },
+    {
+      "answer": "two",
+      "hint": "dwa",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 2
+    },
+    {
+      "answer": "three",
+      "hint": "trzy",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 3
+    },
+    {
+      "answer": "four",
+      "hint": "cztery",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 4
+    },
+    {
+      "answer": "five",
+      "hint": "pięć",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 5
+    },
+    {
+      "answer": "six",
+      "hint": "sześć",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 6
+    },
+    {
+      "answer": "seven",
+      "hint": "siedem",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 7
+    },
+    {
+      "answer": "eight",
+      "hint": "osiem",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 8
+    },
+    {
+      "answer": "nine",
+      "hint": "dziewięć",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 9
+    },
+    {
+      "answer": "ten",
+      "hint": "dziesięć",
+      "lesson": "Liczby i zakupy",
+      "unit": 3,
+      "order": 10
+    },
+    {
+      "answer": "Monday",
+      "hint": "poniedziałek",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 0
+    },
+    {
+      "answer": "Tuesday",
+      "hint": "wtorek",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 1
+    },
+    {
+      "answer": "Wednesday",
+      "hint": "środa",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 2
+    },
+    {
+      "answer": "Thursday",
+      "hint": "czwartek",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 3
+    },
+    {
+      "answer": "Friday",
+      "hint": "piątek",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 4
+    },
+    {
+      "answer": "Saturday",
+      "hint": "sobota",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 5
+    },
+    {
+      "answer": "Sunday",
+      "hint": "niedziela",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 6
+    },
+    {
+      "answer": "today",
+      "hint": "dzisiaj",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 7
+    },
+    {
+      "answer": "tomorrow",
+      "hint": "jutro",
+      "lesson": "Dni tygodnia i godziny",
+      "unit": 4,
+      "order": 8
+    },
+    {
+      "answer": "morning",
+      "hint": "poranek",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 0
+    },
+    {
+      "answer": "afternoon",
+      "hint": "popołudnie",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 1
+    },
+    {
+      "answer": "evening",
+      "hint": "wieczór",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 2
+    },
+    {
+      "answer": "breakfast",
+      "hint": "śniadanie",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 3
+    },
+    {
+      "answer": "always",
+      "hint": "zawsze",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 4
+    },
+    {
+      "answer": "sometimes",
+      "hint": "czasami",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 5
+    },
+    {
+      "answer": "never",
+      "hint": "nigdy",
+      "lesson": "Mój dzień i zwyczaje",
+      "unit": 5,
+      "order": 6
+    },
+    {
+      "answer": "under",
+      "hint": "pod (niżej niż coś)",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 0
+    },
+    {
+      "answer": "behind",
+      "hint": "za (z tyłu)",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 1
+    },
+    {
+      "answer": "between",
+      "hint": "pomiędzy",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 2
+    },
+    {
+      "answer": "across from",
+      "hint": "naprzeciwko (po drugiej stronie)",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 3
+    },
+    {
+      "answer": "on the left",
+      "hint": "po lewej stronie",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 4
+    },
+    {
+      "answer": "on the right",
+      "hint": "po prawej stronie",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 5
+    },
+    {
+      "answer": "bus stop",
+      "hint": "przystanek autobusowy",
+      "lesson": "Gdzie to jest?",
+      "unit": 6,
+      "order": 6
+    },
+    {
+      "answer": "water",
+      "hint": "woda",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 0
+    },
+    {
+      "answer": "milk",
+      "hint": "mleko",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 1
+    },
+    {
+      "answer": "bread",
+      "hint": "chleb",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 2
+    },
+    {
+      "answer": "cheese",
+      "hint": "ser",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 3
+    },
+    {
+      "answer": "apple",
+      "hint": "jabłko",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 4
+    },
+    {
+      "answer": "egg",
+      "hint": "jajko",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 5
+    },
+    {
+      "answer": "hungry",
+      "hint": "głodny",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 6
+    },
+    {
+      "answer": "a glass of water",
+      "hint": "szklanka wody",
+      "lesson": "W kawiarni",
+      "unit": 7,
+      "order": 7
+    },
+    {
+      "answer": "red",
+      "hint": "czerwony",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 0
+    },
+    {
+      "answer": "blue",
+      "hint": "niebieski",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 1
+    },
+    {
+      "answer": "green",
+      "hint": "zielony",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 2
+    },
+    {
+      "answer": "yellow",
+      "hint": "żółty",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 3
+    },
+    {
+      "answer": "white",
+      "hint": "biały",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 4
+    },
+    {
+      "answer": "black",
+      "hint": "czarny",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 5
+    },
+    {
+      "answer": "shoes",
+      "hint": "buty",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 6
+    },
+    {
+      "answer": "dress",
+      "hint": "sukienka",
+      "lesson": "Kolory, ubrania i to, co robię teraz",
+      "unit": 8,
+      "order": 7
+    },
+    {
+      "answer": "spring",
+      "hint": "wiosna",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 0
+    },
+    {
+      "answer": "summer",
+      "hint": "lato",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 1
+    },
+    {
+      "answer": "autumn",
+      "hint": "jesień",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 2
+    },
+    {
+      "answer": "winter",
+      "hint": "zima",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 3
+    },
+    {
+      "answer": "windy",
+      "hint": "wietrznie",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 4
+    },
+    {
+      "answer": "sunny",
+      "hint": "słonecznie",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 5
+    },
+    {
+      "answer": "cloudy",
+      "hint": "pochmurno",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 6
+    },
+    {
+      "answer": "snow",
+      "hint": "śnieg",
+      "lesson": "Pogoda i pory roku",
+      "unit": 9,
+      "order": 7
+    },
+    {
+      "answer": "eleven",
+      "hint": "jedenaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 0
+    },
+    {
+      "answer": "twelve",
+      "hint": "dwanaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 1
+    },
+    {
+      "answer": "thirteen",
+      "hint": "trzynaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 2
+    },
+    {
+      "answer": "fourteen",
+      "hint": "czternaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 3
+    },
+    {
+      "answer": "fifteen",
+      "hint": "piętnaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 4
+    },
+    {
+      "answer": "sixteen",
+      "hint": "szesnaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 5
+    },
+    {
+      "answer": "seventeen",
+      "hint": "siedemnaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 6
+    },
+    {
+      "answer": "eighteen",
+      "hint": "osiemnaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 7
+    },
+    {
+      "answer": "nineteen",
+      "hint": "dziewiętnaście",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 8
+    },
+    {
+      "answer": "twenty",
+      "hint": "dwadzieścia",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 9
+    },
+    {
+      "answer": "thirty",
+      "hint": "trzydzieści",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 10
+    },
+    {
+      "answer": "one hundred",
+      "hint": "sto",
+      "lesson": "Liczymy dalej i podajemy daty",
+      "unit": 10,
+      "order": 11
+    },
+    {
+      "answer": "January",
+      "hint": "styczeń",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 0
+    },
+    {
+      "answer": "February",
+      "hint": "luty",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 1
+    },
+    {
+      "answer": "March",
+      "hint": "marzec",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 2
+    },
+    {
+      "answer": "April",
+      "hint": "kwiecień",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 3
+    },
+    {
+      "answer": "May",
+      "hint": "maj",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 4
+    },
+    {
+      "answer": "June",
+      "hint": "czerwiec",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 5
+    },
+    {
+      "answer": "July",
+      "hint": "lipiec",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 6
+    },
+    {
+      "answer": "August",
+      "hint": "sierpień",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 7
+    },
+    {
+      "answer": "September",
+      "hint": "wrzesień",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 8
+    },
+    {
+      "answer": "October",
+      "hint": "październik",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 9
+    },
+    {
+      "answer": "November",
+      "hint": "listopad",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 10
+    },
+    {
+      "answer": "December",
+      "hint": "grudzień",
+      "lesson": "Kalendarz",
+      "unit": 11,
+      "order": 11
+    },
+    {
+      "answer": "kitchen",
+      "hint": "kuchnia (pomieszczenie)",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 0
+    },
+    {
+      "answer": "bathroom",
+      "hint": "łazienka",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 1
+    },
+    {
+      "answer": "bedroom",
+      "hint": "sypialnia",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 2
+    },
+    {
+      "answer": "living room",
+      "hint": "salon w mieszkaniu",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 3
+    },
+    {
+      "answer": "window",
+      "hint": "okno",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 4
+    },
+    {
+      "answer": "chair",
+      "hint": "krzesło",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 5
+    },
+    {
+      "answer": "table",
+      "hint": "stół",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 6
+    },
+    {
+      "answer": "bed",
+      "hint": "łóżko",
+      "lesson": "Mój dom i moje rzeczy",
+      "unit": 12,
+      "order": 7
+    }
+  ]
+}

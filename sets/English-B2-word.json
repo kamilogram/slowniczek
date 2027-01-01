@@ -1,0 +1,260 @@
+{
+  "name": "B2 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "B2",
+  "type": "word",
+  "words": [
+    {
+      "answer": "whereas",
+      "hint": "podczas gdy (kontrast)",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 0
+    },
+    {
+      "answer": "on the other hand",
+      "hint": "z drugiej strony (kontrargument)",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 1
+    },
+    {
+      "answer": "a trade-off",
+      "hint": "kompromis między sprzecznymi celami",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 2
+    },
+    {
+      "answer": "to outweigh",
+      "hint": "przeważać nad czymś",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 3
+    },
+    {
+      "answer": "a long-term benefit",
+      "hint": "długofalowa korzyść",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 4
+    },
+    {
+      "answer": "to take into account",
+      "hint": "wziąć pod uwagę",
+      "lesson": "Argumenty za i przeciw",
+      "unit": 22,
+      "order": 5
+    },
+    {
+      "answer": "in hindsight",
+      "hint": "patrząc z perspektywy czasu",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 0
+    },
+    {
+      "answer": "a missed opportunity",
+      "hint": "niewykorzystana okazja",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 1
+    },
+    {
+      "answer": "to jump to conclusions",
+      "hint": "wyciągać pochopne wnioski",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 2
+    },
+    {
+      "answer": "to rule out",
+      "hint": "wykluczyć możliwość",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 3
+    },
+    {
+      "answer": "bound to happen",
+      "hint": "coś, co musi się wydarzyć",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 4
+    },
+    {
+      "answer": "highly unlikely",
+      "hint": "wysoce nieprawdopodobne",
+      "lesson": "Przypuszczenia i żal",
+      "unit": 23,
+      "order": 5
+    },
+    {
+      "answer": "a deadline",
+      "hint": "ostateczny termin wykonania zadania",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 0
+    },
+    {
+      "answer": "a concession",
+      "hint": "ustępstwo w negocjacjach",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 1
+    },
+    {
+      "answer": "common ground",
+      "hint": "wspólna płaszczyzna porozumienia",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 2
+    },
+    {
+      "answer": "provided that",
+      "hint": "pod warunkiem że",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 3
+    },
+    {
+      "answer": "to meet halfway",
+      "hint": "pójść na obustronny kompromis",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 4
+    },
+    {
+      "answer": "to back down",
+      "hint": "ustąpić, wycofać się ze stanowiska",
+      "lesson": "Negocjowanie i ustalanie zasad",
+      "unit": 24,
+      "order": 5
+    },
+    {
+      "answer": "a sharp decline",
+      "hint": "gwałtowny spadek",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 0
+    },
+    {
+      "answer": "a steady rise",
+      "hint": "systematyczny wzrost",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 1
+    },
+    {
+      "answer": "roughly half",
+      "hint": "mniej więcej połowa",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 2
+    },
+    {
+      "answer": "to level off",
+      "hint": "ustabilizować się po zmianie",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 3
+    },
+    {
+      "answer": "to account for",
+      "hint": "stanowić część całości",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 4
+    },
+    {
+      "answer": "compared with",
+      "hint": "w porównaniu z",
+      "lesson": "Dane, trendy i przyczyny",
+      "unit": 25,
+      "order": 5
+    },
+    {
+      "answer": "an enquiry",
+      "hint": "zapytanie o informacje",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 0
+    },
+    {
+      "answer": "an attachment",
+      "hint": "załącznik do wiadomości",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 1
+    },
+    {
+      "answer": "on behalf of",
+      "hint": "w imieniu kogoś",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 2
+    },
+    {
+      "answer": "at your earliest convenience",
+      "hint": "gdy tylko będzie to dla Państwa dogodne",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 3
+    },
+    {
+      "answer": "to follow up on",
+      "hint": "wrócić do sprawy, by sprawdzić jej dalszy bieg",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 4
+    },
+    {
+      "answer": "to keep someone posted",
+      "hint": "informować kogoś na bieżąco",
+      "lesson": "Korespondencja i język formalny",
+      "unit": 26,
+      "order": 5
+    },
+    {
+      "answer": "to get used to",
+      "hint": "przyzwyczaić się do czegoś",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 0
+    },
+    {
+      "answer": "to be used to",
+      "hint": "być przyzwyczajonym do czegoś",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 1
+    },
+    {
+      "answer": "to cut down on",
+      "hint": "ograniczyć spożycie lub użycie czegoś",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 2
+    },
+    {
+      "answer": "to catch up on",
+      "hint": "nadrobić zaległości w czymś",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 3
+    },
+    {
+      "answer": "to keep up with",
+      "hint": "dotrzymywać komuś lub czemuś tempa",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 4
+    },
+    {
+      "answer": "to fall behind",
+      "hint": "zostać w tyle z pracą lub nauką",
+      "lesson": "Opisywanie zmian i przyzwyczajeń",
+      "unit": 27,
+      "order": 5
+    }
+  ]
+}

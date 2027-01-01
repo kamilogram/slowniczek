@@ -1,0 +1,309 @@
+{
+  "name": "A2 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "A2",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "Where were you yesterday?",
+      "hint": "Gdzie wczoraj byłeś?",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 6
+    },
+    {
+      "answer": "I was at the library.",
+      "hint": "Byłem w bibliotece.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 7
+    },
+    {
+      "answer": "We went there on foot.",
+      "hint": "Poszliśmy tam pieszo.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 8
+    },
+    {
+      "answer": "Did you find your phone?",
+      "hint": "Czy znalazłeś swój telefon?",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 9
+    },
+    {
+      "answer": "I didn't see your message.",
+      "hint": "Nie widziałem twojej wiadomości.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 10
+    },
+    {
+      "answer": "Who called you last night?",
+      "hint": "Kto do ciebie wczoraj wieczorem dzwonił?",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 11
+    },
+    {
+      "answer": "I was cooking when you called.",
+      "hint": "Gotowałem, gdy zadzwoniłeś.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 12
+    },
+    {
+      "answer": "While we were waiting, it started to snow.",
+      "hint": "Kiedy czekaliśmy, zaczął padać śnieg.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 13
+    },
+    {
+      "answer": "We got home before dark.",
+      "hint": "Dotarliśmy do domu przed zmrokiem.",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 14
+    },
+    {
+      "answer": "Which one do you prefer?",
+      "hint": "Który z nich wolisz?",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 7
+    },
+    {
+      "answer": "This train is faster than the bus.",
+      "hint": "Ten pociąg jest szybszy niż autobus.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 8
+    },
+    {
+      "answer": "My room is as big as yours.",
+      "hint": "Mój pokój jest tak duży jak twój.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 9
+    },
+    {
+      "answer": "It's not as noisy here.",
+      "hint": "Tutaj nie jest tak głośno.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 10
+    },
+    {
+      "answer": "This is the cheapest ticket.",
+      "hint": "To najtańszy bilet.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 11
+    },
+    {
+      "answer": "We need a bigger table.",
+      "hint": "Potrzebujemy większego stołu.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 12
+    },
+    {
+      "answer": "Is it warm enough to swim?",
+      "hint": "Czy jest wystarczająco ciepło, żeby pływać?",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 13
+    },
+    {
+      "answer": "I'd rather walk.",
+      "hint": "Wolę pójść pieszo.",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 14
+    },
+    {
+      "answer": "Are you free on Saturday?",
+      "hint": "Masz czas w sobotę?",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 6
+    },
+    {
+      "answer": "Would you like to join us?",
+      "hint": "Masz ochotę do nas dołączyć?",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 7
+    },
+    {
+      "answer": "I'd love to, but I'm busy.",
+      "hint": "Bardzo chętnie, ale mam już zajęcie.",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 8
+    },
+    {
+      "answer": "How about Sunday instead?",
+      "hint": "A może zamiast tego w niedzielę?",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 9
+    },
+    {
+      "answer": "We're meeting at noon.",
+      "hint": "Spotykamy się w południe.",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 10
+    },
+    {
+      "answer": "I'm going to visit my aunt.",
+      "hint": "Zamierzam odwiedzić ciocię.",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 11
+    },
+    {
+      "answer": "I'll bring some juice.",
+      "hint": "Przyniosę trochę soku.",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 12
+    },
+    {
+      "answer": "Shall we meet outside the cinema?",
+      "hint": "Może spotkamy się przed kinem?",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 13
+    },
+    {
+      "answer": "Let me know by Friday.",
+      "hint": "Daj mi znać do piątku.",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 14
+    },
+    {
+      "answer": "I feel dizzy.",
+      "hint": "Kręci mi się w głowie.",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 7
+    },
+    {
+      "answer": "What's the matter?",
+      "hint": "Co ci dolega?",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 8
+    },
+    {
+      "answer": "My back hurts.",
+      "hint": "Bolą mnie plecy.",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 9
+    },
+    {
+      "answer": "How long have you felt like this?",
+      "hint": "Od jak dawna tak się czujesz?",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 10
+    },
+    {
+      "answer": "I've had a cough since Monday.",
+      "hint": "Kaszlę od poniedziałku.",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 11
+    },
+    {
+      "answer": "You should get some rest.",
+      "hint": "Powinieneś trochę odpocząć.",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 12
+    },
+    {
+      "answer": "Do I have to wait here?",
+      "hint": "Czy muszę tutaj czekać?",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 13
+    },
+    {
+      "answer": "You don't have to stay.",
+      "hint": "Nie musisz zostawać.",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 14
+    },
+    {
+      "answer": "How many eggs do we need?",
+      "hint": "Ilu jajek potrzebujemy?",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 6
+    },
+    {
+      "answer": "How much rice is left?",
+      "hint": "Ile ryżu zostało?",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 7
+    },
+    {
+      "answer": "There isn't any butter left.",
+      "hint": "Nie zostało już ani trochę masła.",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 8
+    },
+    {
+      "answer": "We have enough flour.",
+      "hint": "Mamy wystarczająco dużo mąki.",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 9
+    },
+    {
+      "answer": "Can you take out the rubbish?",
+      "hint": "Czy możesz wynieść śmieci?",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 10
+    },
+    {
+      "answer": "I've just washed the dishes.",
+      "hint": "Właśnie pozmywałem naczynia.",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 11
+    },
+    {
+      "answer": "I haven't done the laundry yet.",
+      "hint": "Jeszcze nie zrobiłem prania.",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 12
+    },
+    {
+      "answer": "Have you ever made bread?",
+      "hint": "Czy kiedykolwiek piekłeś chleb?",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 13
+    },
+    {
+      "answer": "We've already had lunch.",
+      "hint": "Już jedliśmy lunch.",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 14
+    }
+  ]
+}

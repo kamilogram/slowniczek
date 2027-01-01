@@ -1,0 +1,176 @@
+{
+  "name": "B1 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "B1",
+  "type": "word",
+  "words": [
+    {
+      "answer": "unless",
+      "hint": "chyba że, jeśli nie",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 0
+    },
+    {
+      "answer": "as soon as",
+      "hint": "jak tylko",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 1
+    },
+    {
+      "answer": "in case",
+      "hint": "na wypadek gdyby",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 2
+    },
+    {
+      "answer": "otherwise",
+      "hint": "w przeciwnym razie",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 3
+    },
+    {
+      "answer": "to run out of",
+      "hint": "wyczerpać zapas czegoś",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 4
+    },
+    {
+      "answer": "to put off",
+      "hint": "odłożyć coś na później",
+      "lesson": "Warunki, rady i konsekwencje",
+      "unit": 18,
+      "order": 5
+    },
+    {
+      "answer": "by the time",
+      "hint": "do czasu gdy",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 0
+    },
+    {
+      "answer": "meanwhile",
+      "hint": "tymczasem, w tym samym czasie",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 1
+    },
+    {
+      "answer": "shortly afterwards",
+      "hint": "wkrótce potem",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 2
+    },
+    {
+      "answer": "to turn out well",
+      "hint": "dobrze się skończyć",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 3
+    },
+    {
+      "answer": "to point out",
+      "hint": "zwrócić na coś uwagę",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 4
+    },
+    {
+      "answer": "to bring up",
+      "hint": "poruszyć temat",
+      "lesson": "Opowieść i relacjonowanie rozmowy",
+      "unit": 19,
+      "order": 5
+    },
+    {
+      "answer": "a refund",
+      "hint": "zwrot pieniędzy za zakup",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 0
+    },
+    {
+      "answer": "a replacement",
+      "hint": "egzemplarz na wymianę",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 1
+    },
+    {
+      "answer": "a faulty charger",
+      "hint": "wadliwa ładowarka",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 2
+    },
+    {
+      "answer": "proof of purchase",
+      "hint": "dowód zakupu",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 3
+    },
+    {
+      "answer": "under warranty",
+      "hint": "na gwarancji",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 4
+    },
+    {
+      "answer": "to sort something out",
+      "hint": "rozwiązać problem, załatwić sprawę",
+      "lesson": "Reklamacja i szukanie rozwiązania",
+      "unit": 20,
+      "order": 5
+    },
+    {
+      "answer": "in my view",
+      "hint": "moim zdaniem",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 0
+    },
+    {
+      "answer": "the main reason",
+      "hint": "główny powód",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 1
+    },
+    {
+      "answer": "for instance",
+      "hint": "na przykład (zwrot do podania przykładu)",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 2
+    },
+    {
+      "answer": "a drawback",
+      "hint": "wada rozwiązania",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 3
+    },
+    {
+      "answer": "to agree with someone",
+      "hint": "zgadzać się z kimś",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 4
+    },
+    {
+      "answer": "to depend on",
+      "hint": "zależeć od",
+      "lesson": "Wyrażanie opinii i wyjaśnianie",
+      "unit": 21,
+      "order": 5
+    }
+  ]
+}

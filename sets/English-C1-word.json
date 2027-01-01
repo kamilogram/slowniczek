@@ -1,0 +1,344 @@
+{
+  "name": "C1 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "C1",
+  "type": "word",
+  "words": [
+    {
+      "answer": "arguably",
+      "hint": "jak można zasadnie twierdzić",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 0
+    },
+    {
+      "answer": "a caveat",
+      "hint": "zastrzeżenie ograniczające ważność stwierdzenia",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 1
+    },
+    {
+      "answer": "tentative findings",
+      "hint": "wstępne, niepewne ustalenia",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 2
+    },
+    {
+      "answer": "on the face of it",
+      "hint": "na pierwszy rzut oka, sądząc po pozorach",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 3
+    },
+    {
+      "answer": "to lend credence to",
+      "hint": "uwiarygodnić twierdzenie",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 4
+    },
+    {
+      "answer": "to overstate the case",
+      "hint": "przesadzić w swojej argumentacji",
+      "lesson": "Ostrożne formułowanie wniosków",
+      "unit": 28,
+      "order": 5
+    },
+    {
+      "answer": "under no circumstances",
+      "hint": "pod żadnym pozorem",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 0
+    },
+    {
+      "answer": "not until then",
+      "hint": "dopiero wtedy",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 1
+    },
+    {
+      "answer": "little did I know",
+      "hint": "nie miałem wtedy pojęcia",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 2
+    },
+    {
+      "answer": "no sooner … than …",
+      "hint": "ledwie …, a już …",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 3
+    },
+    {
+      "answer": "only in retrospect",
+      "hint": "dopiero z perspektywy czasu",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 4
+    },
+    {
+      "answer": "on no account",
+      "hint": "w żadnym wypadku",
+      "lesson": "Inwersja i nacisk",
+      "unit": 29,
+      "order": 5
+    },
+    {
+      "answer": "a contingency plan",
+      "hint": "plan na wypadek nieprzewidzianych okoliczności",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 0
+    },
+    {
+      "answer": "a prerequisite",
+      "hint": "warunek wstępny",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 1
+    },
+    {
+      "answer": "a foregone conclusion",
+      "hint": "z góry przesądzony wynik",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 2
+    },
+    {
+      "answer": "barring unforeseen circumstances",
+      "hint": "o ile nie zajdą nieprzewidziane okoliczności",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 3
+    },
+    {
+      "answer": "in the unlikely event of",
+      "hint": "w mało prawdopodobnym przypadku wystąpienia czegoś",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 4
+    },
+    {
+      "answer": "to hinge on",
+      "hint": "zależeć w decydującym stopniu od",
+      "lesson": "Warunki i scenariusze alternatywne",
+      "unit": 30,
+      "order": 5
+    },
+    {
+      "answer": "a recurring theme",
+      "hint": "powracający motyw",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 0
+    },
+    {
+      "answer": "a line of reasoning",
+      "hint": "tok rozumowania",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 1
+    },
+    {
+      "answer": "a discrepancy",
+      "hint": "rozbieżność między danymi lub relacjami",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 2
+    },
+    {
+      "answer": "to corroborate an account",
+      "hint": "potwierdzić czyjąś relację niezależnym dowodem",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 3
+    },
+    {
+      "answer": "to reconcile conflicting views",
+      "hint": "pogodzić sprzeczne poglądy",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 4
+    },
+    {
+      "answer": "taken together",
+      "hint": "rozpatrywane łącznie",
+      "lesson": "Synteza tekstów i źródeł",
+      "unit": 31,
+      "order": 5
+    },
+    {
+      "answer": "to take issue with",
+      "hint": "zakwestionować określony punkt",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 0
+    },
+    {
+      "answer": "to have reservations about",
+      "hint": "mieć zastrzeżenia do",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 1
+    },
+    {
+      "answer": "to concede a point",
+      "hint": "przyznać komuś rację w danej kwestii",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 2
+    },
+    {
+      "answer": "to put it mildly",
+      "hint": "delikatnie mówiąc",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 3
+    },
+    {
+      "answer": "with all due respect",
+      "hint": "z całym należnym szacunkiem",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 4
+    },
+    {
+      "answer": "a sticking point",
+      "hint": "kwestia sporna utrudniająca porozumienie",
+      "lesson": "Dyplomatyczny sprzeciw",
+      "unit": 32,
+      "order": 5
+    },
+    {
+      "answer": "to pose a threat",
+      "hint": "stanowić zagrożenie",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 0
+    },
+    {
+      "answer": "to dispel doubts",
+      "hint": "rozwiać wątpliwości",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 1
+    },
+    {
+      "answer": "to exercise discretion",
+      "hint": "kierować się własnym osądem",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 2
+    },
+    {
+      "answer": "to incur costs",
+      "hint": "ponieść koszty",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 3
+    },
+    {
+      "answer": "to strike a balance",
+      "hint": "znaleźć równowagę",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 4
+    },
+    {
+      "answer": "to set a precedent",
+      "hint": "stworzyć precedens",
+      "lesson": "Precyzyjne połączenia wyrazowe",
+      "unit": 33,
+      "order": 5
+    },
+    {
+      "answer": "in light of",
+      "hint": "w świetle czegoś",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 0
+    },
+    {
+      "answer": "by contrast",
+      "hint": "dla kontrastu",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 1
+    },
+    {
+      "answer": "in the absence of",
+      "hint": "wobec braku czegoś",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 2
+    },
+    {
+      "answer": "notwithstanding",
+      "hint": "pomimo (formalnie)",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 3
+    },
+    {
+      "answer": "in doing so",
+      "hint": "czyniąc to",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 4
+    },
+    {
+      "answer": "by the same token",
+      "hint": "na tej samej zasadzie",
+      "lesson": "Skracanie zdań i spójność tekstu",
+      "unit": 34,
+      "order": 5
+    },
+    {
+      "answer": "in layman's terms",
+      "hint": "językiem zrozumiałym dla niespecjalisty",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 0
+    },
+    {
+      "answer": "the crux of the matter",
+      "hint": "sedno sprawy",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 1
+    },
+    {
+      "answer": "a rough analogy",
+      "hint": "przybliżona analogia",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 2
+    },
+    {
+      "answer": "to put things into perspective",
+      "hint": "pokazać coś w odpowiedniej skali",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 3
+    },
+    {
+      "answer": "to break something down",
+      "hint": "rozłożyć coś na prostsze elementy",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 4
+    },
+    {
+      "answer": "to clear up a misunderstanding",
+      "hint": "wyjaśnić nieporozumienie",
+      "lesson": "Mediacja i wyjaśnianie złożonych spraw",
+      "unit": 35,
+      "order": 5
+    }
+  ]
+}

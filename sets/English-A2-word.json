@@ -1,0 +1,232 @@
+{
+  "name": "A2 · Angielski w praktyce · słownictwo",
+  "language": "en",
+  "level": "A2",
+  "type": "word",
+  "words": [
+    {
+      "answer": "yesterday",
+      "hint": "wczoraj",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 0
+    },
+    {
+      "answer": "last night",
+      "hint": "wczoraj wieczorem lub w nocy",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 1
+    },
+    {
+      "answer": "a week ago",
+      "hint": "tydzień temu",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 2
+    },
+    {
+      "answer": "at first",
+      "hint": "na początku",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 3
+    },
+    {
+      "answer": "all of a sudden",
+      "hint": "znienacka",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 4
+    },
+    {
+      "answer": "a moment later",
+      "hint": "chwilę później",
+      "lesson": "Co się stało wczoraj?",
+      "unit": 13,
+      "order": 5
+    },
+    {
+      "answer": "cheaper",
+      "hint": "tańszy",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 0
+    },
+    {
+      "answer": "more expensive",
+      "hint": "droższy",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 1
+    },
+    {
+      "answer": "better",
+      "hint": "lepszy",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 2
+    },
+    {
+      "answer": "worse",
+      "hint": "gorszy",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 3
+    },
+    {
+      "answer": "the best",
+      "hint": "najlepszy",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 4
+    },
+    {
+      "answer": "too small",
+      "hint": "za mały",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 5
+    },
+    {
+      "answer": "big enough",
+      "hint": "wystarczająco duży",
+      "lesson": "Porównujemy i wybieramy",
+      "unit": 14,
+      "order": 6
+    },
+    {
+      "answer": "the day after tomorrow",
+      "hint": "pojutrze",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 0
+    },
+    {
+      "answer": "next weekend",
+      "hint": "w przyszły weekend",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 1
+    },
+    {
+      "answer": "tonight",
+      "hint": "dzisiaj wieczorem",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 2
+    },
+    {
+      "answer": "free time",
+      "hint": "czas wolny",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 3
+    },
+    {
+      "answer": "to invite",
+      "hint": "zapraszać",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 4
+    },
+    {
+      "answer": "to cancel",
+      "hint": "odwołać, np. spotkanie",
+      "lesson": "Plany i zaproszenia",
+      "unit": 15,
+      "order": 5
+    },
+    {
+      "answer": "a sore throat",
+      "hint": "ból gardła",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 0
+    },
+    {
+      "answer": "a runny nose",
+      "hint": "katar",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 1
+    },
+    {
+      "answer": "a cough",
+      "hint": "kaszel",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 2
+    },
+    {
+      "answer": "a fever",
+      "hint": "gorączka",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 3
+    },
+    {
+      "answer": "a headache",
+      "hint": "ból głowy",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 4
+    },
+    {
+      "answer": "a pharmacy",
+      "hint": "apteka",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 5
+    },
+    {
+      "answer": "an appointment",
+      "hint": "umówiona wizyta",
+      "lesson": "Zdrowie i proste zalecenia",
+      "unit": 16,
+      "order": 6
+    },
+    {
+      "answer": "a loaf of bread",
+      "hint": "bochenek chleba",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 0
+    },
+    {
+      "answer": "a carton of milk",
+      "hint": "karton mleka",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 1
+    },
+    {
+      "answer": "a few",
+      "hint": "kilka (rzeczy policzalnych)",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 2
+    },
+    {
+      "answer": "a little water",
+      "hint": "trochę wody",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 3
+    },
+    {
+      "answer": "too much",
+      "hint": "za dużo (rzeczowniki niepoliczalne)",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 4
+    },
+    {
+      "answer": "too many",
+      "hint": "za wiele (rzeczowniki policzalne)",
+      "lesson": "Ilości i codzienne obowiązki",
+      "unit": 17,
+      "order": 5
+    }
+  ]
+}

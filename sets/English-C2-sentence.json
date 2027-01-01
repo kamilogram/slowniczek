@@ -1,0 +1,512 @@
+{
+  "name": "C2 · Angielski w praktyce · zdania",
+  "language": "en",
+  "level": "C2",
+  "type": "sentence",
+  "words": [
+    {
+      "answer": "I don't altogether rule out a compromise.",
+      "hint": "Nie wykluczam całkowicie kompromisu.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 6
+    },
+    {
+      "answer": "His silence was hardly a ringing endorsement.",
+      "hint": "Trudno uznać jego milczenie za wyraz entuzjastycznego poparcia.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 7
+    },
+    {
+      "answer": "She was less angry than disappointed.",
+      "hint": "Była raczej rozczarowana niż zła.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 8
+    },
+    {
+      "answer": "The outcome was predictable, if not inevitable.",
+      "hint": "Wynik był przewidywalny, jeśli nie wręcz nieunikniony.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 9
+    },
+    {
+      "answer": "It's one thing to suspect it and quite another to prove it.",
+      "hint": "Co innego to podejrzewać, a zupełnie co innego udowodnić.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 10
+    },
+    {
+      "answer": "The distinction is one of degree, not of kind.",
+      "hint": "Różnica dotyczy stopnia, a nie rodzaju.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 11
+    },
+    {
+      "answer": "Not everyone who objected opposed the principle itself.",
+      "hint": "Nie każdy, kto zgłosił sprzeciw, był przeciwny samej zasadzie.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 12
+    },
+    {
+      "answer": "He stopped just short of accusing her of lying.",
+      "hint": "Niewiele brakowało, by oskarżył ją o kłamstwo.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 13
+    },
+    {
+      "answer": "That is true only in the narrowest sense.",
+      "hint": "To prawda jedynie w najwęższym znaczeniu tego słowa.",
+      "lesson": "Niuanse znaczeniowe i zakres stwierdzeń",
+      "unit": 36,
+      "order": 14
+    },
+    {
+      "answer": "Calling it a setback would be an understatement.",
+      "hint": "Nazwanie tego niepowodzeniem byłoby dużym niedopowiedzeniem.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 6
+    },
+    {
+      "answer": "So much for our quiet weekend.",
+      "hint": "No i tyle z naszego spokojnego weekendu.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 7
+    },
+    {
+      "answer": "Trust him to arrive just as the work is done.",
+      "hint": "Cały on, zjawia się akurat wtedy, gdy praca jest skończona.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 8
+    },
+    {
+      "answer": "Well, that went beautifully, didn't it?",
+      "hint": "No pięknie nam poszło, prawda? (ironicznie)",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 9
+    },
+    {
+      "answer": "Her raised eyebrow spoke volumes.",
+      "hint": "Jej uniesiona brew mówiła sama za siebie.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 10
+    },
+    {
+      "answer": "He was conspicuous by his absence.",
+      "hint": "Jego nieobecność rzucała się w oczy.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 11
+    },
+    {
+      "answer": "I see tact is still your strong suit.",
+      "hint": "Widzę, że takt nadal jest twoją mocną stroną. (ironicznie)",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 12
+    },
+    {
+      "answer": "The irony was not lost on her.",
+      "hint": "Doskonale dostrzegła ironię tej sytuacji.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 13
+    },
+    {
+      "answer": "His apology left a great deal unsaid.",
+      "hint": "W swoich przeprosinach wiele przemilczał.",
+      "lesson": "Ironia, niedopowiedzenie i aluzja",
+      "unit": 37,
+      "order": 14
+    },
+    {
+      "answer": "Far be it from me to tell you how to do your job.",
+      "hint": "Nie mnie mówić ci, jak masz wykonywać swoją pracę.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 6
+    },
+    {
+      "answer": "I hope I'm not speaking out of turn.",
+      "hint": "Mam nadzieję, że nie mówię czegoś, czego nie powinienem.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 7
+    },
+    {
+      "answer": "If I may be so bold, the premise itself is flawed.",
+      "hint": "Jeśli wolno mi tak śmiało się wyrazić, samo założenie jest błędne.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 8
+    },
+    {
+      "answer": "I wouldn't presume to speak on her behalf.",
+      "hint": "Nie śmiałbym wypowiadać się w jej imieniu.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 9
+    },
+    {
+      "answer": "I meant it as an observation, not a rebuke.",
+      "hint": "Miała to być uwaga, a nie reprymenda.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 10
+    },
+    {
+      "answer": "That came out rather harsher than I intended.",
+      "hint": "Zabrzmiało to nieco ostrzej, niż zamierzałem.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 11
+    },
+    {
+      "answer": "I owe you an apology for the way I put that.",
+      "hint": "Należą ci się przeprosiny za sposób, w jaki to ująłem.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 12
+    },
+    {
+      "answer": "Let's draw a veil over the rest of the evening.",
+      "hint": "Na resztę wieczoru spuśćmy zasłonę milczenia.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 13
+    },
+    {
+      "answer": "I'll leave it to your discretion.",
+      "hint": "Pozostawiam to Państwa uznaniu.",
+      "lesson": "Rejestr wypowiedzi i takt",
+      "unit": 38,
+      "order": 14
+    },
+    {
+      "answer": "The conclusion does not follow from the premise.",
+      "hint": "Wniosek nie wynika z przesłanki.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 6
+    },
+    {
+      "answer": "You're conflating two quite distinct issues.",
+      "hint": "Mylisz ze sobą dwie zupełnie odrębne kwestie.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 7
+    },
+    {
+      "answer": "His argument is persuasive only on its own terms.",
+      "hint": "Jego argument przekonuje tylko wtedy, gdy przyjmie się jego założenia.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 8
+    },
+    {
+      "answer": "The exception undermines the very rule it purports to confirm.",
+      "hint": "Wyjątek podważa właśnie tę regułę, którą rzekomo potwierdza.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 9
+    },
+    {
+      "answer": "The analogy obscures more than it illuminates.",
+      "hint": "Ta analogia więcej zaciemnia, niż wyjaśnia.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 10
+    },
+    {
+      "answer": "To infer intent from outcome alone is a leap of logic.",
+      "hint": "Wnioskowanie o zamiarze wyłącznie na podstawie skutku to nieuprawniony przeskok w rozumowaniu.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 11
+    },
+    {
+      "answer": "That objection cuts both ways.",
+      "hint": "Ten zarzut można skierować przeciwko obu stronom.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 12
+    },
+    {
+      "answer": "The argument stands or falls on that distinction.",
+      "hint": "Od tego rozróżnienia zależy, czy argument się obroni.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 13
+    },
+    {
+      "answer": "Even granting that premise, the conclusion is far from obvious.",
+      "hint": "Nawet jeśli przyjmiemy tę przesłankę, wniosek wcale nie jest oczywisty.",
+      "lesson": "Retoryka i logika argumentów",
+      "unit": 39,
+      "order": 14
+    },
+    {
+      "answer": "The admission opened a can of worms.",
+      "hint": "To wyznanie uruchomiło lawinę kłopotów.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 6
+    },
+    {
+      "answer": "She called his bluff and asked for proof.",
+      "hint": "Sprawdziła, czy blefuje, i poprosiła o dowód.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 7
+    },
+    {
+      "answer": "The deal was dead in the water before talks began.",
+      "hint": "Umowa nie miała szans powodzenia jeszcze przed rozpoczęciem rozmów.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 8
+    },
+    {
+      "answer": "He was left to pick up the pieces.",
+      "hint": "To jemu przyszło naprawiać skutki całej katastrofy.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 9
+    },
+    {
+      "answer": "We'd be cutting off our nose to spite our face.",
+      "hint": "Chcąc zrobić komuś na złość, sami byśmy na tym ucierpieli.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 10
+    },
+    {
+      "answer": "The remark struck a chord with the audience.",
+      "hint": "Ta uwaga poruszyła czułą strunę wśród słuchaczy.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 11
+    },
+    {
+      "answer": "The new rules have taken the sting out of the defeat.",
+      "hint": "Nowe zasady złagodziły gorycz porażki.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 12
+    },
+    {
+      "answer": "Her offer came with strings attached.",
+      "hint": "Jej oferta wiązała się z dodatkowymi warunkami.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 13
+    },
+    {
+      "answer": "He has a knack for reading the room.",
+      "hint": "Ma niezwykłe wyczucie nastrojów zebranych.",
+      "lesson": "Obrazowość i idiomy w kontekście",
+      "unit": 40,
+      "order": 14
+    },
+    {
+      "answer": "The narrator lets slip more than he intends.",
+      "hint": "Narrator mimochodem zdradza więcej, niż zamierza.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 6
+    },
+    {
+      "answer": "The closing image echoes the opening scene.",
+      "hint": "Końcowy obraz jest echem pierwszej sceny.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 7
+    },
+    {
+      "answer": "Her restraint lends the passage its emotional force.",
+      "hint": "To powściągliwość autorki nadaje fragmentowi siłę emocjonalną.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 8
+    },
+    {
+      "answer": "The prose is spare without being austere.",
+      "hint": "Proza jest oszczędna, ale nie surowa.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 9
+    },
+    {
+      "answer": "What goes unsaid carries the weight of the scene.",
+      "hint": "To, co niewypowiedziane, nadaje scenie ciężar.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 10
+    },
+    {
+      "answer": "The seemingly casual aside foreshadows the ending.",
+      "hint": "Pozornie luźna uwaga zapowiada zakończenie.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 11
+    },
+    {
+      "answer": "The novel blurs the line between recollection and invention.",
+      "hint": "Powieść zaciera granicę między wspomnieniem a zmyśleniem.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 12
+    },
+    {
+      "answer": "The joke takes on a darker meaning in retrospect.",
+      "hint": "Z perspektywy czasu żart nabiera mroczniejszego znaczenia.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 13
+    },
+    {
+      "answer": "The ending resists any single interpretation.",
+      "hint": "Zakończenie nie daje się sprowadzić do jednej interpretacji.",
+      "lesson": "Literatura i perspektywa narratora",
+      "unit": 41,
+      "order": 14
+    },
+    {
+      "answer": "Read in isolation, each statement sounds plausible.",
+      "hint": "Każde z tych stwierdzeń czytane osobno brzmi wiarygodnie.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 6
+    },
+    {
+      "answer": "The accounts diverge less over facts than over motives.",
+      "hint": "Relacje różnią się bardziej w ocenie motywów niż co do faktów.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 7
+    },
+    {
+      "answer": "The dates tally, but the sequence of events does not.",
+      "hint": "Daty się zgadzają, ale kolejność zdarzeń już nie.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 8
+    },
+    {
+      "answer": "Neither source is disinterested, though both are well informed.",
+      "hint": "Żadne ze źródeł nie jest bezstronne, choć oba są dobrze poinformowane.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 9
+    },
+    {
+      "answer": "The two claims can coexist only if we redefine success.",
+      "hint": "Obie tezy da się pogodzić tylko pod warunkiem zmiany definicji sukcesu.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 10
+    },
+    {
+      "answer": "What looks like disagreement turns out to be a matter of emphasis.",
+      "hint": "Pozorna różnica zdań okazuje się kwestią rozłożenia akcentów.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 11
+    },
+    {
+      "answer": "The second account fills in gaps left by the first.",
+      "hint": "Druga relacja uzupełnia luki w pierwszej.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 12
+    },
+    {
+      "answer": "One detail sits uneasily with the official version.",
+      "hint": "Jeden szczegół nie bardzo pasuje do oficjalnej wersji.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 13
+    },
+    {
+      "answer": "The most charitable reading still leaves a contradiction unresolved.",
+      "hint": "Nawet najbardziej życzliwa interpretacja nie usuwa pewnej sprzeczności.",
+      "lesson": "Synteza sprzecznych relacji",
+      "unit": 42,
+      "order": 14
+    },
+    {
+      "answer": "I said she might do it, not that she would.",
+      "hint": "Powiedziałem, że być może to zrobi, a nie że na pewno to zrobi.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 6
+    },
+    {
+      "answer": "There's a fine line between candor and cruelty.",
+      "hint": "Szczerość od okrucieństwa dzieli cienka granica.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 7
+    },
+    {
+      "answer": "By a reasonable price I mean one I can justify, not necessarily a low one.",
+      "hint": "Przez rozsądną cenę rozumiem taką, którą można uzasadnić, niekoniecznie niską.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 8
+    },
+    {
+      "answer": "His choice of words leaves room for doubt.",
+      "hint": "Jego dobór słów pozostawia pole do wątpliwości.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 9
+    },
+    {
+      "answer": "The wording lends itself to two quite different readings.",
+      "hint": "To sformułowanie można odczytać na dwa zupełnie różne sposoby.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 10
+    },
+    {
+      "answer": "I meant no slight by leaving your name out.",
+      "hint": "Pomijając twoje nazwisko, nie chciałem cię urazić.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 11
+    },
+    {
+      "answer": "Her remark was open to misinterpretation.",
+      "hint": "Jej uwagę można było opacznie zrozumieć.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 12
+    },
+    {
+      "answer": "The emphasis falls on who knew, not when they knew.",
+      "hint": "Nacisk pada na to, kto wiedział, a nie kiedy się dowiedział.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 13
+    },
+    {
+      "answer": "Let me put that more precisely before we go any further.",
+      "hint": "Zanim pójdziemy dalej, pozwolę sobie ująć to precyzyjniej.",
+      "lesson": "Dwuznaczność i doprecyzowanie sensu",
+      "unit": 43,
+      "order": 14
+    }
+  ]
+}
