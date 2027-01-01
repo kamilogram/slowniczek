@@ -20,7 +20,7 @@ export function saveAISettings(settings) {
   return clean;
 }
 
-export async function generatePackage({ description, language, wordCount, type, level, complexity, packageName }, { signal, onProgress } = {}) {
+export async function generatePackage({ description, language, wordCount, type, level, complexity, packageName }, { signal, onProgress, onPartial } = {}) {
   const { endpoint, accessToken, provider } = getAISettings();
   if (!endpoint || !accessToken) throw new Error('Skonfiguruj adres i kod dostępu w ustawieniach AI.');
   const url = new URL(endpoint);
@@ -29,8 +29,14 @@ export async function generatePackage({ description, language, wordCount, type, 
   }
   if (!Number.isInteger(wordCount) || wordCount < 1 || wordCount > 100) throw new Error('Nieprawidłowa liczba słówek.');
   const words = [], usedProviders = new Set();
-  const batchSize = provider === 'free' ? 10 : 25;
-  const seconds = provider === 'auto' ? 100 : 50;
+  const batchSize = 5;
+  const seconds = 120;
+  const snapshot = () => ({
+    name: packageName,
+    language: language.charAt(0).toUpperCase() + language.slice(1),
+    type, words: words.slice(), count: words.length,
+    provider: [...usedProviders].join(' + '), level,
+  });
   while (words.length < wordCount) {
     if (signal?.aborted) throw new DOMException('Anulowano', 'AbortError');
     const count = Math.min(batchSize, wordCount - words.length);
@@ -44,7 +50,7 @@ export async function generatePackage({ description, language, wordCount, type, 
       response = await fetch(new URL('/generate', url), {
         method: 'POST',
         headers: { Authorization: 'Bearer ' + accessToken, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ description, language, wordCount: count, type, level, complexity, provider, exclude: words.map(w => w.answer) }),
+        body: JSON.stringify({ description, language, wordCount: count, type, level, complexity, provider, acceptPartial: true, exclude: words.map(w => w.answer) }),
         signal: controller.signal,
       });
       result = await response.json();
@@ -57,25 +63,18 @@ export async function generatePackage({ description, language, wordCount, type, 
       clearTimeout(timer);
       signal?.removeEventListener('abort', cancel);
     }
-    if (!response.ok) throw new Error(result.error || 'Błąd serwera AI (' + response.status + ').');
-    if (!Array.isArray(result.words) || result.words.length !== count) throw new Error('Niepełny pakiet z AI.');
-    const seen = new Set(words.map(w => w.answer.toLocaleLowerCase()));
+    if (!response.ok) throw new Error(result?.error || 'Błąd serwera AI (' + response.status + ').');
+    if (!Array.isArray(result?.words) || !result.words.length || result.words.length > count) throw new Error('Niepełny pakiet z AI.');
+    const seen = new Set(words.map(w => w.answer.toLowerCase()));
     for (const item of result.words) {
-      if (typeof item?.hint !== 'string' || typeof item?.answer !== 'string' || !item.hint.trim() || !item.answer.trim() || seen.has(item.answer.trim().toLocaleLowerCase())) {
+      if (typeof item?.hint !== 'string' || typeof item?.answer !== 'string' || !item.hint.trim() || !item.answer.trim() || seen.has(item.answer.trim().toLowerCase())) {
         throw new Error('AI zwróciło nieprawidłowe lub powtarzające się słówka.');
       }
-      seen.add(item.answer.trim().toLocaleLowerCase());
+      seen.add(item.answer.trim().toLowerCase());
       words.push({ hint: item.hint.trim(), answer: item.answer.trim(), type });
     }
     usedProviders.add(result.provider === 'groq' ? 'Groq' : 'OpenRouter');
+    if (words.length < wordCount) onPartial?.(snapshot());
   }
-  return {
-    name: packageName,
-    language: language.charAt(0).toUpperCase() + language.slice(1),
-    type,
-    words,
-    count: words.length,
-    provider: [...usedProviders].join(' + '),
-    level,
-  };
+  return snapshot();
 }

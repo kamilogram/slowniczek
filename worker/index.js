@@ -48,7 +48,18 @@ function parseWords(content, body) {
   const start = cleaned.search(/[\[{]/);
   if (start < 0) throw new Error('format');
   const end = cleaned.lastIndexOf(cleaned[start] === '[' ? ']' : '}');
-  const raw = JSON.parse(cleaned.slice(start, end + 1));
+  let raw;
+  try {
+    raw = JSON.parse(cleaned.slice(start, end + 1));
+  } catch (error) {
+    // Only salvage complete entries from a cut-off flashcard array.
+    const prefix = cleaned.slice(start).match(/^(?:\{\s*"(?:words|cards|items)"\s*:\s*)?\[/);
+    if (!prefix) throw error;
+    const tail = cleaned.slice(start + prefix[0].length);
+    const last = tail.lastIndexOf('}');
+    if (last < 0) throw error;
+    raw = JSON.parse('[' + tail.slice(0, last + 1) + ']');
+  }
   const entries = Array.isArray(raw) ? raw : raw?.words ?? raw?.items ?? raw?.cards;
   if (!Array.isArray(entries)) throw new Error('format');
   const seen = new Set(body.exclude.map(x => x.trim().toLowerCase()));
@@ -109,6 +120,7 @@ async function generate(name, body, env, signal) {
         { role: 'user', content: prompt(body) },
       ],
       max_tokens: Math.min(6000, 1600 + body.wordCount * 175),
+      ...(name === 'free' ? { reasoning: { enabled: false } } : {}),
       ...(name === 'openrouter' ? { reasoning: { effort: 'low' } } : {}),
     }),
     signal,
@@ -126,8 +138,14 @@ async function generate(name, body, env, signal) {
     err.status = Number(error.code) || 502;
     throw err;
   }
-  if (choice?.finish_reason === 'length') throw new Error('length');
-  return parseWords(choice?.message?.content, body);
+  try {
+    const words = parseWords(choice?.message?.content, body);
+    if (!words.length && choice?.finish_reason === 'length') throw new Error('length');
+    return words;
+  } catch (err) {
+    if (choice?.finish_reason === 'length') throw new Error('length');
+    throw err;
+  }
 }
 
 export default {
@@ -157,10 +175,13 @@ export default {
     if (!candidates.length) return json({ error: 'Brak klucza wybranego dostawcy na serwerze.' }, 503);
     let limited = false;
     const failures = [];
+    const signal = AbortSignal.timeout(120000);
     for (const name of candidates) {
       try {
-        const signal = AbortSignal.timeout(45000);
         const words = await generate(name, body, env, signal);
+        if (body.acceptPartial === true && words.length) {
+          return json({ words, provider: name, model: providers[name].model });
+        }
         if (words.length < body.wordCount) {
           const missing = { ...body, wordCount: body.wordCount - words.length,
             exclude: [...body.exclude, ...words.map(w => w.answer)] };
@@ -169,6 +190,7 @@ export default {
         if (words.length !== body.wordCount) throw new Error('partial');
         return json({ words, provider: name, model: providers[name].model });
       } catch (e) {
+        if (signal.aborted) return json({ error: 'Serwer czekał 120 s na odpowiedź AI. Spróbuj ponownie.' }, 504);
         limited ||= e.status === 429;
         failures.push((name === 'groq' ? 'Groq' : 'OpenRouter') + ' — ' + diagnose(e));
       }

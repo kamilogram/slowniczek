@@ -62,3 +62,24 @@ test('reports provider errors without echoing credentials', async t => {
   assert.match(msg,/HTTP 401/);
   assert.ok(!msg.includes('test-openrouter'));
 });
+
+test('returns usable cards immediately when the client accepts partial results', async t => {
+  t.mock.method(globalThis, 'fetch', async (_, options) => {
+    assert.equal(JSON.parse(options.body).reasoning.enabled, false);
+    return Response.json({ choices: [{ finish_reason: 'length', message: {
+      content: '{"words":[{"hint":"kot","answer":"cat"},{"hint":"pies"'
+    } }] });
+  });
+  const result = await worker.fetch(make({...body, provider:'free', acceptPartial:true}), env);
+  assert.deepEqual((await result.json()).words.map(w => w.answer), ['cat']);
+  assert.equal(globalThis.fetch.mock.callCount(), 1);
+});
+
+test('does not present an empty truncated response as success', async t => {
+  t.mock.method(globalThis, 'fetch', async () => Response.json({
+    choices: [{ finish_reason:'length', message:{content:''} }]
+  }));
+  const r = await worker.fetch(make({...body, provider:'free', acceptPartial:true}), env);
+  assert.equal(r.status, 502);
+  assert.match((await r.json()).error, /limitu tokenów/);
+});

@@ -66,6 +66,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
     const controller = new AbortController();
     request.current = controller;
     setPreview(null);
+    setNow(Date.now());
 
     try {
       const generated = await generatePackage({
@@ -76,7 +77,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
         level,
         complexity,
         packageName: packageName.trim(),
-      }, { signal: controller.signal, onProgress: setProgress });
+      }, { signal: controller.signal, onProgress: setProgress, onPartial: part => setPreview({ ...part, targetCount: Number(wordCount) }) });
 
       if (!controller.signal.aborted) setPreview(generated);
     } catch (err) {
@@ -263,7 +264,7 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
           <button
             className="btn-generate"
             onClick={handleGenerate}
-            disabled={loading || !description.trim()}
+            disabled={loading || !!preview?.targetCount || !description.trim()}
           >
             {loading ? '⏳ Generuję...' : '✨ Generuj'}
           </button>
@@ -276,13 +277,16 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
             </div>
           )}
 
-          {preview && (
+          {preview && !loading && (
             <div className="preview-section">
               <h4>Podgląd pakietu</h4>
+              {preview.targetCount && (
+                <p role="status">Zachowano {preview.count} z {preview.targetCount} pozycji. Przed kolejną próbą dodaj tę część do pakietów lub ją odrzuć.</p>
+              )}
               <p>Wygenerowano przez: {preview.provider}</p>
               <div className="preview-info">
                 <p>
-                  <strong>{preview.name}</strong> - {preview.language} ({preview.count} {type === 'word' ? 'słówek' : 'zdań'})
+                  <strong>{preview.name}</strong> - {preview.language} ({preview.count} {preview.type === 'word' ? 'słówek' : 'zdań'})
                 </p>
               </div>
 
