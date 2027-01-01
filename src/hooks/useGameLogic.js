@@ -27,6 +27,7 @@ export function useGameLogic() {
   const [previous, setPrevious] = useState(null);
   const [wasSkipped, setWasSkipped] = useState(false);
 
+  const [answerLanguage, setAnswerLanguage] = useState('pl-PL');
   const [session, setSession] = useState(null);
   useEffect(() => {
     if (gameState !== 'quiz' || !session || session.review) return;
@@ -60,7 +61,6 @@ export function useGameLogic() {
   const [remoteSets, setRemoteSets] = useState([]);
   const [selectedPackages, setSelectedPackages] = useState([]);
   const [customWordsInput, setCustomWordsInput] = useState('');
-  const [answerLanguage, setAnswerLanguage] = useState('pl-PL');
 
   // Refs for timers to avoid closure staleness
   const autoTimerRef = useRef(null);
