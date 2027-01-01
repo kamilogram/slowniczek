@@ -1,3 +1,4 @@
+import './PackageTools.css';
 import Daily from './Daily';
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { saveSet, deleteSet, getSet } from '../services/api';
@@ -99,12 +100,11 @@ export default function StartScreen({
     // Removed - count is now always provided by backend
   }, [remoteSets]);
 
-  // Filter Remote
-  const filteredPackages = allPackages.filter(p => {
-    if (p.isLocal) return true;
-    if (!remoteSearch) return true;
-    return p.name.toLowerCase().includes(remoteSearch.toLowerCase());
-  });
+  const query = remoteSearch.trim().toLowerCase();
+  const filteredPackages = allPackages.filter(p => !query || p.name.toLowerCase().includes(query));
+  const [collapsed, setCollapsed] = useState({});
+  const isExpanded = (key, normal) => query ? !collapsed[key] : normal;
+  const toggleResult = key => setCollapsed(prev=>({...prev,[key]:!prev[key]}));
 
   // Check if all packages in a type are selected
   const areAllPackagesInTypeSelected = (lang, type) => {
@@ -265,10 +265,9 @@ export default function StartScreen({
       await onStart(localIds, customWordsInput, remoteNames);
     } catch (error) {
       console.error('Error starting game:', error);
+    } finally {
       setIsLoading(false);
     }
-    // Note: We don't set isLoading to false on success because the component will unmount
-    // when gameState changes to 'quiz'
   };
 
   const handleSaveRemote = async () => {
@@ -366,22 +365,28 @@ export default function StartScreen({
         <h2 className="library-title" id="packages">Pakiety słówek</h2>
         <p className="start-description">Wybierz pakiet, wygeneruj nowy lub wklej własne słówka.</p>
 
+        <div className="pack-search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+          <input type="search" aria-label="Szukaj pakietów" placeholder="Szukaj pakietów" value={remoteSearch}
+            onChange={e=>{setRemoteSearch(e.target.value); setCollapsed({});}}/>
+        </div>
+        {query && <p role="status" className="search-count">{filteredPackages.length ? 'Znalezione pakiety: ' + filteredPackages.length : 'Brak wyników. Spróbuj innej nazwy.'}</p>}
         <div className="package-categories">
           {Object.keys(grouped).sort().map(lang => (
             <div key={lang} className="category">
               <div className="category-header">
-                <button className="category-toggle" onClick={() => toggleCategory(lang)}>
-                  <span className="toggle-icon">{expandedCategories[lang] ? '▼' : '▶'}</span>
+                <button className="category-toggle" onClick={() => query ? toggleResult(lang) : toggleCategory(lang)}>
+                  <span className="toggle-icon">{isExpanded(lang, expandedCategories[lang]) ? '▼' : '▶'}</span>
                   <span className="category-title">{lang}</span>
                 </button>
               </div>
-              {expandedCategories[lang] && (
+              {isExpanded(lang, expandedCategories[lang]) && (
                 <div className="category-content">
                   {Object.keys(grouped[lang]).sort().map(type => (
                     <div key={type} className="type-section">
                       <div className="type-header">
-                        <button className="type-toggle" onClick={() => toggleType(lang, type)}>
-                          <span className="toggle-icon">{expandedTypes[`${lang}-${type}`] ? '▼' : '▶'}</span>
+                        <button className="type-toggle" onClick={() => query ? toggleResult(`${lang}-${type}`) : toggleType(lang, type)}>
+                          <span className="toggle-icon">{isExpanded(`${lang}-${type}`, expandedTypes[`${lang}-${type}`]) ? '▼' : '▶'}</span>
                           <span className="type-title">{type === 'word' ? 'Słówka' : type === 'sentence' ? 'Zdania' : type}</span>
                         </button>
                         <input
@@ -399,7 +404,7 @@ export default function StartScreen({
                           }}
                         />
                       </div>
-                      {expandedTypes[`${lang}-${type}`] && (
+                      {isExpanded(`${lang}-${type}`, expandedTypes[`${lang}-${type}`]) && (
                         <div className="type-content">
                           <select 
                             value={sortBy[`${lang}-${type}`] || 'date-desc'} 
@@ -488,64 +493,46 @@ export default function StartScreen({
           />
         </div>
 
-        <div className="custom-words-container" style={{ marginBottom: '16px' }}>
-          <label htmlFor="custom-words-input"><b>Wklej własne słówka (array obiektów hint/answer):</b></label>
-          <textarea
-            id="custom-words-input"
-            rows="4"
-            style={{ width: '100%', marginTop: '4px' }}
-            placeholder='[{"hint":"pies","answer":"dog"},...]'
-            value={customWordsInput}
-            onChange={(e) => setCustomWordsInput(e.target.value)}
-          ></textarea>
-        </div>
-
-        <div className="remote-sets" style={{ marginBottom: '16px' }}>
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '12px' }}>
-            <input
-              type="text"
-              placeholder="Nazwa zestawu"
-              style={{ flex: '1 1 240px', padding: '8px', borderRadius: '8px', border: '1px solid #ccc' }}
-              value={newSetName}
-              onChange={(e) => setNewSetName(e.target.value)}
-            />
-            <div className="remote-set-meta">
-              <select value={newSetLang} onChange={(e) => setNewSetLang(e.target.value)}>
-                <option value="">Język...</option>
-                <option value="Polski">Polski</option>
-                <option value="Angielski">Angielski</option>
-                <option value="Hiszpański">Hiszpański</option>
-                <option value="Włoski">Włoski</option>
-                <option value="Francuski">Francuski</option>
-              </select>
-              <select value={newSetType} onChange={(e) => setNewSetType(e.target.value)}>
-                <option value="">Typ...</option>
-                <option value="word">Słówka</option>
-                <option value="sentence">Zdania</option>
-              </select>
+        <section className="word-tools" aria-labelledby="own-title">
+          <h2 id="own-title">Własne fiszki</h2>
+          <label htmlFor="custom-words-input">Wpisz lub wklej po jednej parze w każdym wierszu.</label>
+          <textarea id="custom-words-input" rows={4} aria-describedby="pair-help"
+            placeholder={'pies - dog\nkot - cat\nptak - bird'}
+            value={customWordsInput} onChange={e=>setCustomWordsInput(e.target.value)} />
+          <small id="pair-help">Możesz też wkleić dwie kolumny z arkusza lub JSON z polami hint i answer.</small>
+          <details className="set-options">
+            <summary>Zarządzaj zestawami na serwerze</summary>
+            <label>Nazwa zestawu
+              <input type="text" placeholder="np. Zwierzęta" value={newSetName}
+                onChange={e=>setNewSetName(e.target.value)} />
+            </label>
+            <div className="set-fields">
+              <label>Język
+                <select value={newSetLang} onChange={e=>setNewSetLang(e.target.value)}>
+                  <option value="">Wybierz</option>
+                  {['Polski','Angielski','Hiszpański','Włoski','Francuski'].map(lang=><option key={lang}>{lang}</option>)}
+                </select>
+              </label>
+              <label>Rodzaj
+                <select value={newSetType} onChange={e=>setNewSetType(e.target.value)}>
+                  <option value="">Wybierz</option>
+                  <option value="word">Słówka</option>
+                  <option value="sentence">Zdania</option>
+                </select>
+              </label>
             </div>
-            <button onClick={handleSaveRemote}>💾 Zapisz do API</button>
-            <button onClick={handleDeleteRemote}>🗑 Usuń z API</button>
-            <button onClick={refreshRemoteSets}>🔄 Odśwież</button>
-          </div>
-        </div>
-
-        <div className="remote-sets-section">
-          <div className="remote-sets-header" style={{ display: 'flex', gap: '8px', alignItems: 'center', marginBottom: '8px' }}>
-            <input
-              type="text"
-              placeholder="🔍 Wyszukaj zestawy z API..."
-              style={{ flex: 1, padding: '8px', borderRadius: '8px', border: '1px solid #ccc' }}
-              value={remoteSearch}
-              onChange={(e) => setRemoteSearch(e.target.value)}
-            />
-          </div>
-        </div>
+            <button type="button" className="save-set" onClick={handleSaveRemote}>Zapisz zestaw na serwerze</button>
+            <div className="set-fields">
+              <button type="button" onClick={refreshRemoteSets}>Odśwież listę</button>
+              <button type="button" className="delete-set" disabled={!newSetName.trim()} onClick={handleDeleteRemote}>Usuń zestaw</button>
+            </div>
+          </details>
+        </section>
 
         <div className={`start-actions sticky-start-actions ${showAIGenerator ? 'hidden' : ''}`}>
           <button
             className="start-btn"
-            disabled={(selectedPackages.length === 0 && !customWordsInput) || isLoading}
+            disabled={(selectedPackages.length === 0 && !customWordsInput.trim()) || isLoading}
             onClick={handleStart}
           >
             {isLoading ? (
@@ -558,7 +545,7 @@ export default function StartScreen({
             )}
           </button>
           <p className="selected-info">
-            {selectedPackages.length > 0 || customWordsInput ? `Wybrano ${selectedPackages.length} pakiet(ów)${customWordsInput ? ' + własne słówka' : ''}.` : 'Wybierz co najmniej jeden pakiet'}
+            {selectedPackages.length ? 'Wybrane pakiety: ' + selectedPackages.length + (customWordsInput.trim() ? ' + własne fiszki' : '') : customWordsInput.trim() ? 'Własne fiszki' : 'Wybierz pakiet lub wpisz własne fiszki.'}
           </p>
         </div>
       </div>

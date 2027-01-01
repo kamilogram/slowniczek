@@ -1,0 +1,72 @@
+.start-card {
+  --tool-ink: #202447;
+  --tool-sub: #515975;
+  --tool-edge: #d7dcef;
+  --tool-surface: #f6f7fe;
+  --tool-field: white;
+  --tool-accent: #5147bd;
+  --tool-danger: #ad2440;
+}
+.dark-mode .start-card {
+  --tool-ink: #f4f3ff;
+  --tool-sub: #c0c6dd;
+  --tool-edge: #51556b;
+  --tool-surface: #282b40;
+  --tool-field: #1d2032;
+  --tool-accent: #c2bbff;
+  --tool-danger: #ffabb7;
+}
+.pack-search { position:relative; margin-bottom:14px }
+.pack-search svg { position:absolute; left:14px; top:14px; color:var(--tool-sub); pointer-events:none }
+.start-card .pack-search input, .word-tools :is(input,textarea,select),
+.start-card .generator-form .form-group :is(input,select,textarea) {
+  display:block; box-sizing:border-box; width:100%; min-width:0; max-width:100%;
+  color:var(--tool-ink); background:var(--tool-field);
+  font:400 1rem/1.45 system-ui; padding:11px 12px; min-height:48px;
+  border:1px solid var(--tool-edge); border-radius:12px; margin:6px 0;
+}
+.start-card .pack-search input { padding-left:42px; background:var(--tool-surface) }
+.start-card :is(.word-tools,.pack-search,.generator-form) :focus-visible {
+  outline:3px solid var(--tool-accent); outline-offset:2px;
+}
+.start-card :is(.word-tools,.pack-search) ::placeholder { color:var(--tool-sub); opacity:.82 }
+.start-card .ai-generator { margin:0 }
+.start-card .ai-generator .btn-toggle-generator, .start-card .start-actions .start-btn,
+.start-card .word-tools button, .start-card .generator-form button {
+  min-width:0; min-height:48px; margin:0; box-sizing:border-box;
+  font:600 1rem/1.4 system-ui; letter-spacing:normal; padding:12px;
+  box-shadow:none; border-radius:14px;
+}
+.start-card .ai-generator .btn-toggle-generator, .start-card .start-actions .start-btn,
+.start-card .word-tools .save-set, .start-card .generator-form .btn-generate {
+  width:100%; background:#5147bd; color:white;
+}
+.start-card .ai-generator .btn-toggle-generator { background:linear-gradient(115deg,#332d86,#584aca) }
+.start-card .generator-form, .word-tools {
+  background:var(--tool-surface); color:var(--tool-ink); border:1px solid var(--tool-edge);
+  border-radius:18px; padding:clamp(14px,3vw,20px); text-align:left; margin:12px 0;
+}
+.start-card .generator-form .form-group { min-width:0 }
+.start-card .generator-form .form-group button { margin:6px 0; color:var(--tool-ink); background:var(--tool-field); border:1px solid var(--tool-edge) }
+.start-card .generator-form .preview-actions-secondary { flex-wrap:wrap; gap:8px }
+.start-card .generator-form .preview-item { overflow-wrap:anywhere }
+.word-tools h2 { font-size:1.15rem; letter-spacing:-.02em; margin:0 0 5px }
+.word-tools > label, .word-tools small, .search-count { display:block; font-size:.92rem; color:var(--tool-sub); line-height:1.5 }
+.word-tools small { font-size:.84rem }
+.word-tools #custom-words-input { margin:12px 0 6px; resize:vertical }
+.set-options { margin-top:15px; border-top:1px solid var(--tool-edge) }
+.set-options summary { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:13px 0 0; cursor:pointer; font-weight:650; color:var(--tool-accent); min-height:34px }
+.set-options summary::-webkit-details-marker { display:none }
+.set-options summary::after { content:'+'; font-size:1.3rem }
+.set-options[open] summary::after { content:'−' }
+.set-options label { display:block; min-width:0; font-size:.91rem; font-weight:600; margin-top:10px }
+.set-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px }
+.start-card .word-tools .save-set { margin:10px 0 }
+.start-card .set-fields button { color:var(--tool-accent); background:var(--tool-field); border:1px solid var(--tool-edge); padding:9px; font-size:.91rem }
+.start-card .set-fields .delete-set { color:var(--tool-danger) }
+.start-card .set-fields button:disabled { opacity:.55; cursor:not-allowed }
+.start-card .start-actions .start-btn:disabled { background:var(--tool-surface); color:var(--tool-sub); border:1px solid var(--tool-edge) }
+.start-card .start-actions .selected-info { margin:6px 0 0; font-size:.87rem; color:var(--tool-sub) }
+@media(max-width:360px) {
+  .set-fields { grid-template-columns:1fr; gap:4px }
+}
