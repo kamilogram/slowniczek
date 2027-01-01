@@ -16,7 +16,7 @@
       "answer": "Can you peel the potatoes for dinner?"
     },
     {
-      "hint": "Ta zupa potrzebuje więcej soli.",
+      "hint": "Tę zupę trzeba jeszcze dosolić.",
       "answer": "This soup needs more salt."
     },
     {
@@ -48,7 +48,7 @@
       "answer": "We need more olive oil."
     },
     {
-      "hint": "Chcesz spróbować mojego nowego przepisu na naleśniki?",
+      "hint": "Chcesz wypróbować mój nowy przepis na naleśniki?",
       "answer": "Do you want to try my new pancake recipe?"
     },
     {
@@ -68,7 +68,7 @@
       "answer": "Don't add so much sugar to the tea."
     },
     {
-      "hint": "Możesz nakryć stół?",
+      "hint": "Możesz nakryć do stołu?",
       "answer": "Can you set the table?"
     },
     {
@@ -76,7 +76,7 @@
       "answer": "This coffee is too bitter."
     },
     {
-      "hint": "Podaj mi proszę łyżkę.",
+      "hint": "Proszę, podaj mi łyżkę.",
       "answer": "Please pass me a spoon."
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "hint": "Ta pizza smakuje jak we Włoszech.",
-      "answer": "This pizza tastes like in Italy."
+      "answer": "This pizza tastes just like the pizza in Italy."
     },
     {
       "hint": "Umyj jabłka przed jedzeniem.",
@@ -149,7 +149,7 @@
     },
     {
       "hint": "Kupmy dziś coś na wynos.",
-      "answer": "Let's buy something takeaway today."
+      "answer": "Let's get something to go today."
     },
     {
       "hint": "Kto zmywa naczynia po kolacji?",
@@ -192,7 +192,7 @@
       "answer": "Remember to turn off the oven."
     },
     {
-      "hint": "Nie mam ochoty gotować dzisiaj.",
+      "hint": "Nie mam dziś ochoty gotować.",
       "answer": "I don't feel like cooking today."
     },
     {
@@ -224,15 +224,15 @@
       "answer": "I love pancakes with jam."
     },
     {
-      "hint": "Możesz zrobić herbatę, proszę?",
-      "answer": "Can you make tea, please?"
+      "hint": "Czy możesz zrobić herbatę?",
+      "answer": "Can you make some tea?"
     },
     {
       "hint": "Kupiliśmy dziś świeże truskawki.",
       "answer": "We bought fresh strawberries today."
     },
     {
-      "hint": "Zostawiłeś garnek na ogniu.",
+      "hint": "Zostawiłeś garnek na kuchence.",
       "answer": "You left the pot on the stove."
     },
     {
@@ -284,8 +284,8 @@
       "answer": "Do we have something for a quick dinner?"
     },
     {
-      "hint": "Nie jedz wszystkiego, zostaw trochę dla mnie.",
-      "answer": "Don't eat everything, leave some for me."
+      "hint": "Nie zjedz wszystkiego. Zostaw trochę dla mnie.",
+      "answer": "Don't eat everything. Leave some for me."
     },
     {
       "hint": "Ta pizza jest naprawdę pyszna.",

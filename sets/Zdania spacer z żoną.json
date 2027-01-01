@@ -41,7 +41,7 @@
     },
     {
       "hint": "Może przejdziemy się tą ścieżką?",
-      "answer": "Maybe we’ll take this path?"
+      "answer": "Shall we take this path?"
     },
     {
       "hint": "Czy nie jest ci zimno?",
@@ -64,19 +64,19 @@
       "answer": "I’d like to walk more often."
     },
     {
-      "hint": "Czy zabierzemy następnym razem piknik?",
-      "answer": "Shall we take a picnic next time?"
+      "hint": "Może następnym razem urządzimy piknik?",
+      "answer": "Shall we have a picnic next time?"
     },
     {
       "hint": "Jesteś szczęśliwa?",
       "answer": "Are you happy?"
     },
     {
-      "hint": "Uwielbiam wspólne rozmowy.",
-      "answer": "I love talking together."
+      "hint": "Uwielbiam z tobą rozmawiać.",
+      "answer": "I love talking to you."
     },
     {
-      "hint": "Patrz, jakie ładne kwiaty!",
+      "hint": "Spójrz na te piękne kwiaty!",
       "answer": "Look at these beautiful flowers!"
     },
     {
@@ -184,12 +184,12 @@
       "answer": "What do you like most about walking?"
     },
     {
-      "hint": "Masz ochotę obejrzeć dzisiaj film?",
+      "hint": "Masz ochotę obejrzeć dziś wieczorem film?",
       "answer": "Do you want to watch a movie tonight?"
     },
     {
       "hint": "Wspólne chwile są najcenniejsze.",
-      "answer": "Our moments together are most precious."
+      "answer": "Our moments together are the most precious to me."
     },
     {
       "hint": "Pamiętasz, kiedy ostatnio tu byliśmy?",
@@ -204,7 +204,7 @@
       "answer": "I feel especially good today."
     },
     {
-      "hint": "Czy podoba ci się ten zapach kwiatów?",
+      "hint": "Czy podoba ci się zapach tych kwiatów?",
       "answer": "Do you like the smell of these flowers?"
     },
     {
@@ -256,7 +256,7 @@
       "answer": "Aren’t you too hot?"
     },
     {
-      "hint": "Zawsze umiesz poprawić mi humor.",
+      "hint": "Zawsze poprawiasz mi humor.",
       "answer": "You always cheer me up."
     },
     {
@@ -265,7 +265,7 @@
     },
     {
       "hint": "Chciałbym zatrzymać ten moment na dłużej.",
-      "answer": "I’d like to keep this moment longer."
+      "answer": "I’d like to hold on to this moment a little longer."
     },
     {
       "hint": "Jakie filmy lubisz najbardziej?",
@@ -293,7 +293,7 @@
     },
     {
       "hint": "Najlepiej czuję się z tobą.",
-      "answer": "I feel best with you."
+      "answer": "I feel my best when I’m with you."
     },
     {
       "hint": "Chciałbym cię rozśmieszyć.",
@@ -304,7 +304,7 @@
       "answer": "Thank you for our time together."
     },
     {
-      "hint": "Czy wyobrażasz sobie mieszkać w tej okolicy?",
+      "hint": "Czy wyobrażasz sobie życie w tej okolicy?",
       "answer": "Can you imagine living in this area?"
     },
     {

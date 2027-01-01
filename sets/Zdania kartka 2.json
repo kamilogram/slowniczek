@@ -124,7 +124,7 @@
       "answer": "It’s a vast area with no buildings."
     },
     {
-      "hint": "Ich wpływ był nieprzebrany.",
+      "hint": "Ich wpływ był ogromny.",
       "answer": "Their influence was immense."
     },
     {
@@ -132,8 +132,8 @@
       "answer": "It works within the framework of an established system."
     },
     {
-      "hint": "To tysiącletni zwyczaj.",
-      "answer": "It’s a millennial tradition."
+      "hint": "To tysiącletnia tradycja.",
+      "answer": "It’s a thousand-year-old tradition."
     },
     {
       "hint": "Potrzebujemy bodźca do działania.",
@@ -200,8 +200,8 @@
       "answer": "The guard let us through the gate."
     },
     {
-      "hint": "Rura przepuszcza wodę.",
-      "answer": "The pipe leaks water."
+      "hint": "Z rury cieknie woda.",
+      "answer": "Water is leaking from the pipe."
     }
   ],
   "count": 50

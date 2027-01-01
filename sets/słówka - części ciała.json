@@ -12,11 +12,11 @@
       "answer": "neck"
     },
     {
-      "hint": "ramię",
+      "hint": "bark (część ciała)",
       "answer": "shoulder"
     },
     {
-      "hint": "ręka",
+      "hint": "ręka od barku do nadgarstka",
       "answer": "arm"
     },
     {
@@ -28,7 +28,7 @@
       "answer": "hand"
     },
     {
-      "hint": "palec",
+      "hint": "palec u ręki",
       "answer": "finger"
     },
     {
@@ -72,7 +72,7 @@
       "answer": "calf"
     },
     {
-      "hint": "kostka",
+      "hint": "kostka u nogi, staw skokowy",
       "answer": "ankle"
     },
     {
@@ -140,7 +140,7 @@
       "answer": "tooth"
     },
     {
-      "hint": "broda",
+      "hint": "broda (część twarzy poniżej ust)",
       "answer": "chin"
     },
     {

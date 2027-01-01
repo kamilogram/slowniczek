@@ -32,7 +32,7 @@
       "answer": "Look how beautiful the sunset is today."
     },
     {
-      "hint": "Gdy chodzimy razem, mam poczucie, że wszystko jest na swoim miejscu.",
+      "hint": "Gdy razem spacerujemy, mam poczucie, że wszystko jest na swoim miejscu.",
       "answer": "When we walk together, I feel like everything is just right."
     },
     {
@@ -76,8 +76,8 @@
       "answer": "Which place in our city do you like the most?"
     },
     {
-      "hint": "Chciałbym, żebyśmy zawsze mieli dla siebie taki czas.",
-      "answer": "I wish we could always have this time just for us."
+      "hint": "Chciałbym, żebyśmy zawsze mieli taki czas tylko dla siebie.",
+      "answer": "I wish we could always have this time to ourselves."
     },
     {
       "hint": "Opowiedz mi, co dzisiaj najbardziej Cię ucieszyło.",
@@ -101,10 +101,10 @@
     },
     {
       "hint": "Jesteś dla mnie największym wsparciem.",
-      "answer": "You are the greatest support for me."
+      "answer": "You’re my biggest source of support."
     },
     {
-      "hint": "Czego najbardziej potrzebujesz teraz od życia?",
+      "hint": "Czego teraz najbardziej potrzebujesz w życiu?",
       "answer": "What do you need most in life right now?"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "hint": "Czy masz jakieś nowe pomysły, które chciałabyś zrealizować w najbliższym czasie?",
-      "answer": "Do you have any new ideas you'd like to realize soon?"
+      "answer": "Do you have any new ideas you'd like to put into practice soon?"
     },
     {
       "hint": "Lubię patrzeć, jak się śmiejesz, nawet w tak zwykłych chwilach.",
@@ -140,7 +140,7 @@
       "answer": "Maybe we can find a new hobby to enjoy together?"
     },
     {
-      "hint": "Chętnie bym się dowiedział, co jeszcze sprawia Ci największą przyjemność.",
+      "hint": "Chętnie bym się dowiedział, co sprawia ci największą przyjemność.",
       "answer": "I'd love to know what brings you the most pleasure."
     },
     {
@@ -180,27 +180,27 @@
       "answer": "Do you remember your favorite walk from childhood?"
     },
     {
-      "hint": "Gdybyś mogła na chwilę być gdziekolwiek, to gdzie byś teraz poszła?",
-      "answer": "If you could be anywhere right now, where would you go?"
+      "hint": "Gdybyś mogła teraz być w dowolnym miejscu, gdzie chciałabyś być?",
+      "answer": "If you could be anywhere right now, where would you want to be?"
     },
     {
-      "hint": "Lubię, kiedy opowiadasz mi o swoich marzeniach.",
-      "answer": "I love when you tell me about your dreams."
+      "hint": "Uwielbiam, kiedy opowiadasz mi o swoich marzeniach.",
+      "answer": "I love it when you tell me about your dreams."
     },
     {
       "hint": "Jakie są Twoje plany na resztę tygodnia?",
       "answer": "What are your plans for the rest of the week?"
     },
     {
-      "hint": "Zawsze inspirujesz mnie do robienia czegoś nowego.",
+      "hint": "Zawsze inspirujesz mnie do próbowania czegoś nowego.",
       "answer": "You always inspire me to try something new."
     },
     {
       "hint": "Co ciekawego ostatnio czytałaś lub oglądałaś?",
-      "answer": "What interesting have you read or watched recently?"
+      "answer": "What interesting things have you read or watched recently?"
     },
     {
-      "hint": "Które miejsce odwiedzone razem wspominasz najmilej?",
+      "hint": "Które z miejsc, które razem odwiedziliśmy, wspominasz najmilej?",
       "answer": "Which place that we've visited together do you remember most fondly?"
     },
     {
@@ -276,8 +276,8 @@
       "answer": "Is there anything you dream about that I could help make come true?"
     },
     {
-      "hint": "Pozwól, że będę Twoim wsparciem, tak jak Ty jesteś dla mnie.",
-      "answer": "Let me be your support, just as you are for me."
+      "hint": "Pozwól mi cię wspierać, tak jak ty wspierasz mnie.",
+      "answer": "Let me support you just as you support me."
     },
     {
       "hint": "Jak lubisz spędzać czas, kiedy naprawdę chcesz się zrelaksować?",

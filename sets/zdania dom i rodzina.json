@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Czy mógłbyś wyrzucić śmieci zanim pójdziemy spać?",
+      "hint": "Czy mógłbyś wyrzucić śmieci, zanim pójdziemy spać?",
       "answer": "Could you take out the trash before we go to sleep?"
     },
     {
@@ -12,11 +12,11 @@
       "answer": "We need to change the bedding in the bedroom today."
     },
     {
-      "hint": "Czy sprawdziłeś, czy drzwi są zamknięte?",
+      "hint": "Czy sprawdziłeś, czy drzwi są zamknięte na klucz?",
       "answer": "Did you check if the door is locked?"
     },
     {
-      "hint": "Możesz podlać kwiaty w salonie?",
+      "hint": "Możesz podlać rośliny w salonie?",
       "answer": "Can you water the plants in the living room?"
     },
     {
@@ -24,11 +24,11 @@
       "answer": "I’ll turn off the light in the kitchen since we won’t be there anymore."
     },
     {
-      "hint": "Przypomnij mi, żebym jutro zabrał pranie z suszarki.",
+      "hint": "Przypomnij mi, żebym jutro wyjął pranie z suszarki.",
       "answer": "Remind me to take the laundry out of the dryer tomorrow."
     },
     {
-      "hint": "Kto dzisiaj wynosi psa na spacer?",
+      "hint": "Kto dzisiaj wyprowadza psa na spacer?",
       "answer": "Who is taking the dog for a walk today?"
     },
     {
@@ -53,18 +53,18 @@
     },
     {
       "hint": "Muszę jutro wyprasować koszulę do pracy.",
-      "answer": "I need to iron my shirt for work tomorrow."
+      "answer": "Tomorrow I need to iron my shirt for work."
     },
     {
       "hint": "Czy wstawiłeś naczynia do zmywarki?",
       "answer": "Did you put the dishes in the dishwasher?"
     },
     {
-      "hint": "Telewizor zostawiłeś włączony w salonie.",
+      "hint": "Zostawiłeś włączony telewizor w salonie.",
       "answer": "You left the TV on in the living room."
     },
     {
-      "hint": "Połóż proszę ubrania do szafy, a nie na krzesło.",
+      "hint": "Proszę, schowaj ubrania do szafy, zamiast kłaść je na krześle.",
       "answer": "Please put the clothes in the closet, not on the chair."
     },
     {
@@ -80,7 +80,7 @@
       "answer": "We need to buy a new light bulb for the bathroom."
     },
     {
-      "hint": "Podaj mi proszę ręcznik z szafki.",
+      "hint": "Proszę, podaj mi ręcznik z szafki.",
       "answer": "Please hand me a towel from the cabinet."
     },
     {
@@ -92,7 +92,7 @@
       "answer": "I need to wash the kitchen windows today."
     },
     {
-      "hint": "Nie zapomnij zabrać kluczy, gdy wychodzisz.",
+      "hint": "Wychodząc, nie zapomnij zabrać kluczy.",
       "answer": "Don’t forget to take the keys when you leave."
     },
     {
@@ -104,7 +104,7 @@
       "answer": "Let’s take the carpet to the balcony and shake it out."
     },
     {
-      "hint": "Możesz ustawić stół na kolację?",
+      "hint": "Nakryjesz do stołu przed kolacją?",
       "answer": "Can you set the table for dinner?"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "hint": "Musimy posortować pranie według kolorów.",
-      "answer": "We need to sort the laundry by colors."
+      "answer": "We need to sort the laundry by color."
     },
     {
       "hint": "Czy odkurzysz dywan w pokoju dziecięcym?",
@@ -140,7 +140,7 @@
       "answer": "Did you pour water into the kettle?"
     },
     {
-      "hint": "Muszę zmienić baterie w pilocie.",
+      "hint": "Muszę wymienić baterie w pilocie.",
       "answer": "I need to change the batteries in the remote control."
     },
     {
@@ -161,7 +161,7 @@
     },
     {
       "hint": "Zamknij drzwi, bo jest przeciąg.",
-      "answer": "Close the door, there’s a draft."
+      "answer": "Close the door because there’s a draft."
     },
     {
       "hint": "Muszę dziś umyć podłogę w łazience.",
@@ -172,7 +172,7 @@
       "answer": "Hand me the remote for the air conditioner."
     },
     {
-      "hint": "Czy zostawiłaś światło w korytarzu?",
+      "hint": "Czy zostawiłaś włączone światło w korytarzu?",
       "answer": "Did you leave the light on in the hallway?"
     },
     {
@@ -184,7 +184,7 @@
       "answer": "I can’t find the corkscrew."
     },
     {
-      "hint": "Musimy kupić nowe poduszki do kanapy.",
+      "hint": "Musimy kupić nowe poduszki na kanapę.",
       "answer": "We need to buy new pillows for the couch."
     },
     {
@@ -196,7 +196,7 @@
       "answer": "Who took the towels from the bathroom?"
     },
     {
-      "hint": "Możesz nakarmić kota zanim wyjdziesz?",
+      "hint": "Możesz nakarmić kota, zanim wyjdziesz?",
       "answer": "Can you feed the cat before you leave?"
     },
     {
@@ -208,11 +208,11 @@
       "answer": "Someone needs to empty the dishwasher."
     },
     {
-      "hint": "Wynieś proszę śmieci organiczne.",
+      "hint": "Proszę, wynieś bioodpady.",
       "answer": "Please take out the organic waste."
     },
     {
-      "hint": "Czy zamówiłaś nowe firanki do sypialni?",
+      "hint": "Czy zamówiłaś nowe zasłony do sypialni?",
       "answer": "Did you order new curtains for the bedroom?"
     },
     {
@@ -220,7 +220,7 @@
       "answer": "There’s no soap left by the sink."
     },
     {
-      "hint": "Muszę dzisiaj podlewać rośliny doniczkowe.",
+      "hint": "Muszę dziś podlać rośliny doniczkowe.",
       "answer": "I need to water the potted plants today."
     },
     {
@@ -233,7 +233,7 @@
     },
     {
       "hint": "Przetrzyj stół, bo jest brudny.",
-      "answer": "Wipe the table, it’s dirty."
+      "answer": "Wipe the table because it’s dirty."
     },
     {
       "hint": "Zawieśmy obraz nad sofą.",
@@ -256,23 +256,23 @@
       "answer": "Can you vacuum the stairs?"
     },
     {
-      "hint": "Kto posprząta stół po obiedzie?",
+      "hint": "Kto sprzątnie ze stołu po obiedzie?",
       "answer": "Who will clear the table after lunch?"
     },
     {
-      "hint": "Wynieśmy dywan do pralni chemicznej.",
+      "hint": "Zanieśmy dywan do pralni chemicznej.",
       "answer": "Let’s take the carpet to the dry cleaner."
     },
     {
       "hint": "Zamknij okna, bo zaczyna padać.",
-      "answer": "Close the windows, it’s starting to rain."
+      "answer": "Close the windows because it’s starting to rain."
     },
     {
-      "hint": "Musimy posprzątać piwnicę w weekend.",
+      "hint": "Musimy posprzątać piwnicę w ten weekend.",
       "answer": "We need to clean the basement this weekend."
     },
     {
-      "hint": "Czy mogę użyć twojego suszarki do włosów?",
+      "hint": "Czy mogę użyć twojej suszarki do włosów?",
       "answer": "Can I use your hairdryer?"
     },
     {

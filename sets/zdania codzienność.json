@@ -52,7 +52,7 @@
       "answer": "Maybe we should make a shopping list so we don’t forget anything?"
     },
     {
-      "hint": "Czy pamiętasz, o której jutro mamy spotkanie z lekarzem?",
+      "hint": "Czy pamiętasz, o której mamy jutro wizytę u lekarza?",
       "answer": "Do you remember what time we have the doctor’s appointment tomorrow?"
     },
     {
@@ -60,7 +60,7 @@
       "answer": "It smells really good in the kitchen today, what are you making?"
     },
     {
-      "hint": "Chciałbym, żebyśmy spędzili więcej czasu razem w weekendy.",
+      "hint": "Chciałbym, żebyśmy spędzali razem więcej czasu w weekendy.",
       "answer": "I’d like us to spend more time together on weekends."
     },
     {
@@ -92,7 +92,7 @@
       "answer": "I think I left my phone in the car, I’ll check in a moment."
     },
     {
-      "hint": "Nie zapomnij proszę podlewać kwiatów, kiedy mnie nie będzie.",
+      "hint": "Proszę, nie zapomnij podlewać kwiatów, kiedy mnie nie będzie.",
       "answer": "Please don’t forget to water the flowers while I’m away."
     },
     {
@@ -152,8 +152,8 @@
       "answer": "Shall we do the shopping together tomorrow?"
     },
     {
-      "hint": "Nie mogę znaleźć ładowarki do telefonu, widziałaś ją?",
-      "answer": "I can’t find the phone charger, have you seen it?"
+      "hint": "Nie mogę znaleźć ładowarki do telefonu. Widziałaś ją?",
+      "answer": "I can’t find the phone charger. Have you seen it?"
     },
     {
       "hint": "W weekend moglibyśmy w końcu posprzątać garaż.",
@@ -176,8 +176,8 @@
       "answer": "I left a letter in the mailbox, remind me to take it."
     },
     {
-      "hint": "Nie mam dziś ochoty gotować, może zjemy coś na mieście?",
-      "answer": "I don’t feel like cooking today, maybe we could eat out?"
+      "hint": "Nie mam dziś ochoty gotować. Może zjemy coś na mieście?",
+      "answer": "I don’t feel like cooking today. Maybe we could eat out?"
     },
     {
       "hint": "Czy mogłabyś sprawdzić, czy pranie już się skończyło?",
@@ -196,7 +196,7 @@
       "answer": "How about taking a picture together in the garden?"
     },
     {
-      "hint": "Chciałbym, żebyśmy mieli więcej takich spokojnych wieczorów.",
+      "hint": "Chciałbym, żebyśmy mieli więcej takich wieczorów.",
       "answer": "I wish we had more evenings like this."
     }
   ],

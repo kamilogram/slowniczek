@@ -68,6 +68,96 @@ function hash(value){
   for(const char of value) h=(Math.imul(31,h)+char.codePointAt(0))>>>0;
   return h.toString(36);
 }
+// Text corrections must not reshuffle lessons or invalidate saved stars.
+// Historical text is used only for sorting, classification and progress IDs.
+const anchors=new Map([
+  ["he furrowed his brow in surprise", {"answer": "He furrowed his forehead in surprise."}],
+  ["he gave a thumbs-up to show approval", {"answer": "He gave a thumbs up to show approval."}],
+  ["his navel was visible below the hem of his t-shirt", {"answer": "His navel was showing under the shirt."}],
+  ["wipe the table because it's dirty", {"answer": "Wipe the table, it’s dirty."}],
+  ["my godmother gave me a religious medal", {"answer": "My godmother gave me a medal."}],
+  ["the married couple went on vacation", {"answer": "The spouses went on vacation."}],
+  ["my mom and dad met in college", {"answer": "My dad and mom met in college."}],
+  ["close the door because there's a draft", {"answer": "Close the door, there’s a draft."}],
+  ["my godfather came to my first communion", {"answer": "My godfather came to the communion."}],
+  ["we need to sort the laundry by color", {"answer": "We need to sort the laundry by colors."}],
+  ["close the windows because it's starting to rain", {"answer": "Close the windows, it’s starting to rain."}],
+  ["my cousin plays football for a local club", {"answer": "My cousin plays football in a local club."}],
+  ["tomorrow i need to iron my shirt for work", {"answer": "I need to iron my shirt for work tomorrow."}],
+  ["i'm practicing the fingering for fast passages", {"answer": "I'm practicing fingering runs."}],
+  ["i love talking to you", {"answer": "I love talking together."}],
+  ["can you close the balcony door before bed", {"answer": "Can you close the balcony before bed?"}],
+  ["i made you some tea. it's on the table", {"answer": "I made you some tea, it’s on the table."}],
+  ["i'd like to go cycling. will you join me", {"answer": "I’d like to go cycling, will you join me?"}],
+  ["could you open the window? it's a bit stuffy", {"answer": "Could you open the window, it’s a bit stuffy."}],
+  ["don't forget to take an umbrella because it might rain", {"answer": "Don’t forget to take an umbrella, it might rain."}],
+  ["i can't find the phone charger. have you seen it", {"answer": "I can’t find the phone charger, have you seen it?"}],
+  ["i don't feel like cooking today. maybe we could eat out", {"answer": "I don’t feel like cooking today, maybe we could eat out?"}],
+  ["my hobby is cooking asian dishes", {"answer": "My hobby is cooking Asian cuisine."}],
+  ["i love playing rpgs with my friends", {"answer": "I love playing RPG games with my friends."}],
+  ["on our free evenings, we like to listen to jazz", {"answer": "In free evenings we like to listen to jazz music."}],
+  ["bar", {"topic": "Dom i przedmioty"}],
+  ["airtight", {"topic": "Dom i przedmioty"}],
+  ["did you enjoy dinner", {"answer": "Did you like the dinner?"}],
+  ["do you like dishes like this", {"answer": "Do you like such dishes?"}],
+  ["can you make some tea", {"answer": "Can you make tea, please?"}],
+  ["are you enjoying yourself this evening", {"answer": "Do you like this evening?"}],
+  ["this pizza tastes just like the pizza in italy", {"answer": "This pizza tastes like in Italy."}],
+  ["did you remember the bills", {"answer": "Did you remember about the bills?"}],
+  ["can i top up your glass", {"answer": "Can I pour you some more to drink?"}],
+  ["did you have a lot to do today", {"answer": "Did you have a lot of duties today?"}],
+  ["let's get something to go today", {"answer": "Let's buy something takeaway today."}],
+  ["what book have you been reading lately", {"answer": "What book are you reading recently?"}],
+  ["don't eat everything. leave some for me", {"answer": "Don't eat everything, leave some for me."}],
+  ["maybe we could go out somewhere on saturday", {"answer": "Maybe we will go out somewhere on Saturday?"}],
+  ["what should i prepare for work tomorrow", {"answer": "What should I prepare for tomorrow at work?"}],
+  ["i have to practice this piece for homework", {"answer": "I have homework to practice."}],
+  ["i'm practicing the left-hand part", {"answer": "I'm practicing my left hand."}],
+  ["i got a new music manuscript book", {"answer": "I got a new sheet music notebook."}],
+  ["i adjust the height of the piano bench before playing", {"answer": "I adjust the bench before playing."}],
+  ["we're working on the tempo of the piece", {"answer": "We improve the tempo of the piece."}],
+  ["i use a voice recorder to record my practice sessions", {"answer": "I record my practice on a recorder."}],
+  ["i have a chart of musical notes on the wall", {"answer": "I have a sheet music chart on the wall."}],
+  ["i'm learning the names of the notes in english and polish", {"answer": "I'm learning notes in English and Polish."}],
+  ["i also do simple stretches for my fingers", {"answer": "I also practice simple finger stretching exercises."}],
+  ["descent", {"topic": "Miejsca i podróże"}],
+  ["get off", {"topic": "Miejsca i podróże"}],
+  ["driveway", {"topic": "Miejsca i podróże"}],
+  ["the cat gave me an offended look", {"answer": "The cat looked at me offended."}],
+  ["the cat didn't run away but just meowed", {"answer": "The cat didn’t run away, he just meowed."}],
+  ["i bought a return ticket", {"answer": "I ordered a return ticket."}],
+  ["do we have to pay a toll on this highway", {"answer": "Do we have to pay for the highway?"}],
+  ["i need to find the luggage storage area", {"answer": "I need to find the luggage storage."}],
+  ["i left my train ticket at the hotel", {"answer": "I forgot the train ticket at the hotel."}],
+  ["the plane arrives at a different terminal", {"answer": "The plane lands at a different terminal."}],
+  ["are we flying direct, or do we have to change planes", {"answer": "Is this flight direct or with a stopover?"}],
+  ["do you have your driver's license with you", {"answer": "Do you have your driving license with you?"}],
+  ["which platform does the train to berlin leave from", {"answer": "Which platform is for the train to Berlin?"}],
+  ["we need to check in our luggage before boarding", {"answer": "We need to check in the luggage before boarding."}],
+  ["give me the hotel address and i'll enter it into the gps", {"answer": "Give me the hotel address, I'll put it in the GPS."}],
+  ["the train is going so fast that i can't look out the window", {"answer": "The train goes too fast, I can't look out the window."}],
+  ["let's buy tickets early because they might cost more later", {"answer": "Let's buy tickets earlier because they might be expensive."}],
+  ["i feel my best when i'm with you", {"answer": "I feel best with you."}],
+  ["shall we take this path", {"answer": "Maybe we’ll take this path?"}],
+  ["shall we have a picnic next time", {"answer": "Shall we take a picnic next time?"}],
+  ["i'd like to hold on to this moment a little longer", {"answer": "I’d like to keep this moment longer."}],
+  ["you're my biggest source of support", {"answer": "You are the greatest support for me."}],
+  ["our moments together are the most precious to me", {"answer": "Our moments together are most precious."}],
+  ["i love it when you tell me about your dreams", {"answer": "I love when you tell me about your dreams."}],
+  ["let me support you just as you support me", {"answer": "Let me be your support, just as you are for me."}],
+  ["i wish we could always have this time to ourselves", {"answer": "I wish we could always have this time just for us."}],
+  ["what interesting things have you read or watched recently", {"answer": "What interesting have you read or watched recently?"}],
+  ["do you have any new ideas you'd like to put into practice soon", {"answer": "Do you have any new ideas you'd like to realize soon?"}],
+  ["if you could be anywhere right now, where would you want to be", {"answer": "If you could be anywhere right now, where would you go?"}],
+  ["kept", {"topic": "Słowa i znaczenia"}],
+  ["organ", {"topic": "Słowa i znaczenia"}],
+  ["afford", {"topic": "Słowa i znaczenia"}],
+  ["entrance", {"topic": "Słowa i znaczenia"}],
+  ["gathering", {"topic": "Słowa i znaczenia"}],
+  ["water is leaking from the pipe", {"answer": "The pipe leaks water."}],
+  ["it's a thousand-year-old tradition", {"answer": "It’s a millennial tradition."}],
+  ["they decided to follow the tracks", {"answer": "They decided to follow them."}]
+]);
 export function catalog(packs) {
   const groups={};
   for(const pack of packs){
@@ -79,9 +169,12 @@ export function catalog(packs) {
       const card={hint:entry.hint.trim(),answer:entry.answer.trim(),type:entry.type||pack.type||'word',language};
       const key=normalize(card.answer);
       if(!key) continue;
-      const classified=classify(pack,card,language);
+      const anchor=language==='en-US' ? anchors.get(key) : undefined;
+      const sortAnswer=anchor?.answer ?? card.answer;
+      const classified=classify(pack,{...card,answer:sortAnswer},language);
+      if(anchor?.topic) classified.topic=anchor.topic;
       const old=items.get(key);
-      if(!old || (old.topic==='Słowa i znaczenia' && classified.topic!==old.topic)) items.set(key,{...card,...classified,key,source:pack.name});
+      if(!old || (old.topic==='Słowa i znaczenia' && classified.topic!==old.topic)) items.set(key,{...card,...classified,key,sortLength:sortAnswer.length,progressKey:normalize(sortAnswer),source:pack.name});
     }
   }
   return Object.fromEntries(Object.entries(groups).filter(([,items])=>items.size).map(([lang,items])=>[lang,build([...items.values()])]));
@@ -97,7 +190,7 @@ function build(cards){
   }
   let number=0;
   for(let band=0;band<bands.length;band++){
-    const block=cards.filter(x=>x.band===band).sort((a,b)=>a.topic.localeCompare(b.topic,'pl')||Number(a.sentence)-Number(b.sentence)||a.answer.length-b.answer.length||a.key.localeCompare(b.key,'pl'));
+    const block=cards.filter(x=>x.band===band).sort((a,b)=>a.topic.localeCompare(b.topic,'pl')||Number(a.sentence)-Number(b.sentence)||a.sortLength-b.sortLength||a.progressKey.localeCompare(b.progressKey,'pl'));
     if(!block.length)continue;
     const chunks=Math.ceil(block.length/20);
     const num=Math.max(1,Math.min(chunks,Math.floor(block.length/15)));
@@ -109,11 +202,11 @@ function build(cards){
       for(const x of core)topics.set(x.topic,(topics.get(x.topic)||0)+1);
       const name=[...topics].sort((a,b)=>b[1]-a[1])[0][0];
       const part=titles[name]=(titles[name]||0)+1;
-      const id=bands[band]+'-'+hash(core.map(x=>x.key).join('|'));
+      const id=bands[band]+'-'+hash(core.map(x=>x.progressKey).join('|'));
       steps.push({id,band,core,number:++number,title:name+(part>1?' · '+part:'')});
     }
     const sample=Array.from({length:Math.min(20,block.length)},(_,i)=>block[Math.floor(i*block.length/Math.min(20,block.length))]);
-    steps.push({band,id:'test-'+band+'-'+hash(block.map(x=>x.key).join('|')),core:sample,test:true,title:band%2?'Boss poziomu':'Test końcowy'});
+    steps.push({band,id:'test-'+band+'-'+hash(block.map(x=>x.progressKey).join('|')),core:sample,test:true,title:band%2?'Boss poziomu':'Test końcowy'});
   }
   return {cards,steps};
 }

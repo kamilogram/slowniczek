@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Dotknął się po głowie, jakby próbował sobie coś przypomnieć.",
+      "hint": "Dotknął głowy, jakby próbował sobie coś przypomnieć.",
       "answer": "He touched his head as if trying to remember something."
     },
     {
@@ -12,7 +12,7 @@
       "answer": "She grabbed her neck because her throat hurt."
     },
     {
-      "hint": "Położył rękę na ramieniu przyjaciela.",
+      "hint": "Położył dłoń na ramieniu przyjaciela.",
       "answer": "He placed his hand on his friend's shoulder."
     },
     {
@@ -32,15 +32,15 @@
       "answer": "He broke his finger while playing basketball."
     },
     {
-      "hint": "Pokazał kciuk w górę na znak aprobaty.",
-      "answer": "He gave a thumbs up to show approval."
+      "hint": "Uniósł kciuk na znak aprobaty.",
+      "answer": "He gave a thumbs-up to show approval."
     },
     {
-      "hint": "Położył się na plecach i patrzył w niebo.",
+      "hint": "Leżał na plecach i patrzył w niebo.",
       "answer": "He lay on his back and looked at the sky."
     },
     {
-      "hint": "Poczuła ból w klatce piersiowej i zadzwoniła po pomoc.",
+      "hint": "Poczuła ból w klatce piersiowej i wezwała pomoc.",
       "answer": "She felt pain in her chest and called for help."
     },
     {
@@ -48,7 +48,7 @@
       "answer": "He touched his belly because he was hungry."
     },
     {
-      "hint": "Zapięła pasek wokół talii.",
+      "hint": "Zapięła pasek w talii.",
       "answer": "She fastened the belt around her waist."
     },
     {
@@ -89,7 +89,7 @@
     },
     {
       "hint": "Zmarszczył czoło ze zdziwienia.",
-      "answer": "He furrowed his forehead in surprise."
+      "answer": "He furrowed his brow in surprise."
     },
     {
       "hint": "Uniósł brew z niedowierzaniem.",
@@ -104,7 +104,7 @@
       "answer": "His eyelids began to droop from fatigue."
     },
     {
-      "hint": "Rzęsy były mokre od łez.",
+      "hint": "Jej rzęsy były mokre od łez.",
       "answer": "Her eyelashes were wet from tears."
     },
     {
@@ -124,7 +124,7 @@
       "answer": "His lips trembled with fear."
     },
     {
-      "hint": "Wystawił język w zabawie.",
+      "hint": "Dla żartu wystawił język.",
       "answer": "He stuck out his tongue playfully."
     },
     {
@@ -136,7 +136,7 @@
       "answer": "He touched his chin and got lost in thought."
     },
     {
-      "hint": "Gardło bolało go po krzyczeniu.",
+      "hint": "Bolało go gardło po tym, jak krzyczał.",
       "answer": "His throat hurt after shouting."
     },
     {
@@ -144,11 +144,11 @@
       "answer": "His heart was beating faster from excitement."
     },
     {
-      "hint": "Płuca wypełniły się świeżym powietrzem.",
+      "hint": "Jego płuca wypełniły się świeżym powietrzem.",
       "answer": "His lungs filled with fresh air."
     },
     {
-      "hint": "Żołądek burczał mu z głodu.",
+      "hint": "Burczało mu w brzuchu z głodu.",
       "answer": "His stomach was growling from hunger."
     },
     {
@@ -156,11 +156,11 @@
       "answer": "His kidneys started hurting after the workout."
     },
     {
-      "hint": "Wątroba jest ważnym organem w ciele.",
+      "hint": "Wątroba to ważny narząd w organizmie.",
       "answer": "The liver is an important organ in the body."
     },
     {
-      "hint": "Skóra była sucha i popękana.",
+      "hint": "Jej skóra była sucha i popękana.",
       "answer": "Her skin was dry and cracked."
     },
     {
@@ -184,12 +184,12 @@
       "answer": "The brain processes all information."
     },
     {
-      "hint": "Paznokcie pomalowała na czerwono.",
+      "hint": "Pomalowała paznokcie na czerwono.",
       "answer": "She painted her nails red."
     },
     {
-      "hint": "Pępek wystawał spod koszulki.",
-      "answer": "His navel was showing under the shirt."
+      "hint": "Spod koszulki było widać jego pępek.",
+      "answer": "His navel was visible below the hem of his T-shirt."
     }
   ],
   "count": 47

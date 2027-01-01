@@ -20,7 +20,7 @@
       "answer": "My sister just passed her driving test."
     },
     {
-      "hint": "Dziadek opowiadał mi historię z wojny.",
+      "hint": "Dziadek opowiedział mi historię z czasów wojny.",
       "answer": "Grandpa told me a story from the war."
     },
     {
@@ -37,10 +37,10 @@
     },
     {
       "hint": "Kuzyn gra w piłkę nożną w lokalnym klubie.",
-      "answer": "My cousin plays football in a local club."
+      "answer": "My cousin plays football for a local club."
     },
     {
-      "hint": "Kuzynka studiuje medycynę.",
+      "hint": "Moja kuzynka studiuje medycynę.",
       "answer": "My cousin is studying medicine."
     },
     {
@@ -100,11 +100,11 @@
       "answer": "My godmother brought me a birthday gift."
     },
     {
-      "hint": "Mój brat cioteczny mieszka w Krakowie.",
+      "hint": "Mój kuzyn mieszka w Krakowie.",
       "answer": "My cousin lives in Kraków."
     },
     {
-      "hint": "Siostra cioteczna zaprosiła mnie na wesele.",
+      "hint": "Moja kuzynka zaprosiła mnie na swój ślub.",
       "answer": "My cousin invited me to her wedding."
     },
     {
@@ -152,20 +152,20 @@
       "answer": "My granddaughter loves drawing."
     },
     {
-      "hint": "Bratanek gra w szachy.",
+      "hint": "Mój bratanek gra w szachy.",
       "answer": "My nephew plays chess."
     },
     {
-      "hint": "Bratanica śpiewa w chórze.",
+      "hint": "Moja bratanica śpiewa w chórze.",
       "answer": "My niece sings in a choir."
     },
     {
-      "hint": "Ojciec chrzestny przyszedł na komunię.",
-      "answer": "My godfather came to the communion."
+      "hint": "Mój ojciec chrzestny przyszedł na moją pierwszą komunię.",
+      "answer": "My godfather came to my First Communion."
     },
     {
       "hint": "Matka chrzestna podarowała mi medalik.",
-      "answer": "My godmother gave me a medal."
+      "answer": "My godmother gave me a religious medal."
     },
     {
       "hint": "Rodzina spotkała się na święta.",
@@ -180,20 +180,20 @@
       "answer": "The children were playing in the garden."
     },
     {
-      "hint": "Rodzeństwo często się kłóci, ale też wspiera.",
+      "hint": "Rodzeństwo często się kłóci, ale też się wspiera.",
       "answer": "Siblings often argue but also support each other."
     },
     {
       "hint": "Małżonkowie wyjechali na wakacje.",
-      "answer": "The spouses went on vacation."
+      "answer": "The married couple went on vacation."
     },
     {
       "hint": "Krewni przyjechali z daleka na uroczystość.",
       "answer": "Relatives came from afar for the ceremony."
     },
     {
-      "hint": "Mój tata i mama poznali się na studiach.",
-      "answer": "My dad and mom met in college."
+      "hint": "Moja mama i mój tata poznali się na studiach.",
+      "answer": "My mom and dad met in college."
     },
     {
       "hint": "Dziadkowie opiekują się wnukami w weekendy.",

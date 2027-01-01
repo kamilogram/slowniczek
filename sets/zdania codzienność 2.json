@@ -12,7 +12,7 @@
       "answer": "I think we should make a shopping list for tomorrow."
     },
     {
-      "hint": "Możesz sprawdzić, czy pralka skończyła?",
+      "hint": "Możesz sprawdzić, czy pralka skończyła pranie?",
       "answer": "Can you check if the washing machine is done?"
     },
     {
@@ -32,8 +32,8 @@
       "answer": "The coffee tastes especially good today."
     },
     {
-      "hint": "Możesz otworzyć okno, trochę duszno.",
-      "answer": "Could you open the window, it’s a bit stuffy."
+      "hint": "Możesz otworzyć okno? Jest trochę duszno.",
+      "answer": "Could you open the window? It’s a bit stuffy."
     },
     {
       "hint": "Zapomniałem wyłączyć światło w łazience.",
@@ -64,7 +64,7 @@
       "answer": "Do you feel like tea or coffee?"
     },
     {
-      "hint": "Pamiętaj, że dziś mamy spotkanie o 18.",
+      "hint": "Pamiętaj, że dziś mamy spotkanie o szóstej.",
       "answer": "Remember we have a meeting at six today."
     },
     {
@@ -72,11 +72,11 @@
       "answer": "Can you put some music on in the background?"
     },
     {
-      "hint": "Chciałbym spróbować tej nowej restauracji.",
+      "hint": "Chciałbym wypróbować tę nową restaurację.",
       "answer": "I’d like to try that new restaurant."
     },
     {
-      "hint": "Czy możesz mnie obudzić trochę wcześniej jutro?",
+      "hint": "Czy możesz mnie jutro obudzić trochę wcześniej?",
       "answer": "Could you wake me up a bit earlier tomorrow?"
     },
     {
@@ -100,11 +100,11 @@
       "answer": "Can you lock the door?"
     },
     {
-      "hint": "Chciałbym wyjść na rower, pójdziesz ze mną?",
-      "answer": "I’d like to go cycling, will you join me?"
+      "hint": "Chciałbym pojechać na rower. Dołączysz do mnie?",
+      "answer": "I’d like to go cycling. Will you join me?"
     },
     {
-      "hint": "Dziś pachnie u nas jak w cukierni.",
+      "hint": "Dziś pachnie tu jak w piekarni.",
       "answer": "It smells like a bakery here today."
     },
     {
@@ -124,8 +124,8 @@
       "answer": "Did you make the reservation at the hotel?"
     },
     {
-      "hint": "Nie zapomnij zabrać parasola, może padać.",
-      "answer": "Don’t forget to take an umbrella, it might rain."
+      "hint": "Nie zapomnij zabrać parasola, bo może padać.",
+      "answer": "Don’t forget to take an umbrella because it might rain."
     },
     {
       "hint": "Możesz sprawdzić, czy mamy jeszcze mleko?",
@@ -140,8 +140,8 @@
       "answer": "Do you feel like something sweet after lunch?"
     },
     {
-      "hint": "Zrobiłem ci herbatę, jest na stole.",
-      "answer": "I made you some tea, it’s on the table."
+      "hint": "Zrobiłem ci herbatę. Stoi na stole.",
+      "answer": "I made you some tea. It’s on the table."
     },
     {
       "hint": "Możesz sprawdzić pocztę?",
@@ -160,7 +160,7 @@
       "answer": "Tonight I just want to relax."
     },
     {
-      "hint": "Czy mogłabyś zadzwonić do twojej mamy?",
+      "hint": "Czy mogłabyś zadzwonić do swojej mamy?",
       "answer": "Could you call your mom?"
     },
     {
@@ -256,7 +256,7 @@
       "answer": "Your soup was really flavorful."
     },
     {
-      "hint": "Możesz sprawdzić, czy drzwi są zamknięte?",
+      "hint": "Możesz sprawdzić, czy drzwi są zamknięte na klucz? (pytanie z Can)",
       "answer": "Can you check if the door is locked?"
     },
     {
@@ -308,7 +308,7 @@
       "answer": "I can’t decide what to cook today."
     },
     {
-      "hint": "Masz ochotę posłuchać podcastu razem?",
+      "hint": "Masz ochotę posłuchać razem podcastu?",
       "answer": "Do you feel like listening to a podcast together?"
     },
     {
@@ -320,8 +320,8 @@
       "answer": "Your spaghetti turned out perfect."
     },
     {
-      "hint": "Możesz zamknąć balkon przed snem?",
-      "answer": "Can you close the balcony before bed?"
+      "hint": "Możesz zamknąć drzwi balkonowe przed snem?",
+      "answer": "Can you close the balcony door before bed?"
     }
   ],
   "count": 80

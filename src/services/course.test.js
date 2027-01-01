@@ -37,3 +37,11 @@ test('reviews at most five difficult words, in the same language only',()=>{
   assert.equal(lessonDeck(course,second,rows,state).length,25);
   assert.equal(lessonDeck(course,second,rows.map(r=>({...r,language:'it-IT'})),state).length,20);
 });
+test('English proofreading preserves lesson and test IDs but grades the revised answer',()=>{
+  const build=answer=>catalog([{language:'en',type:'sentence',words:[{hint:'Przetrzyj stół, bo jest brudny.',answer}]}])['en-US'];
+  const old=build('Wipe the table, it’s dirty.');
+  const revised=build('Wipe the table because it’s dirty.');
+  assert.deepEqual(old.steps.map(s=>s.id),revised.steps.map(s=>s.id));
+  assert.equal(revised.steps[0].core[0].key,"wipe the table because it's dirty");
+  assert.notEqual(old.cards[0].key,revised.cards[0].key);
+});

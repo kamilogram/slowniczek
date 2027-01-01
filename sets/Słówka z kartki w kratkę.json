@@ -132,7 +132,7 @@
       "answer": "delay"
     },
     {
-      "hint": "zrzut",
+      "hint": "zrzut (np. pamięci komputera)",
       "answer": "dump"
     },
     {
@@ -180,7 +180,7 @@
       "answer": "essentials"
     },
     {
-      "hint": "pobrać",
+      "hint": "pobrać (np. dane), przynieść",
       "answer": "fetch"
     },
     {
@@ -288,7 +288,7 @@
       "answer": "overlay"
     },
     {
-      "hint": "przestrzegać",
+      "hint": "być posłusznym, przestrzegać (np. prawa)",
       "answer": "obey"
     },
     {
@@ -328,7 +328,7 @@
       "answer": "property"
     },
     {
-      "hint": "szczytowy",
+      "hint": "z wyraźnymi szczytami (o wykresie)",
       "answer": "peaky"
     },
     {
@@ -420,7 +420,7 @@
       "answer": "supplied"
     },
     {
-      "hint": "podkładka",
+      "hint": "cienka podkładka regulacyjna",
       "answer": "shim"
     },
     {
@@ -440,7 +440,7 @@
       "answer": "splash"
     },
     {
-      "hint": "zatrzasnąć",
+      "hint": "zatrzasnąć (np. wieczko, w połączeniu z shut)",
       "answer": "snap"
     },
     {
@@ -460,7 +460,7 @@
       "answer": "slope"
     },
     {
-      "hint": "pochylić",
+      "hint": "przekrzywić, zniekształcić (np. wyniki)",
       "answer": "skew"
     },
     {
@@ -528,7 +528,7 @@
       "answer": "weed"
     },
     {
-      "hint": "towar",
+      "hint": "wyrób, produkt (np. w złożeniu glassware)",
       "answer": "ware"
     },
     {

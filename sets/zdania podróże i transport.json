@@ -24,16 +24,16 @@
       "answer": "We need to be at the airport two hours earlier."
     },
     {
-      "hint": "Czy autobus jedzie do centrum?",
+      "hint": "Czy ten autobus jedzie do centrum?",
       "answer": "Does this bus go to the city center?"
     },
     {
-      "hint": "Zapomniałem biletu kolejowego w hotelu.",
-      "answer": "I forgot the train ticket at the hotel."
+      "hint": "Zostawiłem bilet kolejowy w hotelu.",
+      "answer": "I left my train ticket at the hotel."
     },
     {
-      "hint": "Który peron jest dla pociągu do Berlina?",
-      "answer": "Which platform is for the train to Berlin?"
+      "hint": "Z którego peronu odjeżdża pociąg do Berlina?",
+      "answer": "Which platform does the train to Berlin leave from?"
     },
     {
       "hint": "Gdzie mogę kupić bilet na metro?",
@@ -84,8 +84,8 @@
       "answer": "Is there a direct train to Krakow?"
     },
     {
-      "hint": "Musimy nadać bagaż przed odprawą.",
-      "answer": "We need to check in the luggage before boarding."
+      "hint": "Musimy nadać bagaż przed wejściem na pokład.",
+      "answer": "We need to check in our luggage before boarding."
     },
     {
       "hint": "Ten bilet jest tylko w jedną stronę.",
@@ -96,12 +96,12 @@
       "answer": "Where can I find a taxi stand?"
     },
     {
-      "hint": "Na jakim dworcu wysiadamy?",
+      "hint": "Na której stacji wysiadamy?",
       "answer": "At which station are we getting off?"
     },
     {
-      "hint": "Pociąg jedzie za szybko, nie mogę patrzeć za okno.",
-      "answer": "The train goes too fast, I can't look out the window."
+      "hint": "Pociąg jedzie tak szybko, że nie mogę patrzeć przez okno.",
+      "answer": "The train is going so fast that I can't look out the window."
     },
     {
       "hint": "Czy chcesz miejsce przy oknie czy przy przejściu?",
@@ -112,8 +112,8 @@
       "answer": "I got lost in the subway."
     },
     {
-      "hint": "Czy masz prawo jazdy przy sobie?",
-      "answer": "Do you have your driving license with you?"
+      "hint": "Czy masz przy sobie prawo jazdy?",
+      "answer": "Do you have your driver's license with you?"
     },
     {
       "hint": "Musimy zatankować samochód.",
@@ -136,8 +136,8 @@
       "answer": "The plane is taking off in a moment."
     },
     {
-      "hint": "Ten lot jest bezpośredni czy z przesiadką?",
-      "answer": "Is this flight direct or with a stopover?"
+      "hint": "Czy lecimy bezpośrednio, czy musimy się przesiąść?",
+      "answer": "Are we flying direct, or do we have to change planes?"
     },
     {
       "hint": "Zarezerwowałam hotel blisko dworca.",
@@ -164,8 +164,8 @@
       "answer": "Do we have to pay for extra luggage?"
     },
     {
-      "hint": "Podaj mi adres hotelu, wpiszę go do nawigacji.",
-      "answer": "Give me the hotel address, I'll put it in the GPS."
+      "hint": "Podaj mi adres hotelu, a wpiszę go do nawigacji.",
+      "answer": "Give me the hotel address and I’ll enter it into the GPS."
     },
     {
       "hint": "Gdzie jest najbliższa stacja benzynowa?",
@@ -180,8 +180,8 @@
       "answer": "We need to get off at the next stop."
     },
     {
-      "hint": "Zamówiłem bilet powrotny.",
-      "answer": "I ordered a return ticket."
+      "hint": "Kupiłem bilet w obie strony.",
+      "answer": "I bought a return ticket."
     },
     {
       "hint": "Czy autobus zatrzymuje się przy muzeum?",
@@ -192,11 +192,11 @@
       "answer": "The flight lasts over three hours."
     },
     {
-      "hint": "Samolot ląduje w innym terminalu.",
-      "answer": "The plane lands at a different terminal."
+      "hint": "Samolot przylatuje do innego terminalu.",
+      "answer": "The plane arrives at a different terminal."
     },
     {
-      "hint": "Czy możemy wymienić miejsca w samolocie?",
+      "hint": "Czy możemy zmienić miejsca w samolocie?",
       "answer": "Can we change seats on the plane?"
     },
     {
@@ -205,7 +205,7 @@
     },
     {
       "hint": "Muszę znaleźć przechowalnię bagażu.",
-      "answer": "I need to find the luggage storage."
+      "answer": "I need to find the luggage storage area."
     },
     {
       "hint": "Czy masz przy sobie bilety autobusowe?",
@@ -228,7 +228,7 @@
       "answer": "I lost my suitcase during the flight."
     },
     {
-      "hint": "Czy masz numer lotu zapisany?",
+      "hint": "Czy masz zapisany numer lotu?",
       "answer": "Do you have the flight number written down?"
     },
     {
@@ -268,12 +268,12 @@
       "answer": "The flight was canceled due to the weather."
     },
     {
-      "hint": "Czy musimy płacić za autostradę?",
-      "answer": "Do we have to pay for the highway?"
+      "hint": "Czy musimy płacić za przejazd tą autostradą?",
+      "answer": "Do we have to pay a toll on this highway?"
     },
     {
-      "hint": "Kupmy bilety wcześniej, bo mogą być drogie.",
-      "answer": "Let's buy tickets earlier because they might be expensive."
+      "hint": "Kupmy bilety wcześniej, bo później mogą być droższe.",
+      "answer": "Let's buy tickets early because they might cost more later."
     }
   ],
   "count": 68

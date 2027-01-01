@@ -12,12 +12,12 @@
       "answer": "I have been taking lessons for a year."
     },
     {
-      "hint": "Gramy dziś skalę C-dur.",
+      "hint": "Gramy dziś gamę C-dur.",
       "answer": "We're playing the C major scale today."
     },
     {
-      "hint": "Ćwiczę lewą rękę.",
-      "answer": "I'm practicing my left hand."
+      "hint": "Ćwiczę partię lewej ręki.",
+      "answer": "I'm practicing the left-hand part."
     },
     {
       "hint": "Mój nauczyciel jest bardzo cierpliwy.",
@@ -32,8 +32,8 @@
       "answer": "Today I will play a new song."
     },
     {
-      "hint": "Mam zadanie domowe do przećwiczenia.",
-      "answer": "I have homework to practice."
+      "hint": "Mam przećwiczyć ten utwór w ramach pracy domowej.",
+      "answer": "I have to practice this piece for homework."
     },
     {
       "hint": "Gram gamy każdego dnia.",
@@ -56,7 +56,7 @@
       "answer": "Sometimes I practice on the keyboard at home."
     },
     {
-      "hint": "Chciałbym grać szybciej.",
+      "hint": "Chcę grać szybciej.",
       "answer": "I want to play faster."
     },
     {
@@ -100,8 +100,8 @@
       "answer": "I try not to look at my hands."
     },
     {
-      "hint": "Uczę się nut po angielsku i po polsku.",
-      "answer": "I'm learning notes in English and Polish."
+      "hint": "Uczę się nazw dźwięków po angielsku i po polsku.",
+      "answer": "I'm learning the names of the notes in English and Polish."
     },
     {
       "hint": "Mamy krótką rozgrzewkę na początek.",
@@ -132,7 +132,7 @@
       "answer": "The teacher shows me new techniques."
     },
     {
-      "hint": "Czasami gram dwoma rękami jednocześnie.",
+      "hint": "Czasami gram obiema rękami jednocześnie.",
       "answer": "Sometimes I play with both hands at the same time."
     },
     {
@@ -140,7 +140,7 @@
       "answer": "I'm learning to play by ear."
     },
     {
-      "hint": "Po lekcji rozmawiamy o postępach.",
+      "hint": "Po lekcji rozmawiamy o moich postępach.",
       "answer": "After the lesson, we talk about my progress."
     },
     {
@@ -161,14 +161,14 @@
     },
     {
       "hint": "Dostałem nowy zeszyt nutowy.",
-      "answer": "I got a new sheet music notebook."
+      "answer": "I got a new music manuscript book."
     },
     {
       "hint": "Lubię ćwiczyć po lekcji.",
       "answer": "I like practicing after the lesson."
     },
     {
-      "hint": "Bazuję na wskazówkach nauczyciela.",
+      "hint": "Kieruję się wskazówkami nauczyciela.",
       "answer": "I rely on my teacher's guidance."
     },
     {
@@ -180,8 +180,8 @@
       "answer": "I'm learning new musical terms."
     },
     {
-      "hint": "Poprawiamy tempo utworu.",
-      "answer": "We improve the tempo of the piece."
+      "hint": "Pracujemy nad tempem utworu.",
+      "answer": "We're working on the tempo of the piece."
     },
     {
       "hint": "Gram fragmenty wielokrotnie, by je zapamiętać.",
@@ -200,12 +200,12 @@
       "answer": "Sometimes I forget the notes."
     },
     {
-      "hint": "Zmieniam ustawienia ławki przed grą.",
-      "answer": "I adjust the bench before playing."
+      "hint": "Przed grą reguluję wysokość ławy fortepianowej.",
+      "answer": "I adjust the height of the piano bench before playing."
     },
     {
-      "hint": "Gram też proste ćwiczenia rozciągające palce.",
-      "answer": "I also practice simple finger stretching exercises."
+      "hint": "Wykonuję też proste ćwiczenia rozciągające palce.",
+      "answer": "I also do simple stretches for my fingers."
     },
     {
       "hint": "Nagraliśmy lekcję na telefonie.",
@@ -224,11 +224,11 @@
       "answer": "The teacher explains differences between notes."
     },
     {
-      "hint": "Ćwiczę przebiegi palców.",
-      "answer": "I'm practicing fingering runs."
+      "hint": "Ćwiczę palcowanie w szybkich pasażach.",
+      "answer": "I'm practicing the fingering for fast passages."
     },
     {
-      "hint": "Zadanie domowe na następną lekcję już mam.",
+      "hint": "Mam już zadanie domowe na następną lekcję.",
       "answer": "I already have the homework for the next lesson."
     },
     {
@@ -240,8 +240,8 @@
       "answer": "We practice transitions between chords."
     },
     {
-      "hint": "Nagrywam swoje ćwiczenia na dyktafon.",
-      "answer": "I record my practice on a recorder."
+      "hint": "Nagrywam swoje ćwiczenia na dyktafonie.",
+      "answer": "I use a voice recorder to record my practice sessions."
     },
     {
       "hint": "Starannie czytam nuty, by nie popełnić błędów.",
@@ -264,8 +264,8 @@
       "answer": "I meet with the teacher once a week."
     },
     {
-      "hint": "Mam tablice z nutami na ścianie.",
-      "answer": "I have a sheet music chart on the wall."
+      "hint": "Mam na ścianie planszę z nutami.",
+      "answer": "I have a chart of musical notes on the wall."
     },
     {
       "hint": "Po lekcji ćwiczę w domu na własnym pianinie.",

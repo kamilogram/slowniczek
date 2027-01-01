@@ -57,7 +57,7 @@
     },
     {
       "hint": "W wolne wieczory lubimy słuchać muzyki jazzowej.",
-      "answer": "In free evenings we like to listen to jazz music."
+      "answer": "On our free evenings, we like to listen to jazz."
     },
     {
       "hint": "Mam kolekcję znaczków z różnych krajów.",
@@ -68,11 +68,11 @@
       "answer": "We love going to museums and art galleries."
     },
     {
-      "hint": "W weekend spróbuję nowego przepisu na makaron.",
+      "hint": "W ten weekend wypróbuję nowy przepis na makaron.",
       "answer": "This weekend I’ll try a new pasta recipe."
     },
     {
-      "hint": "Każdego lata jeździmy na rowerze nad jezioro.",
+      "hint": "Każdego lata jeździmy na rowerach nad jezioro.",
       "answer": "Every summer we ride bikes to the lake."
     },
     {
@@ -88,7 +88,7 @@
       "answer": "In my free time I write short stories."
     },
     {
-      "hint": "Moja żona piecze chleb jako hobby.",
+      "hint": "Moja żona hobbystycznie piecze chleb.",
       "answer": "My wife bakes bread as a hobby."
     },
     {
@@ -152,7 +152,7 @@
       "answer": "I love skiing in the winter."
     },
     {
-      "hint": "Gram w drużynie amatorskiej w koszykówkę.",
+      "hint": "Gram w amatorskiej drużynie koszykarskiej.",
       "answer": "I play in an amateur basketball team."
     },
     {
@@ -280,12 +280,12 @@
       "answer": "I’d like to learn origami."
     },
     {
-      "hint": "Moim hobby jest gotowanie kuchni azjatyckiej.",
-      "answer": "My hobby is cooking Asian cuisine."
+      "hint": "Moim hobby jest przygotowywanie dań kuchni azjatyckiej.",
+      "answer": "My hobby is cooking Asian dishes."
     },
     {
       "hint": "Uwielbiam grać w gry RPG z przyjaciółmi.",
-      "answer": "I love playing RPG games with my friends."
+      "answer": "I love playing RPGs with my friends."
     }
   ],
   "count": 71
