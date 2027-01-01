@@ -1,3 +1,4 @@
+import {distractors} from './distractors.js';
 import {loadFromStorage, saveToStorage} from './storage.js';
 
 const key='slowkaArena.v1';
@@ -85,14 +86,15 @@ export function shuffled(list) {
   return arr;
 }
 export function choices(card,deck) {
-  const values=new Map();
-  const correct=normalize(card.answer);
-  for(const x of deck){
-    const value=normalize(x.answer);
-    if(x.language===card.language && normalize(x.hint)!==normalize(card.hint) && value && value!==correct) values.set(value,x.answer);
+  const seen=new Set([normalize(card.answer)]);
+  const hint=normalize(card.hint);
+  for(const other of deck){
+    if(other.language===card.language && normalize(other.hint)!==hint)seen.add(normalize(other.answer));
+    if(seen.size===4)break;
   }
-  if(values.size<3) return [];
-  return shuffled([card.answer,...shuffled([...values.values()]).slice(0,3)]);
+  if(seen.size<4)return [];
+  const wrong=distractors(card,shuffled,normalize);
+  return wrong.length===3?shuffled([card.answer,...wrong]):[];
 }
 export function raceBonus(combo) {
   return {points:10*Math.min(5,1+Math.floor(combo/5)),seconds:combo>0 && combo%5===0?2:0};

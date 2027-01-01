@@ -1,3 +1,4 @@
+import {placementItems} from './placementItems.js';
 import {anchors} from './courseAnchors.js';
 import {normalize, shuffled} from './arena.js';
 import {locale} from './learning.js';
@@ -173,7 +174,11 @@ export function unlockedThrough(steps,progress){
   return reached;
 }
 export function placement(cards){
-  return bands.flatMap((_,band)=>shuffled(cards.filter(c=>c.band===band)).slice(0,4));
+  return bands.flatMap((_,band)=>{
+    const pool=cards.filter(c=>c.band===band);
+    const reviewed=pool.filter(c=>c.language==='en-US' && placementItems.has(c.answer));
+    return shuffled(reviewed.length>=4?reviewed:pool).slice(0,4);
+  });
 }
 export function estimate(results){
   let last=0;
