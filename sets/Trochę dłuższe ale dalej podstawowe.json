@@ -41,7 +41,7 @@
     },
     {
       "hint": "Nie mam czasu w poniedziałek.",
-      "answer": "Je n'ai pas de temps lundi."
+      "answer": "Je n'ai pas le temps lundi."
     },
     {
       "hint": "Często jem owoce na śniadanie.",
@@ -84,8 +84,8 @@
       "answer": "J'aime regarder des films le soir."
     },
     {
-      "hint": "Czy masz jakieś rodzeństwo?",
-      "answer": "As-tu des frères ou sœurs ?"
+      "hint": "Czy masz braci lub siostry?",
+      "answer": "As-tu des frères ou des sœurs ?"
     },
     {
       "hint": "Moja mama pracuje w szpitalu.",
@@ -104,8 +104,8 @@
       "answer": "Peux-tu répéter la question ?"
     },
     {
-      "hint": "Obiad jest gotowy na stole.",
-      "answer": "Le dîner est prêt sur la table."
+      "hint": "Kolacja jest gotowa i już stoi na stole.",
+      "answer": "Le dîner est prêt et déjà sur la table."
     },
     {
       "hint": "Mój dziadek codziennie czyta gazetę.",
@@ -189,7 +189,7 @@
     },
     {
       "hint": "Dziewczynka rysuje obrazek.",
-      "answer": "La fille dessine un dessin."
+      "answer": "La petite fille fait un dessin."
     },
     {
       "hint": "Dzisiaj mamy w szkole test.",
@@ -212,7 +212,7 @@
       "answer": "Ma sœur aime lire des bandes dessinées."
     },
     {
-      "hint": "Jego pokój jest zawsze czysty.",
+      "hint": "Jego lub jej pokój jest zawsze czysty.",
       "answer": "Sa chambre est toujours propre."
     },
     {

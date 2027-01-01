@@ -32,72 +32,72 @@
       "answer": "Beware of malware that will affect files."
     },
     {
-      "hint": "Krótko wyreguluj koraliki, aby powiązać dane.",
-      "answer": "Briefly adjust the beads to bind the data."
+      "hint": "Przesuń koraliki, zanim zawiążesz sznurek.",
+      "answer": "Adjust the beads before you tie the string."
     },
     {
       "hint": "Wezwij zespół, aby rozważył zamknięcie projektu.",
       "answer": "Call on the team to consider the project closure."
     },
     {
-      "hint": "Lustro wypukłe służy do rozróżniania obiektów.",
-      "answer": "A convex mirror is used to distinguish objects."
+      "hint": "Lustro wypukłe zapewnia szersze pole widzenia.",
+      "answer": "A convex mirror provides a wider field of view."
     },
     {
       "hint": "Jeśli nie masz pewności, nie rób zamieszania.",
-      "answer": "If you are not confident, do not cause a splash."
+      "answer": "If you're not sure, don't make a fuss."
     },
     {
-      "hint": "Z powodu opóźnienia, pozbądź się plików i wyślij nową partię.",
-      "answer": "Due to the delay, dispose of files and dispatch a new batch."
+      "hint": "Z powodu opóźnienia usuń stare pliki i wyślij nową partię.",
+      "answer": "Due to the delay, dispose of the old files and dispatch a new batch."
     },
     {
-      "hint": "Zapewnij, że czas trwania nie jest zbyt długi, aby nie eksploatować zasobów.",
-      "answer": "Ensure the duration is not too long to exploit resources."
+      "hint": "Ogranicz czas wykonania, żeby oszczędzić zasoby.",
+      "answer": "Limit the execution time to conserve resources."
     },
     {
-      "hint": "Program musi zostać wykonany i dane udostępnione, ale bez wyłączeń.",
-      "answer": "The program must be executed and data expose without exclusion."
+      "hint": "Trzeba uruchomić program i wyświetlić wszystkie dane.",
+      "answer": "The program must be run and all the data must be displayed."
     },
     {
-      "hint": "Pobierz wszystkie niezbędne elementy przed pójściem spać.",
-      "answer": "Fetch all the essentials prior to going to sleep."
+      "hint": "Przed snem przynieś wszystko, czego potrzebujesz.",
+      "answer": "Fetch everything you need before going to bed."
     },
     {
-      "hint": "Opłata zależy od prognozy i będzie się zmieniać.",
+      "hint": "Opłata zależy od prognozy i może się zmieniać.",
       "answer": "The fee depends on the forecast and may vary."
     },
     {
-      "hint": "Wierność marki ma pierwszeństwo, ale smak jest ważny.",
-      "answer": "Brand fidelity takes precedence, but flavour is important."
+      "hint": "Wierność marce jest najważniejsza, ale smak też się liczy.",
+      "answer": "Brand loyalty comes first, but flavour matters too."
     },
     {
       "hint": "Musisz podać wartość wcięcia w kodzie.",
-      "answer": "You must indent the code with a value."
+      "answer": "You must specify how far to indent the code."
     },
     {
       "hint": "Ta branża odziedziczyła wiele od swoich przodków.",
       "answer": "This industry has inherited a lot from its ancestors."
     },
     {
-      "hint": "Obszar ten leży obok skrzyżowania.",
-      "answer": "This area lies merely next to the intersection."
+      "hint": "Ten teren leży tuż obok skrzyżowania.",
+      "answer": "This area is right next to the intersection."
     },
     {
       "hint": "Obowiązkowe jest sprawdzenie kodu zagnieżdżonego.",
       "answer": "It is mandatory to check the nested code."
     },
     {
-      "hint": "Musisz przestrzegać zasad znaczników i nie nakładać elementów.",
+      "hint": "Musisz przestrzegać zasad zapisu znaczników i nie nakładać elementów na siebie.",
       "answer": "You must obey the markup rules and not overlay elements."
     },
     {
-      "hint": "Wiadomość musi poprzedzać definicję i ją dodamy na początku.",
-      "answer": "The message must precede the definition, and we will prepend it."
+      "hint": "Dodamy komunikat na początku, żeby poprzedzał definicję.",
+      "answer": "We will prepend the message so that it comes before the definition."
     },
     {
-      "hint": "Możesz uszczypnąć, aby rozpakować element i przywrócić go.",
-      "answer": "You can pinch to unwrap the element and restore it."
+      "hint": "Zsuń dwa palce na ekranie, aby pomniejszyć obraz.",
+      "answer": "Pinch the screen to zoom out."
     },
     {
       "hint": "Zdefiniuj tę właściwość jako trwałą dla systemu.",
@@ -108,7 +108,7 @@
       "answer": "Our ultimate purpose is to create a robust system."
     },
     {
-      "hint": "Musimy odwrócić listę i ponownie sprawdzić jej cel.",
+      "hint": "Musimy odwrócić kolejność elementów listy i krótko przypomnieć, do czego służy.",
       "answer": "We need to reverse the list and recap its purpose."
     },
     {
@@ -116,16 +116,16 @@
       "answer": "We will release a new version with refined code to resolve the issue."
     },
     {
-      "hint": "Usuń chwasty, aby ujawnić ogród.",
+      "hint": "Musimy usunąć chwasty, żeby odsłonić ogród.",
       "answer": "We need to weed the area to reveal the garden."
     },
     {
-      "hint": "To jest przejaw mądrych decyzji w zakresie projektowania.",
-      "answer": "This is a yield of wise design decisions."
+      "hint": "To efekt przemyślanych decyzji projektowych.",
+      "answer": "This is the result of wise design decisions."
     },
     {
-      "hint": "To, co dostarczono, było tylko małym fragmentem w zasięgu.",
-      "answer": "What was supplied was merely a small snippet in scope."
+      "hint": "Dostarczono jedynie krótki fragment kodu.",
+      "answer": "Only a short snippet of code was supplied."
     },
     {
       "hint": "Zacznij od zera, by upewnić się, że próbki są ułożone w stos.",
@@ -144,16 +144,16 @@
       "answer": "You can use the utility to wrap the component."
     },
     {
-      "hint": "Trend cenowy zmierza w górę.",
-      "answer": "The price trend has been trending upward."
+      "hint": "Ceny wykazują tendencję wzrostową.",
+      "answer": "Prices have been trending upward."
     },
     {
-      "hint": "Naczynia to produkt zintegrowany z ramami firmy.",
-      "answer": "The kitchen ware is a product integrated within the bootstrap framework."
+      "hint": "Sklep z artykułami kuchennymi korzysta z frameworka Bootstrap.",
+      "answer": "The online kitchenware store uses the Bootstrap framework."
     },
     {
-      "hint": "Dodaj nowy element, aby był spójny z dziedzictwem projektu.",
-      "answer": "Append a new item to be consistent with the legacy."
+      "hint": "Dodaj element na końcu listy, tak jak w starszej wersji systemu.",
+      "answer": "Append an item to the list as in the legacy system."
     },
     {
       "hint": "Użyliśmy kodu dostawcy, aby uniknąć tworzenia własnego elementu otaczającego.",
@@ -176,7 +176,7 @@
       "answer": "These machines extrude the metal under pressure."
     },
     {
-      "hint": "Musisz karmić algorytm danymi, by poprawić jego wydajność.",
+      "hint": "Musisz dostarczyć algorytmowi dane, aby poprawić jego wydajność.",
       "answer": "You must feed the algorithm with data to improve its performance."
     },
     {
@@ -185,23 +185,23 @@
     },
     {
       "hint": "Nowe zasady są ściśle powiązane z tymi, które odziedziczyliśmy.",
-      "answer": "The new rules are tightly tied to the ones we inherit."
+      "answer": "The new rules are closely tied to the ones we inherited."
     },
     {
       "hint": "Musisz wywołać tę funkcję z prawidłowymi parametrami.",
       "answer": "You must invoke this function with the correct parameters."
     },
     {
-      "hint": "Wideo z przeplotem (interlaced) to zaledwie niewielka zmiana.",
-      "answer": "Interlaced video is merely a minor change."
+      "hint": "Ten plik zawiera wideo z przeplotem.",
+      "answer": "This file contains interlaced video."
     },
     {
-      "hint": "Zostawiamy przestarzały kod, który wymaga oznaczania.",
-      "answer": "We are leaving behind legacy code that requires markup."
+      "hint": "Zastępujemy stary kod, który generuje znaczniki HTML.",
+      "answer": "We are replacing legacy code that generates HTML markup."
     },
     {
       "hint": "Ceny będą niższe od tego momentu.",
-      "answer": "Onward from this point, the prices will be lower."
+      "answer": "From this point onward, prices will be lower."
     },
     {
       "hint": "Jak możemy uzyskać dostęp do tych plików z naszego systemu?",
@@ -224,35 +224,35 @@
       "answer": "We managed to retrieve all the files after the failure."
     },
     {
-      "hint": "Spróbujemy rozwiązać problem i zweryfikować jego prawdziwą przyczynę.",
+      "hint": "Spróbujemy rozwiązać problem i ujawnić jego prawdziwą przyczynę.",
       "answer": "We will try to resolve the issue and reveal its true cause."
     },
     {
-      "hint": "Ten sklep detaliczny oferuje kupony na wymianę z zakupów.",
-      "answer": "This retail store offers redemption coupons from purchases."
+      "hint": "Sklep oferuje kupony, które można wykorzystać przy kolejnych zakupach.",
+      "answer": "The store offers coupons you can redeem on your next purchase."
     },
     {
-      "hint": "Funkcja używa rekursji do analizowania kodu w zasięgu.",
-      "answer": "The function uses recursion to analyze the code in scope."
+      "hint": "Funkcja wykorzystuje rekurencję do analizy kodu w bieżącym zakresie.",
+      "answer": "The function uses recursion to analyze the code in the current scope."
     },
     {
-      "hint": "Używamy shimu, aby upewnić się, że komponenty są dostarczone.",
-      "answer": "We use a shim to ensure the components are supplied."
+      "hint": "Używamy podkładki regulacyjnej, aby wyrównać części.",
+      "answer": "We use a shim to align the components."
     },
     {
       "hint": "Chcemy, aby wiersze w tabeli były w paski, bez pochylenia.",
       "answer": "We want the table rows to be striped, without skew."
     },
     {
-      "hint": "Spróbuj szybko zrobić zrzut ekranu ze spadzistym dachem.",
-      "answer": "Try to take a screen snap quickly with the slope roof."
+      "hint": "Spróbuj szybko zrobić zrzut ekranu, na którym widać spadzisty dach.",
+      "answer": "Try to take a quick screenshot showing the sloping roof."
     },
     {
       "hint": "To była przebiegła próba obejścia zabezpieczeń.",
       "answer": "It was a sneaky attempt to bypass security."
     },
     {
-      "hint": "Powinniśmy użyć shimu, aby zapewnić kompatybilność.",
+      "hint": "Powinniśmy zastosować warstwę pośrednią, żeby zapewnić zgodność.",
       "answer": "We should use a shim to ensure compatibility."
     },
     {
@@ -260,7 +260,7 @@
       "answer": "The nested code is mandatory."
     },
     {
-      "hint": "Zastosowaliśmy pochylenie do tytułu dla efektu wizualnego.",
+      "hint": "Zastosowaliśmy przekształcenie ścinające do tytułu.",
       "answer": "We applied a skew transformation to the title."
     },
     {
@@ -272,8 +272,8 @@
       "answer": "Use a wrapper element to style the content."
     },
     {
-      "hint": "Zawinięto pakiet w jeden pakiet.",
-      "answer": "The package was wraped into a single bundle."
+      "hint": "Przedmioty owinięto razem w jeden pakunek.",
+      "answer": "The items were wrapped together in a single bundle."
     },
     {
       "hint": "Światło emitowało delikatną, niebieską poświatę.",
@@ -289,14 +289,14 @@
     },
     {
       "hint": "Musisz zadeklarować wszystkie przedmioty celnikowi.",
-      "answer": "You must declare all items to the border control officer."
+      "answer": "You must declare all items to the customs officer."
     },
     {
       "hint": "To miasto ma wspaniałą atmosferę.",
       "answer": "This city has a great atmosphere."
     },
     {
-      "hint": "Musimy uzgodnić harmonogram. Jest już za późno.",
+      "hint": "Musimy uzgodnić harmonogram. Jest już późno.",
       "answer": "We must agree on the schedule. It is already late."
     },
     {
@@ -308,7 +308,7 @@
       "answer": "The restrooms are downstairs."
     },
     {
-      "hint": "Proszę, zawieź mnie do tego adresu.",
+      "hint": "Proszę, zawieź mnie pod ten adres.",
       "answer": "Please take me to this address."
     },
     {

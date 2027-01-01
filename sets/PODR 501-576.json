@@ -28,7 +28,7 @@
       "answer": "He glanced at the document before signing it."
     },
     {
-      "hint": "Oprowadzili gościa, aby bezpiecznie dotarł do sali konferencyjnej.",
+      "hint": "Bezpiecznie odprowadzili gościa do sali konferencyjnej.",
       "answer": "They escorted the guest safely to the conference room."
     },
     {
@@ -69,14 +69,14 @@
     },
     {
       "hint": "Jesteśmy gotowi do wyjścia, wszystko jest przygotowane.",
-      "answer": "We are all set to leave, everything is ready."
+      "answer": "We are all set to leave. Everything is ready."
     },
     {
       "hint": "Radośnie przywitał wszystkich gości na przyjęciu.",
       "answer": "He greeted all the guests cheerfully at the party."
     },
     {
-      "hint": "Sklep przechowywał produkty w starannie oznaczonych regałach.",
+      "hint": "W sklepie przechowywano produkty na starannie oznaczonych półkach.",
       "answer": "The store kept products on carefully labeled shelves."
     },
     {
@@ -92,7 +92,7 @@
       "answer": "That fellow always helps neighbors in need."
     },
     {
-      "hint": "Został w więzieniu za swoje przestępstwo.",
+      "hint": "Za swoje przestępstwo trafił do więzienia.",
       "answer": "He ended up in jail for his crime."
     },
     {
@@ -116,7 +116,7 @@
       "answer": "All the information was relevant to the investigation."
     },
     {
-      "hint": "Przekazał dokumenty ręcznie swojemu przełożonemu.",
+      "hint": "Wręczył dokumenty swojemu przełożonemu.",
       "answer": "He handed the documents to his supervisor."
     },
     {
@@ -136,23 +136,23 @@
       "answer": "Household items were arranged in alphabetical order."
     },
     {
-      "hint": "Musiał kupić codzienne artykuły spożywcze w sklepie.",
-      "answer": "He had to buy daily groceries at the store."
+      "hint": "Musiał zrobić zakupy spożywcze na cały tydzień.",
+      "answer": "He had to buy groceries for the week."
     },
     {
       "hint": "Nagłówek artykułu przyciągnął uwagę czytelników.",
       "answer": "The heading of the article caught the readers’ attention."
     },
     {
-      "hint": "Dobrze wykonana praca zasługiwała na pochwałę.",
-      "answer": "Well done work deserved praise."
+      "hint": "Dobrze wykonane zadanie zasługiwało na pochwałę.",
+      "answer": "A job well done deserved praise."
     },
     {
       "hint": "Skarżył się na opóźnienia w dostawie.",
       "answer": "He complained about the delays in delivery."
     },
     {
-      "hint": "Zgadł prawidłowo odpowiedź na pytanie.",
+      "hint": "Trafnie odgadł.",
       "answer": "He made a correct guess."
     },
     {
@@ -164,7 +164,7 @@
       "answer": "The work required a lot of patience and commitment."
     },
     {
-      "hint": "W końcu udało im się znaleźć rozwiązanie.",
+      "hint": "Przecież udało im się znaleźć rozwiązanie.",
       "answer": "After all, they managed to find a solution."
     },
     {
@@ -216,7 +216,7 @@
       "answer": "He was confused and didn’t know what to say."
     },
     {
-      "hint": "Śledzili ślady stóp w lesie.",
+      "hint": "Szli po śladach stóp w lesie.",
       "answer": "They followed the trail of footprints in the forest."
     },
     {
@@ -232,7 +232,7 @@
       "answer": "He sniffed the air, smelling the tobacco."
     },
     {
-      "hint": "Potwierdził swoje uczestnictwo na spotkaniu.",
+      "hint": "Potwierdził swój udział w spotkaniu.",
       "answer": "He confirmed his attendance at the meeting."
     },
     {
@@ -240,8 +240,8 @@
       "answer": "Do not intrude into other people’s matters."
     },
     {
-      "hint": "Przedstawił swoją tożsamość przed wejściem do budynku.",
-      "answer": "He declared his identity before entering the building."
+      "hint": "Przed wejściem do budynku podał swoje dane.",
+      "answer": "He identified himself before entering the building."
     },
     {
       "hint": "Dokładne szczegóły projektu były zapisane w dokumentacji.",
@@ -280,7 +280,7 @@
       "answer": "He requested help to fill out the form."
     },
     {
-      "hint": "Odegrał istotną rolę w całym projekcie.",
+      "hint": "Miał swój udział w całym projekcie.",
       "answer": "He played a part in the entire project."
     },
     {

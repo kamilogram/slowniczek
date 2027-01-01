@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Zauważyłaś jak pięknie dziś pachnie powietrze po deszczu?",
+      "hint": "Zauważyłaś, jak pięknie dziś pachnie powietrze po deszczu?",
       "answer": "Have you noticed how wonderful the air smells after the rain today?"
     },
     {
@@ -17,14 +17,14 @@
     },
     {
       "hint": "Zastanawiałem się ostatnio, jak moglibyśmy razem spędzić najbliższy weekend.",
-      "answer": "I was thinking lately about how we could spend the upcoming weekend together."
+      "answer": "I've been thinking lately about how we could spend the upcoming weekend together."
     },
     {
       "hint": "Chciałbym częściej wychodzić z Tobą na spacery, bo to daje mi dużo radości.",
       "answer": "I'd like to go for walks with you more often because it brings me so much joy."
     },
     {
-      "hint": "Słyszałaś ten śpiew ptaków? Ciekawe jaki to gatunek.",
+      "hint": "Słyszałaś, jak śpiewał ten ptak? Ciekawe, jaki to gatunek.",
       "answer": "Did you hear that bird singing? I wonder what species it is."
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "hint": "Jak się dzisiaj czujesz? Długo pracowałaś i chciałbym wiedzieć, czy wszystko w porządku.",
-      "answer": "How are you feeling today? You worked long, and I want to know if everything is alright."
+      "answer": "How are you feeling today? You worked long hours, and I'd like to know if everything is all right."
     },
     {
       "hint": "Z każdą taką chwilą czuję, że jesteśmy coraz bliżej siebie.",
@@ -84,8 +84,8 @@
       "answer": "Tell me, what made you happiest today?"
     },
     {
-      "hint": "Widziałem ostatnio ciekawą kawiarnię, może tam kiedyś pójdziemy razem?",
-      "answer": "I saw an interesting café recently, maybe we could go there together one day?"
+      "hint": "Widziałem ostatnio ciekawą kawiarnię. Może kiedyś pójdziemy tam razem?",
+      "answer": "I saw an interesting café recently. Maybe we could go there together one day?"
     },
     {
       "hint": "Jak to jest dla Ciebie, gdy wracamy do naszych ulubionych miejsc?",
@@ -109,7 +109,7 @@
     },
     {
       "hint": "Czuję, że mogę się przy Tobie otworzyć jak przy nikim innym.",
-      "answer": "I feel like I can open up to you like to no one else."
+      "answer": "I feel like I can open up to you in a way I can't with anyone else."
     },
     {
       "hint": "Patrz, ile nowych kwiatów zakwitło od naszej ostatniej wizyty tutaj.",
@@ -204,8 +204,8 @@
       "answer": "Which place that we've visited together do you remember most fondly?"
     },
     {
-      "hint": "Spacer z Tobą to jak najlepsza forma resetu od codzienności.",
-      "answer": "A walk with you is the best way to reset from everyday life."
+      "hint": "Spacer z tobą to najlepszy sposób, żeby oderwać się od codzienności.",
+      "answer": "A walk with you is the best way to take a break from everyday life."
     },
     {
       "hint": "Masz swoje ulubione drzewo lub miejsce na tej trasie?",
@@ -228,7 +228,7 @@
       "answer": "We could plan walks like this more often, because it's very relaxing for me."
     },
     {
-      "hint": "Co chciałabyś, żebyśmy razem odkryli lub spróbowali tej wiosny?",
+      "hint": "Co chciałabyś razem odkryć lub czego wspólnie spróbować tej wiosny?",
       "answer": "What would you like us to discover or try together this spring?"
     },
     {
@@ -236,7 +236,7 @@
       "answer": "Do you have dreams that you postponed for 'later'? Maybe it's worth fulfilling them now?"
     },
     {
-      "hint": "Jakbyś mogła opisać nasz związek w jednym słowie, co by to było?",
+      "hint": "Gdybyś mogła opisać nasz związek jednym słowem, jakie słowo byś wybrała?",
       "answer": "If you could describe our relationship in one word, what would it be?"
     },
     {
@@ -268,11 +268,11 @@
       "answer": "How do you feel right now, here with me?"
     },
     {
-      "hint": "Wiem, że spacery sprawiają Ci przyjemność, co jeszcze mogłoby Cię uszczęśliwić dzisiaj?",
-      "answer": "I know you enjoy walks, what else could make you happy today?"
+      "hint": "Wiem, że lubisz spacery. Co jeszcze mogłoby cię dziś uszczęśliwić?",
+      "answer": "I know you enjoy walks. What else could make you happy today?"
     },
     {
-      "hint": "Czy jest coś, o czym marzysz i mogę pomóc Ci to zrealizować?",
+      "hint": "Czy masz jakieś marzenie, które mógłbym pomóc ci spełnić?",
       "answer": "Is there anything you dream about that I could help make come true?"
     },
     {

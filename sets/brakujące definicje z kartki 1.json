@@ -32,7 +32,7 @@
       "answer": "dyskopatia"
     },
     {
-      "hint": "Sposób leczenia lub metody mającej działanie lecznicze.",
+      "hint": "związany z leczeniem, mający działanie lecznicze",
       "answer": "terapeutyczny"
     },
     {
@@ -40,11 +40,11 @@
       "answer": "transfuzja"
     },
     {
-      "hint": "Ustalić przyczynę choroby lub problemu poprzez badanie i analizę.",
+      "hint": "rozpoznawać chorobę lub ustalać przyczynę problemu",
       "answer": "diagnozować"
     },
     {
-      "hint": "Badanie obrazowe ciała z użyciem promieni rentgenowskich lub komputerowych metod przetwarzania obrazu.",
+      "hint": "metoda obrazowania pozwalająca uzyskać przekroje badanego obiektu",
       "answer": "tomografia"
     },
     {
@@ -60,7 +60,7 @@
       "answer": "tudzież"
     },
     {
-      "hint": "Notatka lub zbiór materiałów do nauki wykładanej na uczelni.",
+      "hint": "Podręcznik akademicki zawierający materiał z wykładów.",
       "answer": "skrypt"
     },
     {
@@ -96,11 +96,11 @@
       "answer": "socjologiczny"
     },
     {
-      "hint": "Gorzka roślina używana do sałatek i jako zamiennik kawy.",
+      "hint": "Roślina o gorzkawych liściach, z której korzenia produkuje się zamiennik kawy.",
       "answer": "cykoria"
     },
     {
-      "hint": "Wewnętrzne wahanie między sprzecznymi uczuciami lub decyzjami.",
+      "hint": "Wewnętrzne wahania przy dokonywaniu trudnego wyboru.",
       "answer": "rozterki"
     },
     {
@@ -108,7 +108,7 @@
       "answer": "troski"
     },
     {
-      "hint": "Stan, w którym ciało traci zdolność ruchu, mimo zachowania świadomości.",
+      "hint": "utrata zdolności wykonywania ruchów w części lub całości ciała",
       "answer": "paraliż"
     },
     {
@@ -148,7 +148,7 @@
       "answer": "medytacja"
     },
     {
-      "hint": "Osoba działająca bezmyślnie, pozbawiona nadziei i zdeterminowana.",
+      "hint": "gotowy do ryzykownych działań z poczucia beznadziei",
       "answer": "zdesperowany"
     },
     {
@@ -172,7 +172,7 @@
       "answer": "oksytocyna"
     },
     {
-      "hint": "Neuroprzekaźnik odpowiedzialny za nastrój i samopoczucie.",
+      "hint": "neuroprzekaźnik biorący udział m.in. w regulacji nastroju i snu",
       "answer": "serotonina"
     },
     {
@@ -184,7 +184,7 @@
       "answer": "hormony"
     },
     {
-      "hint": "Białka przyspieszające reakcje chemiczne w organizmach żywych.",
+      "hint": "biologiczne katalizatory przyspieszające reakcje chemiczne",
       "answer": "enzymy"
     },
     {
@@ -196,11 +196,11 @@
       "answer": "passive-aggressive"
     },
     {
-      "hint": "Syndrom oszusta – poczucie, że własne osiągnięcia są niezasłużone.",
-      "answer": "impostor-syndrome"
+      "hint": "angielska nazwa syndromu oszusta, poczucia, że własne osiągnięcia są niezasłużone",
+      "answer": "impostor syndrome"
     },
     {
-      "hint": "Czapka męska z przeszłości.",
+      "hint": "płaska czapka z krótkim daszkiem",
       "answer": "kaszkiet"
     },
     {
@@ -216,7 +216,7 @@
       "answer": "sceneria"
     },
     {
-      "hint": "Odcinek próbny programu lub serialu tworzony w celu testowania koncepcji.",
+      "hint": "próbny, służący sprawdzeniu pomysłu (np. odcinek serialu)",
       "answer": "pilotażowy"
     },
     {

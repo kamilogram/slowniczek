@@ -16,8 +16,8 @@
       "answer": "Do you want me to make tea or coffee?"
     },
     {
-      "hint": "Zapomniałem kupić mleko, możesz zajrzeć jutro do sklepu?",
-      "answer": "I forgot to buy milk, could you stop by the store tomorrow?"
+      "hint": "Zapomniałem kupić mleko. Możesz jutro wstąpić do sklepu?",
+      "answer": "I forgot to buy milk. Could you stop by the store tomorrow?"
     },
     {
       "hint": "Czy możesz mi pomóc znaleźć mój portfel, bo nie mogę go nigdzie znaleźć?",
@@ -56,28 +56,28 @@
       "answer": "Do you remember what time we have the doctor’s appointment tomorrow?"
     },
     {
-      "hint": "Dzisiaj wyjątkowo dobrze pachnie w kuchni, co przygotowujesz?",
-      "answer": "It smells really good in the kitchen today, what are you making?"
+      "hint": "Dzisiaj naprawdę ładnie pachnie w kuchni. Co przygotowujesz?",
+      "answer": "It smells really good in the kitchen today. What are you making?"
     },
     {
       "hint": "Chciałbym, żebyśmy spędzali razem więcej czasu w weekendy.",
       "answer": "I’d like us to spend more time together on weekends."
     },
     {
-      "hint": "Zapomniałem wyłączyć światła w samochodzie, zaraz wrócę.",
-      "answer": "I forgot to turn off the car lights, I’ll be right back."
+      "hint": "Zapomniałem wyłączyć światła w samochodzie. Zaraz wrócę.",
+      "answer": "I forgot to turn off the car lights. I’ll be right back."
     },
     {
-      "hint": "Czy mogłabyś mi podać sól, jest na półce za tobą?",
-      "answer": "Could you pass me the salt, it’s on the shelf behind you?"
+      "hint": "Czy mogłabyś mi podać sól? Jest na półce za tobą.",
+      "answer": "Could you pass me the salt? It’s on the shelf behind you."
     },
     {
       "hint": "Myślisz, że powinniśmy wymienić zasłony na jaśniejsze?",
       "answer": "Do you think we should change the curtains to something lighter?"
     },
     {
-      "hint": "Chyba czas pomyśleć o nowych butach, te są już zużyte.",
-      "answer": "I think it’s time to consider new shoes, these are already worn out."
+      "hint": "Chyba czas pomyśleć o nowych butach. Te są już zużyte.",
+      "answer": "I think it’s time to consider new shoes. These are already worn out."
     },
     {
       "hint": "Może wybierzemy się jutro na kolację do naszej ulubionej restauracji?",
@@ -88,8 +88,8 @@
       "answer": "Could you call your mom and ask how she’s feeling?"
     },
     {
-      "hint": "Chyba zostawiłem telefon w samochodzie, sprawdzę zaraz.",
-      "answer": "I think I left my phone in the car, I’ll check in a moment."
+      "hint": "Chyba zostawiłem telefon w samochodzie. Zaraz sprawdzę.",
+      "answer": "I think I left my phone in the car. I’ll check in a moment."
     },
     {
       "hint": "Proszę, nie zapomnij podlewać kwiatów, kiedy mnie nie będzie.",
@@ -112,8 +112,8 @@
       "answer": "Maybe we could go for a short walk after dinner?"
     },
     {
-      "hint": "Zrobiłem dzisiaj zdjęcie zachodu słońca, chcesz zobaczyć?",
-      "answer": "I took a picture of the sunset today, do you want to see it?"
+      "hint": "Zrobiłem dziś zdjęcie zachodu słońca. Chcesz je zobaczyć?",
+      "answer": "I took a picture of the sunset today. Do you want to see it?"
     },
     {
       "hint": "Czy mogłabyś mi przypomnieć, żebym jutro zadzwonił do banku?",
@@ -144,8 +144,8 @@
       "answer": "Would you like to go cycling tomorrow?"
     },
     {
-      "hint": "Podoba mi się ten obraz, myślisz że pasowałby do salonu?",
-      "answer": "I like this painting, do you think it would fit in the living room?"
+      "hint": "Podoba mi się ten obraz. Myślisz, że pasowałby do salonu?",
+      "answer": "I like this painting. Do you think it would fit in the living room?"
     },
     {
       "hint": "Może jutro zrobimy zakupy razem?",
@@ -172,8 +172,8 @@
       "answer": "Maybe we could visit your parents next week?"
     },
     {
-      "hint": "Zostawiłem list w skrzynce, przypomnij mi go zabrać.",
-      "answer": "I left a letter in the mailbox, remind me to take it."
+      "hint": "Zostawiłem list w skrzynce. Przypomnij mi, żebym go wyjął.",
+      "answer": "I left a letter in the mailbox. Remind me to take it out."
     },
     {
       "hint": "Nie mam dziś ochoty gotować. Może zjemy coś na mieście?",
@@ -184,8 +184,8 @@
       "answer": "Could you check if the laundry is done?"
     },
     {
-      "hint": "Zapomniałem wyrzucić śmieci, zaraz to zrobię.",
-      "answer": "I forgot to take out the trash, I’ll do it in a moment."
+      "hint": "Zapomniałem wyrzucić śmieci. Zaraz to zrobię.",
+      "answer": "I forgot to take out the trash. I’ll do it in a moment."
     },
     {
       "hint": "Twoje ciasto naprawdę świetnie się udało.",

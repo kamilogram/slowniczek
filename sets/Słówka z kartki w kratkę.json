@@ -8,7 +8,7 @@
       "answer": "attach"
     },
     {
-      "hint": "dopisać",
+      "hint": "dodać na końcu, dopisać",
       "answer": "append"
     },
     {
@@ -64,7 +64,7 @@
       "answer": "anchor"
     },
     {
-      "hint": "elastyczny",
+      "hint": "łatwo dostosowujący się do zmian",
       "answer": "adaptable"
     },
     {
@@ -84,7 +84,7 @@
       "answer": "briefly"
     },
     {
-      "hint": "bootstrapować",
+      "hint": "zainicjować, uruchomić (np. aplikację)",
       "answer": "bootstrap"
     },
     {
@@ -96,7 +96,7 @@
       "answer": "call on"
     },
     {
-      "hint": "domknięcie",
+      "hint": "domknięcie (w programowaniu)",
       "answer": "closure"
     },
     {
@@ -148,8 +148,8 @@
       "answer": "dispatch"
     },
     {
-      "hint": "pozbyć się",
-      "answer": "dispose"
+      "hint": "pozbyć się czegoś, zutylizować",
+      "answer": "dispose of"
     },
     {
       "hint": "zapewnić",
@@ -160,7 +160,7 @@
       "answer": "executed"
     },
     {
-      "hint": "ujawnić",
+      "hint": "ujawnić, obnażyć (np. nadużycia)",
       "answer": "expose"
     },
     {
@@ -268,11 +268,11 @@
       "answer": "mandatory"
     },
     {
-      "hint": "znaczniki",
+      "hint": "znaczniki i sposób oznaczania treści (np. w HTML)",
       "answer": "markup"
     },
     {
-      "hint": "zachwyt",
+      "hint": "cud, coś budzącego podziw (rzeczownik)",
       "answer": "marvel"
     },
     {
@@ -316,7 +316,7 @@
       "answer": "precede"
     },
     {
-      "hint": "poprzedzić",
+      "hint": "dodać na początku (np. tekstu)",
       "answer": "prepend"
     },
     {
@@ -344,7 +344,7 @@
       "answer": "pick up"
     },
     {
-      "hint": "wystawić",
+      "hint": "wystawić (np. dom na sprzedaż, przed for sale)",
       "answer": "put up"
     },
     {
@@ -488,7 +488,7 @@
       "answer": "tempted"
     },
     {
-      "hint": "narzędzie",
+      "hint": "program narzędziowy (informatyka)",
       "answer": "utility"
     },
     {

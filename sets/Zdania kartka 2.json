@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "W końcu zobaczyłem go z krwi i kości.",
+      "hint": "W końcu zobaczyłem go na żywo.",
       "answer": "I finally saw him in the flesh."
     },
     {
@@ -40,7 +40,7 @@
       "answer": "The indications are clear and specific."
     },
     {
-      "hint": "Musimy planować termin spotkania.",
+      "hint": "Musimy ustalić termin spotkania.",
       "answer": "We need to schedule the meeting."
     },
     {
@@ -72,15 +72,15 @@
       "answer": "They live in a remote mountain region."
     },
     {
-      "hint": "Musimy kondensować dane przed wysłaniem.",
-      "answer": "We need to condense the data before sending."
+      "hint": "Musimy skompresować dane przed wysłaniem.",
+      "answer": "We need to compress the data before sending it."
     },
     {
       "hint": "To był szalony pomysł, ale zadziałał.",
       "answer": "It was a crazy idea, but it worked."
     },
     {
-      "hint": "To zachowanie było wręcz psychiczne.",
+      "hint": "To zachowanie było wręcz szalone.",
       "answer": "That behavior was downright insane."
     },
     {
@@ -96,7 +96,7 @@
       "answer": "We need to group the data by category."
     },
     {
-      "hint": "To mięso jest całkowicie nieprzetworzone.",
+      "hint": "To mięso jest zupełnie surowe.",
       "answer": "This meat is completely raw."
     },
     {
@@ -116,7 +116,7 @@
       "answer": "That was already an exaggeration."
     },
     {
-      "hint": "Ma dar przyrodzony do muzyki.",
+      "hint": "Ma wrodzony talent muzyczny.",
       "answer": "He has an innate gift for music."
     },
     {

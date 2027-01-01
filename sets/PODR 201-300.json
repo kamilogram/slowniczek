@@ -32,8 +32,8 @@
       "answer": "This explanation makes sense, especially if we take all the facts into account."
     },
     {
-      "hint": "Czerwony kwiat może przekształcić się w piękny bukiet na specjalną okazję.",
-      "answer": "The red flower can turn into a beautiful bouquet for a special occasion."
+      "hint": "Z czerwonych kwiatów można ułożyć piękny bukiet na specjalną okazję.",
+      "answer": "Red flowers can be arranged into a beautiful bouquet for a special occasion."
     },
     {
       "hint": "Nie chcę rozdawać tych książek za darmo, ponieważ są bardzo cenne.",
@@ -97,7 +97,7 @@
     },
     {
       "hint": "Sąd skazał przestępcę na pięć lat więzienia za kradzież.",
-      "answer": "The court decided to convict the criminal for five years for theft."
+      "answer": "The court sentenced the offender to five years in prison for theft."
     },
     {
       "hint": "Nigdy nie postawili stopy w tym domu, chociaż przechodzili obok.",
@@ -112,11 +112,11 @@
       "answer": "They felt great relief when the storm finally passed."
     },
     {
-      "hint": "Życzę ci wszystkiego najlepszego w nowej pracy i szczęścia.",
-      "answer": "I wish you all the best in your new job and happiness."
+      "hint": "Życzę ci dużo szczęścia i sukcesów w nowej pracy.",
+      "answer": "I wish you happiness and success in your new job."
     },
     {
-      "hint": "Policja chciała wymierzyć sprawiedliwość przestępcom za ich czyny.",
+      "hint": "Policja chciała doprowadzić do tego, by przestępcy odpowiedzieli za swoje czyny.",
       "answer": "The police wanted to bring the criminals to justice for their actions."
     },
     {
@@ -152,8 +152,8 @@
       "answer": "I want to motivate you to study before the exam."
     },
     {
-      "hint": "Nie mogę zgodzić się na ten przedmiot, ponieważ jest niebezpieczny.",
-      "answer": "I object to this item because it is dangerous."
+      "hint": "Sprzeciwiam się używaniu tego przedmiotu, bo jest niebezpieczny.",
+      "answer": "I object to using this item because it is dangerous."
     },
     {
       "hint": "Twoja historia brzmi całkiem wiarygodnie, ale trzeba to sprawdzić.",
@@ -168,7 +168,7 @@
       "answer": "The crime was quickly discovered thanks to the neighbors’ vigilance."
     },
     {
-      "hint": "Sprawa może obejmować więcej osób niż początkowo zakładano.",
+      "hint": "Sprawa może dotyczyć większej liczby osób, niż początkowo zakładano.",
       "answer": "The case may involve more people than initially expected."
     },
     {
@@ -212,8 +212,8 @@
       "answer": "Faith gives people hope and strength to act in difficult times."
     },
     {
-      "hint": "Został za kratami po wielu latach przestępstw i oszustw.",
-      "answer": "He is behind bars after many years of crimes and frauds."
+      "hint": "Po wielu latach oszustw trafił za kratki.",
+      "answer": "He ended up behind bars after years of fraud."
     },
     {
       "hint": "Musimy oddzielić te dokumenty i uporządkować je według daty.",
@@ -236,8 +236,8 @@
       "answer": "They chatted casually about their weekend plans while sitting in the café."
     },
     {
-      "hint": "To było dziwne zachowanie, które zaskoczyło wszystkich w pokoju.",
-      "answer": "That was an odd behavior that surprised everyone in the room."
+      "hint": "Jego dziwne zachowanie zaskoczyło wszystkich w pokoju.",
+      "answer": "His odd behavior surprised everyone in the room."
     },
     {
       "hint": "On mamrotał coś pod nosem, kiedy nikt nie zwracał uwagi.",
@@ -249,7 +249,7 @@
     },
     {
       "hint": "Słyszałem czyjeś kroki za sobą i zrobiło mi się zimno.",
-      "answer": "I heard someone’s footstep behind me and felt a chill."
+      "answer": "I heard someone’s footsteps behind me and felt a chill."
     },
     {
       "hint": "Musiał szybko odejść, aby zdążyć na ważne spotkanie.",
@@ -257,7 +257,7 @@
     },
     {
       "hint": "Upiekliśmy kurczaka na obiad, używając świeżych przypraw i ziół.",
-      "answer": "We roast the chicken for dinner using fresh spices and herbs."
+      "answer": "We roasted the chicken for dinner using fresh spices and herbs."
     },
     {
       "hint": "To wskazuje na właściwy kierunek i pomaga uniknąć pomyłek.",
@@ -268,8 +268,8 @@
       "answer": "There was a pile of books on the table that needed organizing."
     },
     {
-      "hint": "Lekarz przepisał mi leki, aby szybciej wrócić do zdrowia.",
-      "answer": "The doctor will prescribe me some medicine to recover faster."
+      "hint": "Lekarz przepisze mi lek, który pomoże mi szybciej wrócić do zdrowia.",
+      "answer": "The doctor will prescribe some medicine to help me recover faster."
     },
     {
       "hint": "To było nowe doświadczenie, które nauczyło mnie wielu rzeczy.",
@@ -289,7 +289,7 @@
     },
     {
       "hint": "Alarmował ich o nadchodzącym niebezpieczeństwie, aby mogli się przygotować.",
-      "answer": "He alarmed them about the approaching danger so they could prepare."
+      "answer": "He warned them about the approaching danger so they could prepare."
     },
     {
       "hint": "Władze podjęły decyzję, aby wprowadzić nowe przepisy w mieście.",
@@ -321,7 +321,7 @@
     },
     {
       "hint": "Błoto pokryło buty dzieci, gdy biegały po podwórku.",
-      "answer": "The muddy ground covered the children's shoes as they ran around the yard."
+      "answer": "Mud covered the children's shoes as they ran around the yard."
     },
     {
       "hint": "Musimy się przygotować na spotkanie z klientem, aby wszystko było gotowe.",
@@ -348,7 +348,7 @@
       "answer": "We chatted briefly before returning to work."
     },
     {
-      "hint": "Egzamin był trudny, ale przystępny i dobrze przygotowany.",
+      "hint": "Egzamin był trudny, ale sprawiedliwy i dobrze przygotowany.",
       "answer": "The examination was difficult but fair and well-prepared."
     },
     {

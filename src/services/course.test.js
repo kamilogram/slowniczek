@@ -45,3 +45,13 @@ test('English proofreading preserves lesson and test IDs but grades the revised 
   assert.equal(revised.steps[0].core[0].key,"wipe the table because it's dirty");
   assert.notEqual(old.cards[0].key,revised.cards[0].key);
 });
+test('proofreading preserves Spanish progress and scopes historical answers by language',()=>{
+  const answer='Hace mal tiempo.';
+  const pack={language:'es',type:'sentence',words:[{hint:'Jest brzydka pogoda.',answer}]};
+  const courses=catalog([pack,{...pack,language:'it'}]);
+  const card=courses['es-ES'].cards[0];
+  assert.equal(card.answer,answer);
+  assert.equal(card.key,'hace mal tiempo');
+  assert.equal(card.progressKey,'este es un clima feo');
+  assert.equal(courses['it-IT'].cards[0].progressKey,card.key);
+});

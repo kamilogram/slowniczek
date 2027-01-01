@@ -12,7 +12,7 @@
       "answer": "The train is scheduled to depart at 9:00 AM."
     },
     {
-      "hint": "Znaleźliśmy wolny przedział do siedzenia.",
+      "hint": "Znaleźliśmy wolny przedział, w którym mogliśmy usiąść.",
       "answer": "We found an empty compartment to sit in."
     },
     {
@@ -28,7 +28,7 @@
       "answer": "The ticket inspector checked everyone's passes."
     },
     {
-      "hint": "Jak długa jest podróż stąd do Krakowa?",
+      "hint": "Jak długo trwa podróż stąd do Krakowa?",
       "answer": "How long is the journey from here to Kraków?"
     },
     {
@@ -48,7 +48,7 @@
       "answer": "We had a small delay due to bad weather."
     },
     {
-      "hint": "Kupiłem bilet powrotny dla wygody.",
+      "hint": "Dla wygody kupiłem bilet w obie strony.",
       "answer": "I bought a return ticket for convenience."
     },
     {
@@ -56,11 +56,11 @@
       "answer": "Always keep your luggage close to you."
     },
     {
-      "hint": "Komunikat na stacji był trudny do usłyszenia.",
+      "hint": "Komunikat na stacji było trudno usłyszeć.",
       "answer": "The station announcement was difficult to hear."
     },
     {
-      "hint": "Musimy przesiąść się w Poznaniu.",
+      "hint": "Musimy przesiąść się w Poznaniu do innego pociągu.",
       "answer": "We must change trains in Poznań."
     },
     {
@@ -68,7 +68,7 @@
       "answer": "The train schedule is available online."
     },
     {
-      "hint": "Lubię czytać książkę podczas długiej podróży.",
+      "hint": "Lubię czytać książkę podczas długiego dojazdu do pracy.",
       "answer": "I like to read a book during a long commute."
     },
     {
@@ -88,7 +88,7 @@
       "answer": "I missed my connecting train by two minutes."
     },
     {
-      "hint": "Pociąg był w pełni zarezerwowany na weekend.",
+      "hint": "Wszystkie miejsca w pociągu na weekend były już zarezerwowane.",
       "answer": "The train was fully booked for the weekend."
     },
     {
@@ -201,10 +201,10 @@
     },
     {
       "hint": "Musisz zadeklarować wszystkie przedmioty celnikowi.",
-      "answer": "You must declare all items to the border control officer."
+      "answer": "You must declare all items to the customs officer."
     },
     {
-      "hint": "Musimy zatankować przed odjazdem.",
+      "hint": "Musimy zatankować do pełna przed wyjazdem.",
       "answer": "We need to fill up the tank before we leave."
     },
     {
@@ -213,7 +213,7 @@
     },
     {
       "hint": "Zawsze miej przy sobie prawo jazdy.",
-      "answer": "Always keep your driving license with you."
+      "answer": "Always keep your driving licence with you."
     },
     {
       "hint": "Użyliśmy GPS, aby znaleźć właściwą trasę.",
@@ -224,16 +224,16 @@
       "answer": "The motorway was very busy this morning."
     },
     {
-      "hint": "Zróbmy przerwę na następnej stacji obsługi.",
+      "hint": "Zróbmy przerwę na następnej stacji benzynowej.",
       "answer": "Let's take a break at the next service station."
     },
     {
-      "hint": "Mam nadzieję, że nie utknęliśmy w korku.",
+      "hint": "Mam nadzieję, że nie utkniemy w korku.",
       "answer": "I hope we don't get stuck in a traffic jam."
     },
     {
       "hint": "Ograniczenie prędkości wynosi tu 120 km/h.",
-      "answer": "The limit on the speed limit here is 120 km/h."
+      "answer": "The speed limit here is 120 km/h."
     },
     {
       "hint": "Potrzebujemy mapy drogowej na wypadek awarii GPS.",
@@ -272,7 +272,7 @@
       "answer": "The traffic lights just turned green."
     },
     {
-      "hint": "Zawsze przestrzegaj znaków drogowych dla bezpieczeństwa.",
+      "hint": "Dla bezpieczeństwa zawsze stosuj się do znaków drogowych.",
       "answer": "Always obey the road signs for safety."
     },
     {
@@ -300,8 +300,8 @@
       "answer": "We found a great parking spot near the beach."
     },
     {
-      "hint": "Całkowity przebieg trasy wyniósł 500 km.",
-      "answer": "The total mileage for the trip was 500 km."
+      "hint": "Łącznie pokonaliśmy 500 km.",
+      "answer": "We covered 500 km in total on the trip."
     }
   ],
   "count": 75

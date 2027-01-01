@@ -5,7 +5,7 @@
   "words": [
     {
       "hint": "Szpital miał wystarczające zaopatrzenie, aby leczyć wszystkich pacjentów.",
-      "answer": "The hospital had enough supply to treat all patients."
+      "answer": "The hospital had enough supplies to treat all the patients."
     },
     {
       "hint": "Przypomnij mu o spotkaniu jutro rano.",
@@ -60,12 +60,12 @@
       "answer": "He had to run when he saw the approaching danger."
     },
     {
-      "hint": "Ukrył się w krzakach, obserwując wszystko ostrożnie.",
-      "answer": "He hid in the bush, watching everything carefully."
+      "hint": "Ukrył się w krzakach i uważnie wszystko obserwował.",
+      "answer": "He hid in the bushes, watching everything carefully."
     },
     {
-      "hint": "Źródło informacji pochodziło od zaufanej osoby.",
-      "answer": "The source of information came from a trusted person."
+      "hint": "Informacje pochodziły od zaufanej osoby.",
+      "answer": "The information came from a trusted source."
     },
     {
       "hint": "Półksiężyc świecił jasno na nocnym niebie.",
@@ -104,12 +104,12 @@
       "answer": "The doctor prescribed the correct dose of the medicine."
     },
     {
-      "hint": "Niepożądany efekt uboczny pojawił się u niektórych pacjentów.",
-      "answer": "A side-effect appeared in some patients."
+      "hint": "U niektórych pacjentów wystąpił skutek uboczny.",
+      "answer": "Some patients experienced a side effect."
     },
     {
-      "hint": "Uderzył pięścią w staw, sprawiając, że poczuł ból.",
-      "answer": "He hit his knuckle, causing pain."
+      "hint": "Boleśnie uderzył się w kostkę palca u ręki.",
+      "answer": "He hit his knuckle and it hurt."
     },
     {
       "hint": "Skóra była szorstka i sucha od długiego przebywania na słońcu.",
@@ -149,7 +149,7 @@
     },
     {
       "hint": "W słabo oświetlonym korytarzu trudno było zobaczyć szczegóły.",
-      "answer": "In the dimly-lit corridor, it was hard to see the details."
+      "answer": "In the dimly lit corridor, it was hard to see the details."
     },
     {
       "hint": "Stał w wejściu, patrząc na gości wchodzących do domu.",
@@ -180,8 +180,8 @@
       "answer": "Stick the rod to the surface to hold something in place."
     },
     {
-      "hint": "Dźgnął kilka razy, próbując zwrócić na siebie uwagę.",
-      "answer": "He poked repeatedly, trying to get attention."
+      "hint": "Kilka razy trącił mnie palcem, żeby zwrócić na siebie uwagę.",
+      "answer": "He poked me several times to get my attention."
     },
     {
       "hint": "Uderzył gwałtownie w drzwi, wywołując hałas w całym domu.",
@@ -200,11 +200,11 @@
       "answer": "He reacted immediately to the sudden situation."
     },
     {
-      "hint": "Obrócił się na boki, próbując znaleźć wygodną pozycję.",
-      "answer": "He rolled on his side, trying to find a comfortable position."
+      "hint": "Obrócił się na bok, próbując znaleźć wygodną pozycję.",
+      "answer": "He rolled onto his side, trying to find a comfortable position."
     },
     {
-      "hint": "Bezwładnie leżał na ziemi, nie mogąc się poruszyć.",
+      "hint": "Leżał bezradnie na ziemi, nie mogąc się poruszyć.",
       "answer": "He lay helplessly on the ground, unable to move."
     },
     {
@@ -212,7 +212,7 @@
       "answer": "The scream was terrifying and full of pain."
     },
     {
-      "hint": "Krzyczał w agonii, gdy złamał nogę.",
+      "hint": "Krzyczał z bólu, gdy złamał nogę.",
       "answer": "He screamed in agony when he broke his leg."
     },
     {
@@ -220,7 +220,7 @@
       "answer": "Fortunately, the doctor arrived on time and provided help."
     },
     {
-      "hint": "Jego głos miał uspokajający efekt na dzieci.",
+      "hint": "Jego głos działał na dzieci uspokajająco.",
       "answer": "His voice had a calming effect on the children."
     },
     {
@@ -228,7 +228,7 @@
       "answer": "Let go of the rope instantly before something happens."
     },
     {
-      "hint": "Natychmiast pobiegł w dół schodów, żeby sprawdzić co się stało.",
+      "hint": "Natychmiast zbiegł po schodach, żeby sprawdzić, co się stało.",
       "answer": "He raced down the stairs instantly to see what happened."
     },
     {
@@ -236,7 +236,7 @@
       "answer": "The wounded patient needed immediate medical attention."
     },
     {
-      "hint": "Związał ręce pacjenta, aby uniemożliwić mu poruszanie się.",
+      "hint": "Związał pacjenta, żeby uniemożliwić mu poruszanie się.",
       "answer": "He tied up the patient to prevent movement."
     },
     {
@@ -264,7 +264,7 @@
       "answer": "He lay down to rest after a long day."
     },
     {
-      "hint": "Rana była poważna i wymagała natychmiastowego opatrywania.",
+      "hint": "Rana była poważna i wymagała natychmiastowego opatrzenia.",
       "answer": "The wound was serious and needed immediate dressing."
     },
     {
@@ -300,15 +300,15 @@
       "answer": "The course covered all the basic medical topics."
     },
     {
-      "hint": "Serum zostało podane pacjentowi w celu poprawy zdrowia.",
+      "hint": "Pacjentowi podano surowicę, aby poprawić jego stan zdrowia.",
       "answer": "The serum was administered to the patient to improve health."
     },
     {
-      "hint": "Rozwinęli nową metodę leczenia w laboratorium.",
+      "hint": "W laboratorium opracowali nową metodę leczenia.",
       "answer": "They developed a new treatment method in the laboratory."
     },
     {
-      "hint": "Napój pobudzający energię pomógł mu przetrwać cały dzień.",
+      "hint": "Napój energetyczny pomógł mu przetrwać cały dzień.",
       "answer": "The energy-boosting drink helped him survive the whole day."
     },
     {
@@ -332,7 +332,7 @@
       "answer": "The patient waited patiently for the test results."
     },
     {
-      "hint": "Feedback od pacjentów był bardzo pozytywny.",
+      "hint": "Opinie pacjentów były bardzo pozytywne.",
       "answer": "The feedback from the patients was very positive."
     },
     {
@@ -364,7 +364,7 @@
       "answer": "We must put a stop to it before the situation gets out of control."
     },
     {
-      "hint": "Negatywnie wpływało to na morale zespołu.",
+      "hint": "Wpłynęło to negatywnie na zespół.",
       "answer": "It affected the team negatively."
     },
     {

@@ -16,7 +16,7 @@
       "answer": "The laptop was waiting on my desk like a loyal dog, ready to work."
     },
     {
-      "hint": "Otworzyłem przeglądarkę, a tam dwadzieścia siedem zakładek z wczoraj.",
+      "hint": "Otworzyłem przeglądarkę, a tam dwadzieścia siedem kart z wczoraj.",
       "answer": "I opened my browser to discover twenty-seven tabs from yesterday."
     },
     {
@@ -48,8 +48,8 @@
       "answer": "I dashed into the kitchen like an action hero in the final scene."
     },
     {
-      "hint": "Na szczęście czajnik był tylko ciepły, nie tragiczny.",
-      "answer": "Luckily, the kettle was only warm, not disastrous."
+      "hint": "Na szczęście czajnik był tylko ciepły. Nic złego się nie stało.",
+      "answer": "Luckily, the kettle was only warm. Nothing bad had happened."
     },
     {
       "hint": "Z powrotem usiadłem, gotów znów podbić świat kodu.",
@@ -72,8 +72,8 @@
       "answer": "Maybe a small script to sort my favorite photos?"
     },
     {
-      "hint": "Po godzinie miałem algorytm, który losował je w kolejności emocjonalnej.",
-      "answer": "After an hour, I had an algorithm that sorted them by emotional order."
+      "hint": "Po godzinie miałem algorytm, który porządkował je według emocji, jakie wywoływały.",
+      "answer": "After an hour, I had an algorithm that sorted them by the emotions they evoked."
     },
     {
       "hint": "Nie zrozumiałem dokładnie jak, ale działało.",
@@ -84,7 +84,7 @@
       "answer": "I counted it as a creative success."
     },
     {
-      "hint": "Wtem stuknęło w drzwi.",
+      "hint": "Wtedy ktoś zapukał do drzwi.",
       "answer": "Then there was a knock at the door."
     },
     {
@@ -92,7 +92,7 @@
       "answer": "My neighbor came to ask if I could ‘set something up on the internet’ for him."
     },
     {
-      "hint": "Po chwili zorientowałem się, że chodzi o Google Maps.",
+      "hint": "Okazało się, że miał na myśli Mapy Google.",
       "answer": "Turns out he meant Google Maps."
     },
     {
@@ -152,7 +152,7 @@
       "answer": "I felt like a character from my own meme."
     },
     {
-      "hint": "Wróciłem do domu w tempie adekwatnym do poziomu paniki.",
+      "hint": "Ruszyłem do domu w tempie odpowiadającym poziomowi mojej paniki.",
       "answer": "I headed home at a speed fitting my level of panic."
     },
     {
@@ -208,11 +208,11 @@
       "answer": "I ate it with gratitude, as if it was dessert after a marathon."
     },
     {
-      "hint": "W tle słońce zaczynało chować się za dachami.",
+      "hint": "Słońce zaczęło zachodzić za dachami domów.",
       "answer": "The sun began to set behind the rooftops."
     },
     {
-      "hint": "Pomyślałem, że każdy dzień jest trochę jak kod – nigdy nie skończony.",
+      "hint": "Pomyślałem, że każdy dzień jest trochę jak kod – nigdy nie jest naprawdę skończony.",
       "answer": "I thought every day is a bit like code — never really finished."
     },
     {
@@ -252,7 +252,7 @@
       "answer": "The neighbor’s cat watched the world from the windowsill with the seriousness of a philosopher."
     },
     {
-      "hint": "Gwiazdy pojawiały się powoli, jak loading bar na starym komputerze.",
+      "hint": "Gwiazdy pojawiały się powoli, jak pasek ładowania na starym komputerze.",
       "answer": "The stars appeared slowly, like a loading bar on an old computer."
     },
     {
@@ -260,7 +260,7 @@
       "answer": "I sighed, feeling a strange sense of calm."
     },
     {
-      "hint": "Ten dzień nie był wielki, ale był prawdziwy.",
+      "hint": "To nie był świetny dzień, ale był prawdziwy.",
       "answer": "The day wasn’t great, but it was real."
     },
     {
@@ -272,7 +272,7 @@
       "answer": "Because sometimes the meaning lies in the details that are easy to miss."
     },
     {
-      "hint": "W parze kawy, rozmowie o piekarni, drobnym błędzie w kodzie.",
+      "hint": "W filiżance kawy, recenzji piekarni, drobnym błędzie w kodzie.",
       "answer": "In a cup of coffee, a bakery review, a small bug in the code."
     },
     {

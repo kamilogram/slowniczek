@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Nagłe przerwanie przerwało jego koncentrację, gdy próbował wyjaśnić swój pomysł.",
+      "hint": "Gdy próbował wyjaśnić swój pomysł, ktoś nagle mu przerwał i wytrącił go z rytmu.",
       "answer": "The sudden interruption broke his concentration while he was trying to explain his idea."
     },
     {
@@ -52,7 +52,7 @@
       "answer": "He had to hurry off so that he would not miss the train."
     },
     {
-      "hint": "Zeszła na dół, żeby sprawdzić, czy drzwi są zamknięte.",
+      "hint": "Zeszła na dół, żeby sprawdzić, czy drzwi są zamknięte na klucz.",
       "answer": "She went downstairs to check whether the door was locked."
     },
     {
@@ -60,7 +60,7 @@
       "answer": "At daybreak, the city was quiet and almost empty."
     },
     {
-      "hint": "Nie potrafiłem zrozumieć, co właściwie mam z tego wywnioskować.",
+      "hint": "Nie mogłem zrozumieć, co próbował mi powiedzieć.",
       "answer": "I could not make anything of what he was trying to tell me."
     },
     {
@@ -188,7 +188,7 @@
       "answer": "Papers were scattered across the floor."
     },
     {
-      "hint": "Otarł pot z czoła rękawem koszuli.",
+      "hint": "Otarł pot z czoła rękawem.",
       "answer": "He wiped the sweat from his forehead with his sleeve."
     },
     {
@@ -228,7 +228,7 @@
       "answer": "He did not know which way to go."
     },
     {
-      "hint": "Zauważyła dziwny dźwięk dobiegający z piwnicy.",
+      "hint": "Usłyszała dziwny dźwięk dobiegający z piwnicy.",
       "answer": "She noticed a strange sound coming from the basement."
     },
     {
@@ -236,7 +236,7 @@
       "answer": "Her face turned pale with fear."
     },
     {
-      "hint": "Oczywiście popełnił błąd, ale nikt mu tego nie wypomniał.",
+      "hint": "Oczywiście popełnił błąd, ale nikt go za to nie winił.",
       "answer": "Obviously, he made a mistake, but no one blamed him for it."
     },
     {
@@ -244,7 +244,7 @@
       "answer": "The situation greatly distressed him."
     },
     {
-      "hint": "Naprawdę zamierzał dokończyć to zadanie jeszcze dziś.",
+      "hint": "Naprawdę zamierzał dokończyć zadanie jeszcze tego samego dnia.",
       "answer": "He fully intended to finish the task later that day."
     },
     {
@@ -308,7 +308,7 @@
       "answer": "Someone knocked on the door late at night."
     },
     {
-      "hint": "Była bardzo pewna siebie podczas rozmowy.",
+      "hint": "Podczas rozmowy sprawiała wrażenie pewnej siebie.",
       "answer": "She appeared self-confident during the conversation."
     },
     {
@@ -372,8 +372,8 @@
       "answer": "She had to deal with many difficulties at the same time."
     },
     {
-      "hint": "Był zaniepokojony jej nagłym zachowaniem.",
-      "answer": "He was concerned about her sudden behaviour."
+      "hint": "Zaniepokoiła go nagła zmiana jej zachowania.",
+      "answer": "He was concerned about the sudden change in her behaviour."
     },
     {
       "hint": "Doświadczenie to doprowadziło go do ważnych wniosków.",

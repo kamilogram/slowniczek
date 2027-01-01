@@ -8,7 +8,7 @@
       "answer": "They corresponded regularly, exchanging letters every week."
     },
     {
-      "hint": "Nie wolno kłamać w urzędzie, to może mieć poważne konsekwencje.",
+      "hint": "W biurze nie wolno kłamać. Może to mieć poważne konsekwencje.",
       "answer": "You must not lie at the office; it can have serious consequences."
     },
     {
@@ -32,8 +32,8 @@
       "answer": "The signal indicated that it was necessary to stop."
     },
     {
-      "hint": "Wyciągnął rękę i delikatnie wyjął dokumenty z torby.",
-      "answer": "He pulled out the documents from his bag carefully."
+      "hint": "Ostrożnie wyjął dokumenty z torby.",
+      "answer": "He carefully pulled the documents out of his bag."
     },
     {
       "hint": "Odwrócił się, nie chcąc uczestniczyć w kłótni.",
@@ -45,10 +45,10 @@
     },
     {
       "hint": "Zaatakował nożem, ale na szczęście nikt nie został poważnie ranny.",
-      "answer": "He tried to stab with a knife, but fortunately no one was seriously hurt."
+      "answer": "He attacked someone with a knife, but fortunately no one was seriously hurt."
     },
     {
-      "hint": "Biegłem mu na pomoc, gdy usłyszałem krzyk.",
+      "hint": "Pobiegłem mu na pomoc, gdy usłyszałem krzyk.",
       "answer": "I ran to his aid when I heard a scream."
     },
     {
@@ -60,7 +60,7 @@
       "answer": "The formula was useful to solve the math problem."
     },
     {
-      "hint": "Firma zaczęła przynosić większe zyski po wprowadzeniu nowego produktu.",
+      "hint": "Po wprowadzeniu nowego produktu firma zaczęła przynosić zyski.",
       "answer": "The company began to profit after introducing the new product."
     },
     {
@@ -100,7 +100,7 @@
       "answer": "He was in no shape to go for a walk because he was very ill."
     },
     {
-      "hint": "Musieli wymusić otwarcie drzwi, aby dostać się do środka.",
+      "hint": "Musieli otworzyć drzwi siłą, żeby dostać się do środka.",
       "answer": "They had to force the door open to get inside."
     },
     {
@@ -141,11 +141,11 @@
     },
     {
       "hint": "Słyszałem płacz dziecka w ogrodzie.",
-      "answer": "I heard a cry of a child in the garden."
+      "answer": "I heard a child crying in the garden."
     },
     {
-      "hint": "Zemdlał po uderzeniu i stracił przytomność.",
-      "answer": "He was knocked unconscious after being hit."
+      "hint": "Po uderzeniu stracił przytomność.",
+      "answer": "The blow knocked him unconscious."
     },
     {
       "hint": "To jest prywatna sprawa, więc nie powinieneś się wtrącać.",
@@ -160,16 +160,16 @@
       "answer": "Though it was raining, they continued their journey without pause."
     },
     {
-      "hint": "Przerwał rozmowę, aby odpowiedzieć na pilny telefon.",
+      "hint": "Przerwał rozmowę, żeby odebrać pilny telefon.",
       "answer": "He interrupted the conversation to answer an urgent call."
     },
     {
       "hint": "Słyszałem kroki kogoś idącego w kierunku mojego pokoju.",
-      "answer": "I heard the footstep of someone approaching my room."
+      "answer": "I heard the footsteps of someone approaching my room."
     },
     {
-      "hint": "Gość przyszedł na czas i przywitał się uprzejmie.",
-      "answer": "The guest arrived on time and greeted politely."
+      "hint": "Gość przyszedł na czas i uprzejmie przywitał się ze wszystkimi.",
+      "answer": "The guest arrived on time and greeted everyone politely."
     },
     {
       "hint": "Musisz się zachowywać odpowiednio, gdy jesteś w biurze.",
@@ -224,7 +224,7 @@
       "answer": "I need to make arrangements before the guests arrive."
     },
     {
-      "hint": "Muszę wyczyścić mój harmonogram, żeby mieć czas na spotkanie.",
+      "hint": "Muszę zwolnić sobie czas w kalendarzu na spotkanie.",
       "answer": "I need to clear my schedule to have time for the meeting."
     },
     {
@@ -248,12 +248,12 @@
       "answer": "The client firmly demanded a refund for the defective product."
     },
     {
-      "hint": "Wąsko ograniczył dostęp do informacji, aby chronić poufność.",
-      "answer": "He narrowly limited access to the information to protect confidentiality."
+      "hint": "Ograniczył dostęp do informacji do kilku osób, żeby zachować poufność.",
+      "answer": "He restricted access to the information to a few people to protect confidentiality."
     },
     {
-      "hint": "Klient przedstawił swoją tożsamość przed rozpoczęciem spotkania.",
-      "answer": "The client presented his identity before starting the meeting."
+      "hint": "Przed spotkaniem klient okazał dokument tożsamości.",
+      "answer": "The client showed his ID before the meeting."
     },
     {
       "hint": "To prywatna sprawa, więc nie powinieneś się wtrącać.",
@@ -277,7 +277,7 @@
     },
     {
       "hint": "Był wściekły, gdy odkrył, że ktoś zniszczył jego dokumenty.",
-      "answer": "He was twisted with rage when he discovered someone destroyed his documents."
+      "answer": "He was furious when he discovered that someone had destroyed his documents."
     },
     {
       "hint": "Rzucił się na niego, próbując go powstrzymać.",
@@ -336,20 +336,20 @@
       "answer": "The meeting was lengthy because they discussed all the details."
     },
     {
-      "hint": "Posiadał kryminalną przeszłość, co utrudniało mu znalezienie pracy.",
+      "hint": "Był karany, co utrudniało mu znalezienie pracy.",
       "answer": "He had a criminal record, which made it hard to find a job."
     },
     {
-      "hint": "Złożył papier w starannie złożoną kopertę.",
-      "answer": "He folded up the paper into a neatly folded envelope."
+      "hint": "Starannie złożył kartkę tak, że powstała koperta.",
+      "answer": "He neatly folded the paper into an envelope."
     },
     {
-      "hint": "Znaleźli połączenie między dwoma różnymi incydentami.",
+      "hint": "Odkryli związek między tymi dwoma odrębnymi zdarzeniami.",
       "answer": "They found a connection between the two separate incidents."
     },
     {
-      "hint": "Piesek szedł przy prowadzeniu, zachowując spokój i posłuszeństwo.",
-      "answer": "The puppy walked calmly on the lead, staying obedient."
+      "hint": "Szczeniak szedł spokojnie i posłusznie na smyczy.",
+      "answer": "The puppy walked calmly and obediently on a lead."
     },
     {
       "hint": "Połączyli dane z kilku źródeł, aby uzyskać pełny obraz.",
@@ -364,7 +364,7 @@
       "answer": "I placed the books on the shelf so they were easy to reach."
     },
     {
-      "hint": "Zjadł widelcem pełną porcję makaronu.",
+      "hint": "Zjadł tyle makaronu, ile mieściło się na jednym widelcu.",
       "answer": "He ate a forkful of pasta."
     },
     {

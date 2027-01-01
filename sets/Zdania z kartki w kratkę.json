@@ -24,8 +24,8 @@
       "answer": "Climate change can affect people's health."
     },
     {
-      "hint": "Mój pradziadek był znanym przodkiem w naszej rodzinie.",
-      "answer": "My great-grandfather was a well-known ancestor in our family."
+      "hint": "Mój pradziadek jest jednym z moich najbardziej znanych przodków.",
+      "answer": "My great-grandfather is one of my best-known ancestors."
     },
     {
       "hint": "Jego podejście do nauki jest bardzo praktyczne.",
@@ -84,7 +84,7 @@
       "answer": "I'll briefly explain how this algorithm works."
     },
     {
-      "hint": "Zbootstrapowaliśmy aplikację za pomocą CLI.",
+      "hint": "Zainicjowaliśmy aplikację za pomocą narzędzia wiersza poleceń.",
       "answer": "We bootstrapped the app using a CLI."
     },
     {
@@ -192,7 +192,7 @@
       "answer": "The weather forecast predicts rain."
     },
     {
-      "hint": "Kolory zaczęły zanikać po kilku dniach.",
+      "hint": "Po kilku dniach kolory zaczęły blaknąć.",
       "answer": "The colors began to fade after a few days."
     },
     {
@@ -224,7 +224,7 @@
       "answer": "Hyphenation is important in typography."
     },
     {
-      "hint": "Możesz wywołać funkcję klikając przycisk.",
+      "hint": "Możesz wywołać funkcję, klikając przycisk.",
       "answer": "You can invoke the function by clicking the button."
     },
     {
@@ -252,12 +252,12 @@
       "answer": "Interestingly, no one noticed the mistake."
     },
     {
-      "hint": "Obraz jest przeplatany dla lepszej jakości.",
-      "answer": "The image is interlaced for better quality."
+      "hint": "Obraz jest wyświetlany z przeplotem.",
+      "answer": "The image is displayed using interlacing."
     },
     {
-      "hint": "To jest system oparty na dziedzictwie.",
-      "answer": "This is a legacy-based system."
+      "hint": "To starszy system, który nadal jest w użyciu.",
+      "answer": "This is a legacy system."
     },
     {
       "hint": "To był zaledwie drobny błąd.",
@@ -273,7 +273,7 @@
     },
     {
       "hint": "Dzieci patrzyły z zachwytem na fajerwerki.",
-      "answer": "The children watched the fireworks with marvel."
+      "answer": "The children marvelled at the fireworks."
     },
     {
       "hint": "Funkcja działa w zagnieżdżonym kontekście.",
@@ -320,27 +320,27 @@
       "answer": "Prepend the text to the existing string."
     },
     {
-      "hint": "Uszczypnij ekran, aby powiększyć obraz.",
-      "answer": "Pinch the screen to zoom the image."
+      "hint": "Rozsuń dwa palce na ekranie, aby powiększyć obraz.",
+      "answer": "Spread two fingers apart on the screen to zoom in."
     },
     {
       "hint": "Każdy obiekt ma swoje właściwości.",
       "answer": "Each object has its own properties."
     },
     {
-      "hint": "Wykres wygląda na szczytowy w tym miejscu.",
-      "answer": "The chart looks peaky at this point."
+      "hint": "W tym miejscu na wykresie widać wyraźny szczyt.",
+      "answer": "The chart shows a sharp peak here."
     },
     {
       "hint": "Jaki jest cel tego projektu?",
       "answer": "What is the purpose of this project?"
     },
     {
-      "hint": "Ten błąd jest bardzo trwały.",
+      "hint": "Ten błąd uporczywie się powtarza.",
       "answer": "This error is very persistent."
     },
     {
-      "hint": "Podnieś telefon, gdy zadzwoni.",
+      "hint": "Odbierz telefon, gdy zadzwoni.",
       "answer": "Pick up the phone when it rings."
     },
     {
@@ -348,7 +348,7 @@
       "answer": "They put up the house for sale."
     },
     {
-      "hint": "Zadaj zapytanie do bazy danych.",
+      "hint": "Wyślij zapytanie do bazy danych.",
       "answer": "Submit a query to the database."
     },
     {
@@ -428,7 +428,7 @@
       "answer": "This snippet of code is crucial."
     },
     {
-      "hint": "Tło ma paskowany wzór.",
+      "hint": "Tło jest w paski.",
       "answer": "The background has a striped pattern."
     },
     {
@@ -436,8 +436,8 @@
       "answer": "We started the project from scratch."
     },
     {
-      "hint": "Na ekranie pojawił się plusk.",
-      "answer": "A splash appeared on the screen."
+      "hint": "Po uruchomieniu aplikacji pojawił się ekran powitalny.",
+      "answer": "A splash screen appeared when the app started."
     },
     {
       "hint": "Zatrzaśnij pokrywę, aby ją zamknąć.",
@@ -456,7 +456,7 @@
       "answer": "Pick swatches from the palette."
     },
     {
-      "hint": "Nachylenie wzgórza było strome.",
+      "hint": "Zbocze wzgórza było strome.",
       "answer": "The slope of the hill was steep."
     },
     {
@@ -484,7 +484,7 @@
       "answer": "This item is tied to the previous one."
     },
     {
-      "hint": "Byłem skuszony, żeby zignorować ostrzeżenie.",
+      "hint": "Kusiło mnie, żeby zignorować ostrzeżenie.",
       "answer": "I was tempted to ignore the warning."
     },
     {
@@ -532,8 +532,8 @@
       "answer": "This shop sells various wares."
     },
     {
-      "hint": "Rolnik zebrał duży plon w tym roku.",
-      "answer": "The farmer yielded a large harvest this year."
+      "hint": "Pole wydało w tym roku obfity plon.",
+      "answer": "The field yielded a bumper crop this year."
     }
   ],
   "count": 133

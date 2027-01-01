@@ -8,7 +8,7 @@
       "answer": "buenos días"
     },
     {
-      "hint": "dobry wieczór",
+      "hint": "dobry wieczór (późną porą), dobranoc",
       "answer": "buenas noches"
     },
     {
@@ -140,12 +140,12 @@
       "answer": "billete de ida"
     },
     {
-      "hint": "bilet powrotny",
+      "hint": "bilet w obie strony",
       "answer": "billete de ida y vuelta"
     },
     {
       "hint": "czy mogę dostać mapę?",
-      "answer": "¿puedo tener un mapa?"
+      "answer": "¿Me puede dar un mapa?"
     },
     {
       "hint": "gdzie jest informacja turystyczna?",
@@ -212,8 +212,8 @@
       "answer": "¿puedo probar?"
     },
     {
-      "hint": "czy mogę dotknąć?",
-      "answer": "¿puedo tocar?"
+      "hint": "czy mogę tego dotknąć?",
+      "answer": "¿Puedo tocarlo?"
     },
     {
       "hint": "czy to jest bezpieczne?",
@@ -280,7 +280,7 @@
       "answer": "¿lo tienen en otro color?"
     },
     {
-      "hint": "czy mogę przymierzyć?",
+      "hint": "czy mogę to przymierzyć?",
       "answer": "¿puedo probarme esto?"
     }
   ],

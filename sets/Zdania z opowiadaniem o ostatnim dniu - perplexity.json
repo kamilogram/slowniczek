@@ -8,7 +8,7 @@
       "answer": "This morning I woke up very early because I couldn't sleep."
     },
     {
-      "hint": "Wczoraj po pracy poszliśmy razem po zakupy do sklepu.",
+      "hint": "Wczoraj po pracy poszliśmy razem na zakupy.",
       "answer": "Yesterday after work we went shopping together."
     },
     {
@@ -24,7 +24,7 @@
       "answer": "Yesterday I made pumpkin soup for the first time and everyone liked it."
     },
     {
-      "hint": "Rano przyjechał niespodziewany kurier z paczką dla nas.",
+      "hint": "Dziś rano niespodziewanie przyjechał kurier z paczką dla nas.",
       "answer": "A courier unexpectedly arrived this morning with a package for us."
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "hint": "Na obiad mieliśmy dziś makaron z warzywami, który przygotowałaś.",
-      "answer": "We had pasta with vegetables for lunch today, which you made."
+      "answer": "For lunch today, we had the pasta with vegetables that you made."
     },
     {
       "hint": "Dzisiaj ktoś zadzwonił i pytał o twoje zdrowie.",
@@ -136,8 +136,8 @@
       "answer": "You called me during lunch to ask about the shopping."
     },
     {
-      "hint": "Dzisiaj miałem awarię samochodu, ale udało się naprawić.",
-      "answer": "Today I had a car breakdown, but it got fixed."
+      "hint": "Dziś zepsuł mi się samochód, ale udało się go naprawić.",
+      "answer": "My car broke down today, but I managed to get it fixed."
     },
     {
       "hint": "Po południu wybraliśmy się na rowery i odkryliśmy nową ścieżkę.",
@@ -176,7 +176,7 @@
       "answer": "After dinner we sat together and listened to music."
     },
     {
-      "hint": "Skończyłem dziś projekt wcześniej niż zakładałem.",
+      "hint": "Skończyłem dziś projekt wcześniej, niż zakładałem.",
       "answer": "I finished my project earlier than expected today."
     },
     {
@@ -196,7 +196,7 @@
       "answer": "In the morning the kids tidied up all their toys in the room."
     },
     {
-      "hint": "Dziś pierwsza rzecz, o której pomyślałem to kawa z Tobą.",
+      "hint": "Pierwszą rzeczą, o której dziś pomyślałem, była kawa z tobą.",
       "answer": "The first thing I thought about today was coffee with you."
     },
     {
@@ -276,8 +276,8 @@
       "answer": "In the evening you had hot tea with honey."
     },
     {
-      "hint": "Dzieci przygotowały rano śniadanie do łóżka.",
-      "answer": "The kids made breakfast in bed this morning."
+      "hint": "Dziś rano dzieci przyniosły nam śniadanie do łóżka.",
+      "answer": "The kids brought us breakfast in bed this morning."
     },
     {
       "hint": "Dziś zasnąłem podczas czytania książki po obiedzie.",

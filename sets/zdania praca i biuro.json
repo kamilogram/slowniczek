@@ -52,7 +52,7 @@
       "answer": "The laptop froze again."
     },
     {
-      "hint": "Czy mogę pożyczyć na chwilę drukarkę?",
+      "hint": "Czy mogę przez chwilę skorzystać z drukarki?",
       "answer": "Can I use the printer for a moment?"
     },
     {
@@ -72,7 +72,7 @@
       "answer": "We need new software for task management."
     },
     {
-      "hint": "Przepraszam, ale mam konflikt w kalendarzu.",
+      "hint": "Przepraszam, ale mam już coś zaplanowane na ten termin.",
       "answer": "Sorry, but I have a scheduling conflict."
     },
     {
@@ -204,7 +204,7 @@
       "answer": "I sent the documents by courier."
     },
     {
-      "hint": "Potrzebuję podpisać tę umowę.",
+      "hint": "Muszę podpisać tę umowę.",
       "answer": "I need to sign this contract."
     },
     {
@@ -224,7 +224,7 @@
       "answer": "We need to set a new date."
     },
     {
-      "hint": "Drukarka skończyła tusz.",
+      "hint": "W drukarce skończył się tusz.",
       "answer": "The printer ran out of ink."
     },
     {
@@ -232,7 +232,7 @@
       "answer": "Do you have a moment for a quick question?"
     },
     {
-      "hint": "To zadanie jest bardziej skomplikowane niż myślałem.",
+      "hint": "To zadanie jest bardziej skomplikowane, niż myślałem.",
       "answer": "This task is more complicated than I thought."
     },
     {
@@ -252,7 +252,7 @@
       "answer": "The meeting has been canceled."
     },
     {
-      "hint": "Proszę zanotuj to w kalendarzu.",
+      "hint": "Proszę, zanotuj to w kalendarzu.",
       "answer": "Please note this in the calendar."
     },
     {
@@ -280,7 +280,7 @@
       "answer": "We need to organize new training."
     },
     {
-      "hint": "Proszę sprawdź poprawność liczb.",
+      "hint": "Proszę, sprawdź poprawność danych liczbowych.",
       "answer": "Please check the accuracy of the numbers."
     }
   ],

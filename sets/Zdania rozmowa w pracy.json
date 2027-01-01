@@ -28,11 +28,11 @@
       "answer": "I have to finish this report by the end of the day."
     },
     {
-      "hint": "Czy mamy dzisiaj jakieś spotkanie?",
+      "hint": "Czy mamy dziś jakieś spotkania?",
       "answer": "Do we have any meetings today?"
     },
     {
-      "hint": "Jak sobie radzisz z nowym projektem?",
+      "hint": "Jak zarządzasz nowym projektem?",
       "answer": "How are you managing the new project?"
     },
     {
@@ -84,20 +84,20 @@
       "answer": "What are your suggestions for this project?"
     },
     {
-      "hint": "Czy pamiętasz, kiedy kończy się ten termin?",
+      "hint": "Pamiętasz, kiedy upływa termin?",
       "answer": "Do you remember when the deadline is?"
     },
     {
-      "hint": "Muszę zrobić przerwę, czuję się zmęczona.",
-      "answer": "I need to take a break, I feel tired."
+      "hint": "Muszę zrobić sobie przerwę, bo czuję się zmęczona.",
+      "answer": "I need to take a break because I feel tired."
     },
     {
       "hint": "Czy możemy porozmawiać na temat podziału obowiązków?",
       "answer": "Can we talk about dividing the tasks?"
     },
     {
-      "hint": "Lubię Twoje pomysły na spotkaniach.",
-      "answer": "I like your ideas in the meetings."
+      "hint": "Podobają mi się pomysły, które przedstawiasz na spotkaniach.",
+      "answer": "I like the ideas you share at meetings."
     },
     {
       "hint": "Jakie są najważniejsze zadania na dziś?",
@@ -124,7 +124,7 @@
       "answer": "It is really hot in the office today."
     },
     {
-      "hint": "Czy mogę na chwilę zająć Twoją uwagę?",
+      "hint": "Czy mogę na chwilę prosić o uwagę?",
       "answer": "Can I have your attention for a moment?"
     },
     {
@@ -189,11 +189,11 @@
     },
     {
       "hint": "Czy wiesz, kto zastępuje naszego menedżera?",
-      "answer": "Do you know who is substituting our manager?"
+      "answer": "Do you know who is filling in for our manager?"
     },
     {
-      "hint": "Muszę wysłać e-mail do klienta, czy chcesz go przeczytać?",
-      "answer": "I have to send an email to the client, do you want to read it?"
+      "hint": "Muszę wysłać e-mail do klienta. Chcesz go przeczytać?",
+      "answer": "I have to send an email to the client. Do you want to read it?"
     },
     {
       "hint": "Czy godzisz się z tym, jak podzieliliśmy zadania?",
@@ -252,16 +252,16 @@
       "answer": "Can you forward this message to the rest of the team?"
     },
     {
-      "hint": "Dziękuję, że zawsze na mnie mogę liczyć.",
+      "hint": "Dziękuję, że zawsze mogę na ciebie liczyć.",
       "answer": "Thank you for always being someone I can count on."
     },
     {
-      "hint": "Czy masz ochotę na lunch na mieście?",
+      "hint": "Czy masz ochotę zjeść lunch na świeżym powietrzu?",
       "answer": "Do you feel like having lunch outside?"
     },
     {
       "hint": "Współpraca z Tobą to czysta przyjemność.",
-      "answer": "Working with you is a pure pleasure."
+      "answer": "Working with you is pure pleasure."
     },
     {
       "hint": "Czy dzisiaj ktoś ma urodziny w biurze?",

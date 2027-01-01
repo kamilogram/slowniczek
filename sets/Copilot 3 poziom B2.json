@@ -8,7 +8,7 @@
       "answer": "If only he had listened to my advice, he would have avoided this unpleasant situation."
     },
     {
-      "hint": "Pomimo początkowych trudności, projekt ukończono na czas.",
+      "hint": "Pomimo początkowych trudności projekt ukończono na czas.",
       "answer": "Despite initial difficulties, the project was completed on time."
     },
     {
@@ -32,7 +32,7 @@
       "answer": "You must have known it; all the evidence pointed to it."
     },
     {
-      "hint": "W przeciwieństwie do moich oczekiwań, osiągnęliśmy konsensus.",
+      "hint": "Wbrew moim oczekiwaniom osiągnęliśmy konsensus.",
       "answer": "Contrary to my expectations, we reached a consensus."
     },
     {
@@ -80,7 +80,7 @@
       "answer": "He declined because he did not want to get involved."
     },
     {
-      "hint": "Mimo wszystko, musimy trzymać się naszych zasad.",
+      "hint": "Mimo wszystko musimy trzymać się naszych zasad.",
       "answer": "Regardless of everything, we must stick to our principles."
     },
     {
@@ -88,11 +88,11 @@
       "answer": "Has this meeting been put off until next week?"
     },
     {
-      "hint": "Uprzedzając fakty, nasza firma nie poniesie kosztów.",
-      "answer": "To anticipate events, our company will not bear the costs."
+      "hint": "Uprzedzając pytanie, zaznaczę, że nasza firma nie pokryje kosztów.",
+      "answer": "To anticipate your question, our company will not cover the costs."
     },
     {
-      "hint": "Bez względu na pogodę, wycieczka odbędzie się zgodnie z planem.",
+      "hint": "Bez względu na pogodę wycieczka odbędzie się zgodnie z planem.",
       "answer": "Regardless of the weather, the trip will go ahead as planned."
     },
     {
@@ -105,14 +105,14 @@
     },
     {
       "hint": "Jesteś odpowiedzialny za nadzorowanie postępu prac.",
-      "answer": "You are responsible for overseeing the work progress."
+      "answer": "You are responsible for overseeing the progress of the work."
     },
     {
       "hint": "Musimy przestać to ignorować i stawić czoła prawdzie.",
       "answer": "We must stop ignoring this and face up to the truth."
     },
     {
-      "hint": "Ostatecznie, nie ma znaczenia, kto wygrał wybory.",
+      "hint": "Ostatecznie nie ma znaczenia, kto wygrał wybory.",
       "answer": "Ultimately, it doesn't matter who won the election."
     },
     {
@@ -176,7 +176,7 @@
       "answer": "It would be best if we waited for his response."
     },
     {
-      "hint": "Czy możesz odróżnić te dwa, niemal identyczne, dokumenty?",
+      "hint": "Czy potrafisz odróżnić te dwa niemal identyczne dokumenty?",
       "answer": "Can you tell the difference between these two almost identical documents?"
     },
     {
@@ -248,7 +248,7 @@
       "answer": "He was nominated to the position of CEO."
     },
     {
-      "hint": "Mimo kiepskich wyników, zdołali utrzymać pozycję.",
+      "hint": "Mimo kiepskich wyników zdołali utrzymać pozycję.",
       "answer": "Despite the poor results, they managed to hold their position."
     },
     {
@@ -292,11 +292,11 @@
       "answer": "I was just about to leave when you showed up."
     },
     {
-      "hint": "Potrzebuję, abyś złożył sprawozdanie do wtorku.",
+      "hint": "Wymagam, żebyś złożył sprawozdanie do wtorku.",
       "answer": "I require you to submit the report by Tuesday."
     },
     {
-      "hint": "Jak dotąd, wszystko przebiega zgodnie z planem.",
+      "hint": "Jak dotąd wszystko przebiega zgodnie z planem.",
       "answer": "So far, everything is proceeding according to plan."
     },
     {
@@ -316,7 +316,7 @@
       "answer": "I can't help thinking about that mistake."
     },
     {
-      "hint": "Kto pierwszy raz podniósł tę kwestię na spotkaniu?",
+      "hint": "Kto pierwszy poruszył tę kwestię na spotkaniu?",
       "answer": "Who first brought up this issue at the meeting?"
     },
     {
@@ -324,12 +324,12 @@
       "answer": "I am grateful for your invaluable assistance."
     },
     {
-      "hint": "Po zastanowieniu, postanowiłem się wycofać.",
+      "hint": "Po zastanowieniu postanowiłem się wycofać.",
       "answer": "On reflection, I decided to back out."
     },
     {
       "hint": "Jego kandydatura została odrzucona bez podania przyczyny.",
-      "answer": "His application was turned down without stating a reason."
+      "answer": "His application was rejected without explanation."
     },
     {
       "hint": "Czy wiesz, jak radzić sobie z presją terminów?",

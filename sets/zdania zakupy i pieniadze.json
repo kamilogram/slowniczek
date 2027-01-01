@@ -60,8 +60,8 @@
       "answer": "I’d like to check my account balance."
     },
     {
-      "hint": "Czy akceptujecie płatności telefonem?",
-      "answer": "Do you accept phone payments?"
+      "hint": "Czy można zapłacić telefonem?",
+      "answer": "Can I pay with my phone?"
     },
     {
       "hint": "Kiedy mogę odebrać zamówienie?",
@@ -80,7 +80,7 @@
       "answer": "Where is the self-checkout?"
     },
     {
-      "hint": "Proszę rozmień mi banknot.",
+      "hint": "Proszę rozmienić mi ten banknot.",
       "answer": "Please break this bill for me."
     },
     {
@@ -136,11 +136,11 @@
       "answer": "Where is the nearest bank?"
     },
     {
-      "hint": "Chciałbym zamówić zakupy online.",
+      "hint": "Chciałbym zamówić zakupy spożywcze przez internet.",
       "answer": "I’d like to order groceries online."
     },
     {
-      "hint": "Czy ta karta kredytowa ma opłatę roczną?",
+      "hint": "Czy za tę kartę kredytową pobierana jest roczna opłata?",
       "answer": "Does this credit card have an annual fee?"
     },
     {
@@ -176,7 +176,7 @@
       "answer": "Please wrap this as a gift."
     },
     {
-      "hint": "Czy mogę zapłacić dwoma kartami?",
+      "hint": "Czy mogę zapłacić dwiema kartami?",
       "answer": "Can I pay with two cards?"
     },
     {
@@ -272,7 +272,7 @@
       "answer": "I’m looking for a sportswear store."
     },
     {
-      "hint": "Która kasa obsługuje płatności bezdotykowe?",
+      "hint": "W której kasie można płacić zbliżeniowo?",
       "answer": "Which checkout accepts contactless payments?"
     },
     {

@@ -32,7 +32,7 @@
       "answer": "You need to remind me about the meeting tomorrow morning."
     },
     {
-      "hint": "Zamknął pojemnik, żeby był dobrze uszczelniony.",
+      "hint": "Zamknął pojemnik, żeby mieć pewność, że jest szczelny.",
       "answer": "He closed the container to make sure it was properly sealed."
     },
     {
@@ -44,7 +44,7 @@
       "answer": "I accidentally stepped on his foot during the dance."
     },
     {
-      "hint": "Musisz nauczyć się zachować spokój w trudnych sytuacjach.",
+      "hint": "Musisz nauczyć się zachowywać spokój w trudnych sytuacjach.",
       "answer": "You need to learn to stay calm in difficult situations."
     },
     {
@@ -68,7 +68,7 @@
       "answer": "That was my former way of thinking, but I've changed."
     },
     {
-      "hint": "Włożył telefon do etui i schował do torby.",
+      "hint": "Włożył telefon do etui i schował go do torby.",
       "answer": "He put the phone in the case and tucked it into his bag."
     },
     {
@@ -128,12 +128,12 @@
       "answer": "I couldn't handle it on my own."
     },
     {
-      "hint": "Po długim dniu burczał mu w brzuchu tak głośno, że wszyscy to słyszeli.",
+      "hint": "Po długim dniu burczało mu w brzuchu tak głośno, że wszyscy to słyszeli.",
       "answer": "After a long day, his stomach was growling so loudly that everyone heard it."
     },
     {
-      "hint": "Mózg przetwarza informacje szybciej niż jakikolwiek komputer.",
-      "answer": "The brain processes information faster than any computer."
+      "hint": "Mózg bardzo szybko przetwarza informacje.",
+      "answer": "The brain processes information very quickly."
     },
     {
       "hint": "Serce biło mu jak szalone, gdy zobaczył wyniki egzaminu.",
@@ -148,7 +148,7 @@
       "answer": "Every organ in our body serves an important function."
     },
     {
-      "hint": "Skóra na dłoniach była popękana od zimna.",
+      "hint": "Skóra na jego dłoniach popękała od zimna.",
       "answer": "The skin on his hands was cracked from the cold."
     },
     {
@@ -180,7 +180,7 @@
       "answer": "The parents are very polite and always greet guests with a smile."
     },
     {
-      "hint": "Chrzestna podarowała mi medalik na komunię.",
+      "hint": "Matka chrzestna podarowała mi medalik na pierwszą komunię.",
       "answer": "My godmother gave me a medal for my First Communion."
     },
     {
@@ -188,8 +188,8 @@
       "answer": "Mom prepared dinner for the whole family."
     },
     {
-      "hint": "Dzieci są bardzo grzeczne i słuchają nauczycieli.",
-      "answer": "The children are very well-behaved and listen to their teachers."
+      "hint": "Te grzeczne dzieci słuchają swoich nauczycieli.",
+      "answer": "These well-behaved children listen to their teachers."
     },
     {
       "hint": "Babcia przyniosła mi ulubione ciasto czekoladowe.",
@@ -200,7 +200,7 @@
       "answer": "Grandma bakes the best cakes in the whole family."
     },
     {
-      "hint": "Rodzice poznali się na studiach w college'u.",
+      "hint": "Moi rodzice poznali się na studiach.",
       "answer": "My parents met during their studies in college."
     },
     {
@@ -216,8 +216,8 @@
       "answer": "He placed the suitcase right next to something, but I can't remember where."
     },
     {
-      "hint": "To nie ma znaczenia, ważne że jesteś tutaj.",
-      "answer": "It doesn't matter, what's important is that you're here."
+      "hint": "To nie ma znaczenia. Ważne, że tu jesteś.",
+      "answer": "It doesn't matter. What's important is that you're here."
     },
     {
       "hint": "Zauważyłem, że coś jest nie tak z jego zachowaniem.",
@@ -233,7 +233,7 @@
     },
     {
       "hint": "Musisz to zrobić porządnie, inaczej nie zadziała.",
-      "answer": "You have to do it properly, otherwise it won't work."
+      "answer": "You have to do it properly. Otherwise, it won't work."
     },
     {
       "hint": "Pojemnik był szczelnie zamknięty, żeby nic nie wyciekło.",
@@ -272,7 +272,7 @@
       "answer": "In difficult moments, it's worth staying calm."
     },
     {
-      "hint": "To był mój dotychczasowy sposób działania.",
+      "hint": "Tak dawniej postępowałem.",
       "answer": "That was my former way of doing things."
     },
     {
@@ -292,11 +292,11 @@
       "answer": "It was a truly exhausting experience."
     },
     {
-      "hint": "Musiał nieść torby przez całą ulicę.",
-      "answer": "He had to carry the bags across the whole street."
+      "hint": "Musiał przenieść torby na drugą stronę ulicy.",
+      "answer": "He had to carry the bags across the street."
     },
     {
-      "hint": "Wyjaśnił mi wszystko bardzo dokładnie.",
+      "hint": "Wyjaśnił mi wszystko bardzo jasno.",
       "answer": "He explained everything to me very clearly."
     },
     {
@@ -344,7 +344,7 @@
       "answer": "The bell rang exactly at eight."
     },
     {
-      "hint": "Dostęp do tej funkcji był ograniczony tylko dla administratorów.",
+      "hint": "Tylko administratorzy mieli dostęp do tej funkcji.",
       "answer": "Access to this feature was limited to administrators only."
     },
     {
@@ -412,7 +412,7 @@
       "answer": "I was advised to wait until tomorrow before making the decision."
     },
     {
-      "hint": "To był mój dotychczasowy sposób działania.",
+      "hint": "Tak dawniej postępowałem.",
       "answer": "That was my former way of doing things."
     },
     {
@@ -456,8 +456,8 @@
       "answer": "He was clearly frightened by the situation."
     },
     {
-      "hint": "Musiał nieść torby przez całą ulicę.",
-      "answer": "He had to carry the bags across the whole street."
+      "hint": "Musiał przenieść torby na drugą stronę ulicy.",
+      "answer": "He had to carry the bags across the street."
     },
     {
       "hint": "W końcu wszystko się ułożyło.",

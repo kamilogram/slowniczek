@@ -4,7 +4,7 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Musisz wstać wcześnie jutro, żeby zdążyć na pociąg.",
+      "hint": "Musisz jutro wcześnie wstać, żeby zdążyć na pociąg.",
       "answer": "You need to get up early tomorrow to catch the train."
     },
     {
@@ -96,7 +96,7 @@
       "answer": "Nobody anticipated such a sudden success."
     },
     {
-      "hint": "To jest zbyt trudne; musisz to uprościć.",
+      "hint": "To jest zbyt skomplikowane. Musisz to uprościć.",
       "answer": "This is too complicated; you need to simplify it."
     },
     {
@@ -104,11 +104,11 @@
       "answer": "We have no choice; we must accept these conditions."
     },
     {
-      "hint": "Czy potrafisz odróżnić te dwa, podobnie wyglądające, produkty?",
+      "hint": "Czy potrafisz odróżnić od siebie te dwa podobnie wyglądające produkty?",
       "answer": "Can you distinguish between these two similar-looking products?"
     },
     {
-      "hint": "Ważne jest, aby zachować równowagę między pracą a życiem.",
+      "hint": "Ważne jest zachowanie równowagi między pracą a życiem prywatnym.",
       "answer": "It is important to maintain a work-life balance."
     },
     {
@@ -133,7 +133,7 @@
     },
     {
       "hint": "Nie mogę się doczekać, aż będę mógł w końcu podróżować.",
-      "answer": "I am looking forward to being able to travel finally."
+      "answer": "I am looking forward to finally being able to travel."
     },
     {
       "hint": "Zauważyłem, że masz problem z tym zadaniem.",
@@ -176,7 +176,7 @@
       "answer": "Can you assist me with the arrangement of this event?"
     },
     {
-      "hint": "Proszę, upewnij się, że ten błąd nie powtórzy się.",
+      "hint": "Proszę dopilnować, żeby ten błąd się nie powtórzył.",
       "answer": "Please ensure that this mistake does not recur."
     },
     {
@@ -236,7 +236,7 @@
       "answer": "You shouldn't dismiss his warnings."
     },
     {
-      "hint": "W rezultacie, straciliśmy dużą część naszych zysków.",
+      "hint": "W rezultacie straciliśmy znaczną część zysków.",
       "answer": "As a result, we lost a large portion of our profits."
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "hint": "Nie musisz się martwić, zajmiemy się tym problemem.",
-      "answer": "You don't need to worry, we will deal with this issue."
+      "answer": "You don't need to worry. We will deal with this issue."
     },
     {
       "hint": "Ona jest niezwykle utalentowana w rysowaniu portretów.",
@@ -381,7 +381,7 @@
     },
     {
       "hint": "Warto jest przeznaczyć czas na relaks i odpoczynek.",
-      "answer": "It is worth dedicating time for relaxation and rest."
+      "answer": "It is worth dedicating time to relaxation and rest."
     },
     {
       "hint": "Proszę, nie zapomnij o tym, że liczę na Twoją pomoc.",
@@ -409,7 +409,7 @@
     },
     {
       "hint": "Zostawiłem Ci szczegółową instrukcję na biurku.",
-      "answer": "I left you a detailed instruction on the desk."
+      "answer": "I left detailed instructions for you on the desk."
     },
     {
       "hint": "Cenimy sobie Twoją szczerość i otwartość.",

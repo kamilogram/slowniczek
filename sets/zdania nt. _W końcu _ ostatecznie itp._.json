@@ -8,7 +8,7 @@
       "answer": "Finally, we reached the top of the mountain."
     },
     {
-      "hint": "Po wielu próbach, w końcu zdała egzamin.",
+      "hint": "Po wielu próbach w końcu zdała egzamin.",
       "answer": "Eventually, she passed the exam after many attempts."
     },
     {
@@ -44,8 +44,8 @@
       "answer": "Finally, I found the keys under the couch."
     },
     {
-      "hint": "Po długim oczekiwaniu, wreszcie przyszła przesyłka.",
-      "answer": "At last, the package finally arrived."
+      "hint": "Wreszcie przyszła przesyłka.",
+      "answer": "At last, the package arrived."
     },
     {
       "hint": "Ostatecznie wybraliśmy mniejszy dom.",
@@ -72,7 +72,7 @@
       "answer": "At last, I can relax after the exams."
     },
     {
-      "hint": "Po wielu latach, w końcu się pogodzili.",
+      "hint": "Po wielu latach w końcu się pogodzili.",
       "answer": "Eventually, they reconciled after many years."
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "hint": "Na koniec prezentacji pokażę wykres.",
-      "answer": "Lastly, I will show a chart at the end of the presentation."
+      "answer": "At the end of the presentation, I will show a chart."
     },
     {
       "hint": "W końcu nauczyłem się jeździć na rowerze.",
@@ -112,7 +112,7 @@
       "answer": "Ultimately, we chose the offer from London."
     },
     {
-      "hint": "Na końcu dnia byłem wykończony.",
+      "hint": "Pod koniec dnia byłem wykończony.",
       "answer": "At the end of the day, I was exhausted."
     },
     {
@@ -124,7 +124,7 @@
       "answer": "Finally, it was time to rest."
     },
     {
-      "hint": "Po wielu próbach, w końcu udało się uruchomić komputer.",
+      "hint": "W końcu udało nam się uruchomić komputer.",
       "answer": "Eventually, we managed to start the computer."
     },
     {
@@ -160,7 +160,7 @@
       "answer": "Finally, we reached our destination."
     },
     {
-      "hint": "Po wielu latach, w końcu się spotkaliśmy.",
+      "hint": "Po wielu latach w końcu się spotkaliśmy.",
       "answer": "Eventually, we met after many years."
     }
   ],

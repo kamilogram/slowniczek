@@ -20,7 +20,7 @@
       "answer": "Au revoir !"
     },
     {
-      "hint": "Proszę.",
+      "hint": "Proszę (przy wyrażaniu prośby, forma grzecznościowa).",
       "answer": "S'il vous plaît."
     },
     {
@@ -168,7 +168,7 @@
       "answer": "Bon week-end !"
     },
     {
-      "hint": "Wszystkiego najlepszego!",
+      "hint": "Wszystkiego najlepszego z okazji urodzin!",
       "answer": "Joyeux anniversaire !"
     },
     {
@@ -236,11 +236,11 @@
       "answer": "C'est près ?"
     },
     {
-      "hint": "Możesz pomóc?",
+      "hint": "Możesz mi pomóc?",
       "answer": "Tu peux m'aider ?"
     },
     {
-      "hint": "Coś się stało?",
+      "hint": "Czy jest jakiś problem?",
       "answer": "Il y a un problème ?"
     },
     {
@@ -280,7 +280,7 @@
       "answer": "Je suis libre."
     },
     {
-      "hint": "Miło mi cię poznać.",
+      "hint": "Miło mi cię poznać (mówi mężczyzna).",
       "answer": "Enchanté."
     },
     {

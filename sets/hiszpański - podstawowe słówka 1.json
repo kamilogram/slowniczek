@@ -20,7 +20,7 @@
       "answer": "noche"
     },
     {
-      "hint": "człowiek",
+      "hint": "osoba",
       "answer": "persona"
     },
     {
@@ -32,7 +32,7 @@
       "answer": "hombre"
     },
     {
-      "hint": "dziecko",
+      "hint": "chłopiec, dziecko",
       "answer": "niño"
     },
     {
@@ -88,7 +88,7 @@
       "answer": "buenos días"
     },
     {
-      "hint": "dobry wieczór",
+      "hint": "dobry wieczór (późną porą), dobranoc",
       "answer": "buenas noches"
     },
     {
@@ -192,7 +192,7 @@
       "answer": "rápido"
     },
     {
-      "hint": "wolny",
+      "hint": "powolny",
       "answer": "lento"
     },
     {

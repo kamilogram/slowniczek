@@ -20,15 +20,15 @@
       "answer": "¿puedo hacer el check-in?"
     },
     {
-      "hint": "gdzie jest odprawa?",
+      "hint": "gdzie jest stanowisko odprawy?",
       "answer": "¿dónde está el mostrador de facturación?"
     },
     {
-      "hint": "gdzie jest bramka?",
+      "hint": "gdzie jest bramka do samolotu?",
       "answer": "¿dónde está la puerta de embarque?"
     },
     {
-      "hint": "czy mogę zobaczyć paszport?",
+      "hint": "czy mogę zobaczyć pana lub pani paszport?",
       "answer": "¿puedo ver su pasaporte?"
     },
     {
@@ -80,20 +80,20 @@
       "answer": "¿puedo sentarme junto a la ventana?"
     },
     {
-      "hint": "czy mogę siedzieć przy przejściu?",
-      "answer": "¿puedo sentarme en el pasillo?"
+      "hint": "czy mogę dostać miejsce przy przejściu?",
+      "answer": "¿Me puede dar un asiento de pasillo?"
     },
     {
       "hint": "czy mogę dostać wodę?",
-      "answer": "¿puedo tener agua?"
+      "answer": "¿Me puede dar un poco de agua?"
     },
     {
       "hint": "czy mogę dostać koc?",
-      "answer": "¿puedo tener una manta?"
+      "answer": "¿Me puede traer una manta?"
     },
     {
       "hint": "czy mogę dostać słuchawki?",
-      "answer": "¿puedo tener auriculares?"
+      "answer": "¿Me puede dar unos auriculares?"
     },
     {
       "hint": "czy mogę skorzystać z toalety?",
@@ -124,7 +124,7 @@
       "answer": "¿hay Wi-Fi disponible?"
     },
     {
-      "hint": "jaki jest kod do Wi-Fi?",
+      "hint": "jakie jest hasło do Wi-Fi?",
       "answer": "¿cuál es la contraseña del Wi-Fi?"
     },
     {
@@ -137,22 +137,22 @@
     },
     {
       "hint": "czy mogę dostać dodatkowy ręcznik?",
-      "answer": "¿puedo tener una toalla extra?"
+      "answer": "¿Me puede traer otra toalla?"
     },
     {
       "hint": "czy mogę dostać dodatkową poduszkę?",
-      "answer": "¿puedo tener una almohada extra?"
+      "answer": "¿Me puede traer otra almohada?"
     },
     {
       "hint": "czy mogę zamówić budzenie?",
       "answer": "¿puedo pedir una llamada de despertador?"
     },
     {
-      "hint": "czy mogę zamówić taksówkę?",
+      "hint": "czy może pan lub pani zamówić mi taksówkę?",
       "answer": "¿puede pedir un taxi para mí?"
     },
     {
-      "hint": "czy mogę zostawić bagaż?",
+      "hint": "czy mogę tu zostawić bagaż?",
       "answer": "¿puedo dejar mi equipaje aquí?"
     },
     {
@@ -188,8 +188,8 @@
       "answer": "¿la habitación está limpia?"
     },
     {
-      "hint": "czy mogę dostać rachunek?",
-      "answer": "¿puedo tener la factura?"
+      "hint": "czy mogę dostać fakturę?",
+      "answer": "¿Me puede dar la factura?"
     },
     {
       "hint": "czy mogę zapłacić teraz?",

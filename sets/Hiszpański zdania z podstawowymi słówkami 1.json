@@ -88,7 +88,7 @@
       "answer": "Buenos días, ¿cómo estás?"
     },
     {
-      "hint": "Dobry wieczór, panie.",
+      "hint": "Dobry wieczór panu.",
       "answer": "Buenas noches, señor."
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "hint": "Proszę, oto twoja kawa.",
-      "answer": "Por favor, aquí está tu café."
+      "answer": "Aquí tienes tu café."
     },
     {
       "hint": "Dziękuję za pomoc.",
@@ -156,7 +156,7 @@
       "answer": "Tengo un billete."
     },
     {
-      "hint": "Potrzebuję dwa ręczniki.",
+      "hint": "Potrzebuję dwóch ręczników.",
       "answer": "Necesito dos toallas."
     },
     {
@@ -184,8 +184,8 @@
       "answer": "Este es un lugar bonito."
     },
     {
-      "hint": "To jest brzydka pogoda.",
-      "answer": "Este es un clima feo."
+      "hint": "Jest brzydka pogoda.",
+      "answer": "Hace mal tiempo."
     },
     {
       "hint": "Samolot jest szybki.",

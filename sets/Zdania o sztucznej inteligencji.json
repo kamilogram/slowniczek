@@ -64,8 +64,8 @@
       "answer": "Narrow AI is designed to perform a specific task."
     },
     {
-      "hint": "Sztuczna ogólna inteligencja ma zdolność myślenia i rozumowania jak człowiek.",
-      "answer": "Artificial general intelligence has the ability to think and reason like a human."
+      "hint": "Sztuczna inteligencja ogólna miałaby rozumować podobnie jak człowiek.",
+      "answer": "Artificial general intelligence would be able to reason like a human."
     },
     {
       "hint": "Jednym z wyzwań dla AI jest zrozumienie kontekstu i niuansów językowych.",
@@ -88,8 +88,8 @@
       "answer": "AI development requires collaboration among computer scientists, mathematicians, and other specialists."
     },
     {
-      "hint": "Laserowe systemy w pojazdach autonomicznych opierają się na AI.",
-      "answer": "Laser systems in autonomous vehicles are based on AI."
+      "hint": "AI może analizować dane z czujników laserowych w pojazdach autonomicznych.",
+      "answer": "AI can analyze data from laser sensors in autonomous vehicles."
     },
     {
       "hint": "AI pomaga w diagnozowaniu chorób i proponowaniu terapii w medycynie.",
@@ -100,8 +100,8 @@
       "answer": "Automatic language translations are possible thanks to AI algorithms."
     },
     {
-      "hint": "Sztuczna inteligencja musi być trenowana na dużych, zróżnicowanych zestawach danych.",
-      "answer": "Artificial intelligence must be trained on large, diverse data sets."
+      "hint": "Wiele modeli AI trenuje się na dużych i zróżnicowanych zbiorach danych.",
+      "answer": "Many AI models are trained on large, diverse data sets."
     },
     {
       "hint": "Algorytmy uczenia głębokiego to podzbiór uczenia maszynowego.",
@@ -168,8 +168,8 @@
       "answer": "Programming and data analysis skills are important when working with AI."
     },
     {
-      "hint": "AI wpływa na wiele sektorów gospodarki, od zdrowia po finansów.",
-      "answer": "AI impacts many economic sectors, from health to finance."
+      "hint": "AI wpływa na wiele sektorów gospodarki, od ochrony zdrowia po finanse.",
+      "answer": "AI affects many sectors of the economy, from healthcare to finance."
     },
     {
       "hint": "Ewolucja AI odbywa się dzięki szybkiemu rozwojowi technologii komputerowych.",
@@ -200,8 +200,8 @@
       "answer": "Artificial intelligence can help solve complex scientific problems."
     },
     {
-      "hint": "Wykorzystanie AI w medycynie prowadzi do szybszej i dokładniejszej diagnostyki.",
-      "answer": "Using AI in medicine leads to faster and more accurate diagnostics."
+      "hint": "Wykorzystanie AI w medycynie może przyspieszyć diagnostykę i zwiększyć jej dokładność.",
+      "answer": "Using AI in medicine can lead to faster, more accurate diagnoses."
     },
     {
       "hint": "AI może analizować dane z sensorów w systemach smart city.",
@@ -232,11 +232,11 @@
       "answer": "Automatic facial recognition systems are based on AI."
     },
     {
-      "hint": "Rozwój AI wymaga dużych zbiorów jakościowych danych do treningu.",
-      "answer": "AI development requires large sets of high-quality training data."
+      "hint": "Rozwój AI często wymaga dużych zbiorów danych treningowych wysokiej jakości.",
+      "answer": "AI development often requires large sets of high-quality training data."
     },
     {
-      "hint": "Etyczne aspekty AI są coraz bardziej dyskutowane w środowisku naukowym.",
+      "hint": "W środowisku naukowym coraz częściej dyskutuje się o etycznych aspektach AI.",
       "answer": "Ethical aspects of AI are increasingly discussed in the scientific community."
     },
     {

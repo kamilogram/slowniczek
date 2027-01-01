@@ -4,16 +4,16 @@
   "type": "sentence",
   "words": [
     {
-      "hint": "Czy możesz mi powiedzieć, co dziś robimy na obiad?",
+      "hint": "Czy możesz mi powiedzieć, co dziś jemy na obiad?",
       "answer": "Can you tell me what we're having for dinner today?"
     },
     {
-      "hint": "Nie mogę znaleźć moich kluczy, widziałeś je gdzieś?",
-      "answer": "I can't find my keys, have you seen them anywhere?"
+      "hint": "Nie mogę znaleźć kluczy. Widziałeś je gdzieś?",
+      "answer": "I can't find my keys. Have you seen them anywhere?"
     },
     {
-      "hint": "Chciałbym obejrzeć dzisiaj jakiś film, masz ochotę dołączyć?",
-      "answer": "I'd like to watch a movie today, do you want to join?"
+      "hint": "Chciałbym dziś obejrzeć film. Masz ochotę dołączyć?",
+      "answer": "I'd like to watch a movie today. Do you want to join me?"
     },
     {
       "hint": "Jeśli wychodzisz, czy możesz zabrać śmieci ze sobą?",
@@ -24,7 +24,7 @@
       "answer": "Can you bring me a glass of water, please?"
     },
     {
-      "hint": "W jakiej godzinie planujesz dziś wrócić do domu?",
+      "hint": "O której godzinie planujesz dziś wrócić do domu?",
       "answer": "What time do you plan to come home today?"
     },
     {
@@ -44,8 +44,8 @@
       "answer": "Let's play a board game together this evening."
     },
     {
-      "hint": "Zostawiłem ważny dokument na stole, proszę nie ruszaj go.",
-      "answer": "I left an important document on the table, please don't move it."
+      "hint": "Zostawiłem ważny dokument na stole. Proszę, nie ruszaj go.",
+      "answer": "I left an important document on the table. Please don't move it."
     },
     {
       "hint": "Przepraszam, że nie zdążyłem dzisiaj posprzątać w kuchni.",
@@ -84,7 +84,7 @@
       "answer": "Would you like to go for a walk after lunch?"
     },
     {
-      "hint": "Możesz zostawić listę zakupów na stole, żebym jej nie zgubił.",
+      "hint": "Możesz zostawić listę zakupów na stole, żebym jej nie zgubił?",
       "answer": "Can you leave the shopping list on the table so I don’t lose it?"
     },
     {
@@ -108,7 +108,7 @@
       "answer": "Can you remind me about the meeting tomorrow morning?"
     },
     {
-      "hint": "Możesz chwilę ściszyć muzykę, muszę zadzwonić.",
+      "hint": "Możesz na chwilę ściszyć muzykę? Muszę zadzwonić.",
       "answer": "Can you turn down the music for a moment? I need to make a call."
     },
     {
@@ -148,11 +148,11 @@
       "answer": "Would you prefer to watch something together or alone?"
     },
     {
-      "hint": "Muszę wkrótce wyjść do sklepu, coś ci kupić?",
-      "answer": "I need to go shopping soon, should I get you something?"
+      "hint": "Muszę niedługo iść na zakupy. Kupić ci coś?",
+      "answer": "I need to go shopping soon. Should I get you something?"
     },
     {
-      "hint": "Czy możesz sprawdzić, kto dzwonił do drzwi?",
+      "hint": "Czy możesz sprawdzić, kto był przy drzwiach?",
       "answer": "Can you check who was at the door?"
     },
     {
@@ -164,8 +164,8 @@
       "answer": "Don't forget to take an umbrella because it might rain."
     },
     {
-      "hint": "Zamknij proszę drzwi balkonowe, robi się chłodno.",
-      "answer": "Please close the balcony door, it's getting cold."
+      "hint": "Proszę, zamknij drzwi balkonowe. Robi się chłodno.",
+      "answer": "Please close the balcony door. It's getting cold."
     },
     {
       "hint": "Jeśli ktoś zadzwoni, powiedz, że zaraz oddzwonię.",

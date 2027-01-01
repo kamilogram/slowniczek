@@ -25,7 +25,7 @@
     },
     {
       "hint": "Bateria w moim laptopie trzyma coraz krócej.",
-      "answer": "The battery in my laptop lasts shorter and shorter."
+      "answer": "My laptop battery lasts less and less time between charges."
     },
     {
       "hint": "Podłączyłem komputer do telewizora przez HDMI.",
@@ -76,7 +76,7 @@
       "answer": "Do you use a password manager?"
     },
     {
-      "hint": "Ten serwis wymaga włączenia dwuetapowej weryfikacji.",
+      "hint": "Ten serwis wymaga uwierzytelniania dwuskładnikowego.",
       "answer": "This service requires two-factor authentication."
     },
     {
@@ -104,7 +104,7 @@
       "answer": "Can I share my screen on the video call?"
     },
     {
-      "hint": "Aplikacja ciągle się zawiesza na moim telefonie.",
+      "hint": "Aplikacja ciągle się wyłącza na moim telefonie.",
       "answer": "The app keeps crashing on my phone."
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "hint": "Moje słuchawki bezprzewodowe szybko się rozładowują.",
-      "answer": "My wireless headphones discharge quickly."
+      "answer": "My wireless headphones run out of battery quickly."
     },
     {
       "hint": "Kupiłem nową kartę pamięci do aparatu.",
@@ -132,7 +132,7 @@
       "answer": "I installed a new operating system."
     },
     {
-      "hint": "Muszę zwiększyć miejsce w chmurze, bo brakuje mi pamięci.",
+      "hint": "Muszę zwiększyć pojemność dysku w chmurze, bo kończy mi się miejsce.",
       "answer": "I need to upgrade my cloud storage because I’m running out of space."
     },
     {
@@ -140,7 +140,7 @@
       "answer": "I lost my USB stick with important files."
     },
     {
-      "hint": "Ten komputer nie ma wejścia na słuchawki.",
+      "hint": "Ten komputer nie ma gniazda słuchawkowego.",
       "answer": "This computer doesn’t have a headphone jack."
     },
     {
@@ -180,7 +180,7 @@
       "answer": "My photos are automatically saved in the cloud."
     },
     {
-      "hint": "Ten laptop nie ma wystarczająco pamięci RAM.",
+      "hint": "Ten laptop ma za mało pamięci RAM.",
       "answer": "This laptop doesn’t have enough RAM."
     },
     {
@@ -216,7 +216,7 @@
       "answer": "My game console doesn’t read discs."
     },
     {
-      "hint": "Czy korzystasz z chatu GPT do pracy?",
+      "hint": "Czy korzystasz z ChatGPT w pracy?",
       "answer": "Do you use ChatGPT for work?"
     },
     {

@@ -9,7 +9,7 @@
     },
     {
       "hint": "Wsunął list do kieszeni płaszcza.",
-      "answer": "He tucked it into the pocket of his coat."
+      "answer": "He tucked the letter into the pocket of his coat."
     },
     {
       "hint": "Muszę zacząć ćwiczyć, żeby poprawić kondycję.",
@@ -28,8 +28,8 @@
       "answer": "The former president gave a speech at the conference."
     },
     {
-      "hint": "W rurze był wyciek, który zalał kuchnię.",
-      "answer": "There was a leak in the pipe that flooded the kitchen."
+      "hint": "Woda z nieszczelnej rury zalała kuchnię.",
+      "answer": "Water from a leaking pipe flooded the kitchen."
     },
     {
       "hint": "Była przerażona dźwiękiem wybuchu.",
@@ -84,7 +84,7 @@
       "answer": "Let me guide you through this process."
     },
     {
-      "hint": "Zalecano mi, żeby odpocząć przez kilka dni.",
+      "hint": "Zalecono mi kilka dni odpoczynku.",
       "answer": "I was advised to rest for a few days."
     },
     {
@@ -105,10 +105,10 @@
     },
     {
       "hint": "Musisz się pospieszyć, inaczej spóźnisz się na pociąg.",
-      "answer": "You need to hurry, otherwise you'll miss the train."
+      "answer": "You need to hurry or you'll miss the train."
     },
     {
-      "hint": "Nawet jeśli się boję, spróbuję.",
+      "hint": "Chociaż się boję, spróbuję.",
       "answer": "Even though I'm scared, I'll try."
     },
     {
@@ -152,7 +152,7 @@
       "answer": "The crack in the wall grew bigger each day."
     },
     {
-      "hint": "Zostałem poinformowany, żeby nie rozmawiać z prasą.",
+      "hint": "Doradzono mi, żebym nie rozmawiał z prasą.",
       "answer": "I was advised not to speak to the press."
     },
     {
@@ -184,7 +184,7 @@
       "answer": "You must face the consequences of your words."
     },
     {
-      "hint": "Nawet jeśli się nie zgadzam, szanuję twoją opinię.",
+      "hint": "Chociaż się nie zgadzam, szanuję twoją opinię.",
       "answer": "Even though I disagree, I respect your opinion."
     },
     {
@@ -193,7 +193,7 @@
     },
     {
       "hint": "Musisz się pospieszyć, inaczej stracisz okazję.",
-      "answer": "You need to hurry, otherwise you'll miss the opportunity."
+      "answer": "You need to hurry. Otherwise, you'll miss the opportunity."
     },
     {
       "hint": "Jestem pewien, że to właściwa decyzja.",

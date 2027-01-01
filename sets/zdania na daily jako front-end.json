@@ -20,8 +20,8 @@
       "answer": "The backend is not ready yet, so I’m using mocks."
     },
     {
-      "hint": "Kod przesłałem już na review, czekam na wasze uwagi.",
-      "answer": "I’ve already submitted the code for review, I’m waiting for your feedback."
+      "hint": "Kod przesłałem już do przeglądu. Czekam na wasze uwagi.",
+      "answer": "I’ve already submitted the code for review. I’m waiting for your feedback."
     },
     {
       "hint": "Wczoraj zająłem się poprawą błędów zgłoszonych przez QA.",
@@ -100,7 +100,7 @@
       "answer": "Today I’ll do code reviews for a few pull requests."
     },
     {
-      "hint": "Potrzebuję więcej czasu na ten task niż zakładałem.",
+      "hint": "Potrzebuję na to zadanie więcej czasu, niż początkowo zakładałem.",
       "answer": "I need more time for this task than I initially estimated."
     },
     {
@@ -120,7 +120,7 @@
       "answer": "I only have some minor fixes left in the CSS."
     },
     {
-      "hint": "Dzisiaj zamierzam zająć się performance’em aplikacji.",
+      "hint": "Dzisiaj zamierzam zająć się wydajnością aplikacji.",
       "answer": "Today I plan to work on the app’s performance."
     },
     {
@@ -156,7 +156,7 @@
       "answer": "I still have one more component left to build."
     },
     {
-      "hint": "Musimy ustalić standard dla nazw commitów.",
+      "hint": "Musimy ustalić standard opisów commitów.",
       "answer": "We need to set a standard for commit messages."
     },
     {
@@ -200,7 +200,7 @@
       "answer": "I fixed the caching issue in the browser."
     },
     {
-      "hint": "Dzisiaj robię code cleanup w module płatności.",
+      "hint": "Dzisiaj porządkuję kod w module płatności.",
       "answer": "Today I’m doing code cleanup in the payments module."
     },
     {
@@ -228,8 +228,8 @@
       "answer": "Tomorrow I want to implement feature flags for new features."
     },
     {
-      "hint": "Miałem problem z hookami w React, ale już działa.",
-      "answer": "I had an issue with React hooks, but it’s working now."
+      "hint": "Miałem problem z hookami w Reakcie, ale już go rozwiązałem.",
+      "answer": "I had an issue with React hooks, but I’ve fixed it now."
     },
     {
       "hint": "Muszę sprawdzić, czy aplikacja działa w trybie offline.",
@@ -240,7 +240,7 @@
       "answer": "Today I’ll add some animations to make the interface smoother."
     },
     {
-      "hint": "Muszę zsynchronizować się z backendem w sprawie logowania błędów.",
+      "hint": "Muszę uzgodnić z zespołem backendowym sposób logowania błędów.",
       "answer": "I need to sync with the backend team about error logging."
     },
     {
@@ -256,7 +256,7 @@
       "answer": "I added support for multiple languages in the app."
     },
     {
-      "hint": "Zostało mi przetestowanie edge case’ów.",
+      "hint": "Muszę jeszcze przetestować przypadki brzegowe.",
       "answer": "I still need to test the edge cases."
     },
     {

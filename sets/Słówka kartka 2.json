@@ -4,7 +4,7 @@
   "type": "word",
   "words": [
     {
-      "hint": "Z krwi i kości",
+      "hint": "ciało i krew, także najbliższa rodzina (np. my own…)",
       "answer": "flesh and blood"
     },
     {
@@ -80,7 +80,7 @@
       "answer": "crazy"
     },
     {
-      "hint": "psychiczny (w znaczeniu niezdrowy)",
+      "hint": "szalony, niedorzeczny (np. o pomyśle)",
       "answer": "insane"
     },
     {
@@ -116,7 +116,7 @@
       "answer": "exaggeration"
     },
     {
-      "hint": "dar przyrodzony",
+      "hint": "wrodzony talent",
       "answer": "innate gift"
     },
     {
@@ -124,7 +124,7 @@
       "answer": "vast"
     },
     {
-      "hint": "nieprzebrany",
+      "hint": "ogromny, olbrzymi",
       "answer": "immense"
     },
     {
@@ -224,7 +224,7 @@
       "answer": "to recall"
     },
     {
-      "hint": "program wykrywający błędy",
+      "hint": "narzędzie do śledzenia wykonania programu i szukania błędów",
       "answer": "debugger"
     },
     {
@@ -248,7 +248,7 @@
       "answer": "curly braces"
     },
     {
-      "hint": "uwolniony (w znaczeniu wydany)",
+      "hint": "wydany, udostępniony (np. o wersji programu)",
       "answer": "released"
     },
     {
@@ -324,7 +324,7 @@
       "answer": "self-willed"
     },
     {
-      "hint": "samowolny (w znaczeniu arbitralny)",
+      "hint": "arbitralny, uznaniowy",
       "answer": "arbitrary"
     },
     {
