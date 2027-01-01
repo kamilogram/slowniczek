@@ -1,0 +1,10 @@
+.arena.course .arena-launch{background:linear-gradient(115deg,#113e4a,#096c63);text-align:left}
+.course button small{display:block;font-weight:500;margin-top:4px}
+.course .arena-launch>span:last-child{font-size:1.55rem}
+.course .trail{margin-left:8px;padding:2px 0 2px 18px;border-left:2px solid var(--edge)}
+.course .trail button{position:relative;text-align:left}
+.course .trail button:before{content:'';position:absolute;left:-26px;top:calc(50% - 6px);height:12px;width:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--base)}
+.course .trail button:disabled:before{background:var(--edge)}
+.arena.course button.wrong{background:#ffdfdc;color:#792321;opacity:1}
+.arena.course button.accent{background:#076858}
+.course progress{accent-color:#13a28d}

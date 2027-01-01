@@ -1,3 +1,4 @@
+import Course from './Course';
 import Arena from './Arena';
 import MovieQuiz from './MovieQuiz';
 import './PackageTools.css';
@@ -365,7 +366,8 @@ export default function StartScreen({
 
       <div className="start-card">
         <Daily revision={revision} openSession={openSession} toggleTheme={toggleTheme}/>
-        <Arena packages={localPackagesConfig} onExit={()=>setRevision(n=>n+1)}/>
+        <Course packages={localPackagesConfig} onExit={()=>setRevision(n=>n+1)}/>
+        <Arena key={revision} packages={localPackagesConfig} onExit={()=>setRevision(n=>n+1)}/>
         <MovieQuiz openSession={openSession}/>
         <h2 className="library-title" id="packages">Pakiety słówek</h2>
         <p className="start-description">Wybierz pakiet, wygeneruj nowy lub wklej własne słówka.</p>
