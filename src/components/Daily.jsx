@@ -88,8 +88,8 @@ function Teacher({rows, openSession}) {
   </section>;
 }
 
-export default function Daily({openSession,toggleTheme}) {
-  const [rows] = useState(history);
+export default function Daily({openSession,toggleTheme,revision}) {
+  const rows = React.useMemo(history,[revision]);
   const [last] = useState(resumeData);
   const [expanded,setExpanded] = useState(false);
   const due = rows.filter(r=>r.due);

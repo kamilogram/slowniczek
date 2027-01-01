@@ -1,3 +1,4 @@
+import Arena from './Arena';
 import { videoLink, clock } from '../services/movie';
 import React, { useEffect, useState } from 'react';
 import FlashCard from './FlashCard';
@@ -124,6 +125,7 @@ export default function MainApp({
           onSavePrevious={handleSavePrevious}
         />
 
+        {!autoMode && <Arena packages={gameLogic.localPackagesConfig} active={gameLogic.combinedWords} language={answerLanguage}/>}
         <AutoModeSettings visible={autoMode} />
 
         <select

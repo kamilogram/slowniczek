@@ -1,3 +1,4 @@
+import Arena from './Arena';
 import MovieQuiz from './MovieQuiz';
 import './PackageTools.css';
 import Daily from './Daily';
@@ -37,6 +38,7 @@ export default function StartScreen({
   customWordsInput,
   setCustomWordsInput
 }) {
+  const [revision,setRevision]=useState(0);
   const [showAIGenerator, setShowAIGenerator] = useState(false);
   // Group Packages - normalizuj języki z backendu
   const allPackages = useMemo(() => [
@@ -362,7 +364,8 @@ export default function StartScreen({
     <div className="start-screen">
 
       <div className="start-card">
-        <Daily openSession={openSession} toggleTheme={toggleTheme}/>
+        <Daily revision={revision} openSession={openSession} toggleTheme={toggleTheme}/>
+        <Arena packages={localPackagesConfig} onExit={()=>setRevision(n=>n+1)}/>
         <MovieQuiz openSession={openSession}/>
         <h2 className="library-title" id="packages">Pakiety słówek</h2>
         <p className="start-description">Wybierz pakiet, wygeneruj nowy lub wklej własne słówka.</p>

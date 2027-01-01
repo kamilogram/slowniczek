@@ -1,3 +1,4 @@
+import { activity, day } from './arena.js';
 import { loadFromStorage, saveToStorage } from './storage.js';
 
 export const languages = {
@@ -12,17 +13,23 @@ export function locale(name) {
 const key = 'slowkaLearning.v1';
 export const history = () => loadFromStorage(key) || [];
 export const resumeData = () => loadFromStorage('slowkaResume.v1');
-export function record(card, language, known, undo = false) {
+export function record(card, language, known, undo = false, verified = false) {
   if (!card?.answer || !card.hint) return;
   const rows = history();
   const id = JSON.stringify([language,card.hint,card.answer]);
   const old = rows.find(row => row.id === id);
   const hits = Math.max(0,(old?.hits || 0) + Number(known) - Number(undo));
   const misses = (old?.misses || 0) + Number(!known);
-  const row = { id, language, hint:card.hint, answer:card.answer, type:card.type,
+  const errors = (old?.errors||[]).filter(n=>n>=day()-13);
+  if(!known) errors.push(day());
+  const row = { id, errors, language, hint:card.hint, answer:card.answer, type:card.type,
     hits, misses, due:!known, at:Date.now() };
+  const result=activity({answer:card.answer,language,correct:known,verified,
+    fresh:!rows.some(x=>x.language===language && x.answer.toLowerCase()===card.answer.toLowerCase()),
+    difficult:old?.due || old?.misses>0});
   const rest = rows.filter(item => item.id !== id);
   saveToStorage(key, [row,...rest.filter(x=>x.due),...rest.filter(x=>!x.due)].slice(0,1500));
+  return result;
 }
 
 export function plan(rows, language, mode) {

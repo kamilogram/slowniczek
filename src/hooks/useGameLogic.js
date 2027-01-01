@@ -585,6 +585,7 @@ export function useGameLogic() {
     previous,
     wasSkipped,
     usedCount: used.length,
+    combinedWords,
     totalCount: combinedWords.length,
 
     showAnswer,
