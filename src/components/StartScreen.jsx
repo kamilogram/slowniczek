@@ -1,3 +1,4 @@
+import Daily from './Daily';
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { saveSet, deleteSet, getSet } from '../services/api';
 import { saveToStorage, loadFromStorage } from '../services/storage';
@@ -28,7 +29,7 @@ export default function StartScreen({
   localPackagesConfig,
   remoteSets,
   refreshRemoteSets,
-  onStart,
+  onStart, openSession, toggleTheme,
   selectedPackages,
   setSelectedPackages,
   customWordsInput,
@@ -359,10 +360,11 @@ export default function StartScreen({
 
   return (
     <div className="start-screen">
-      <div className="version-badge">v2025-04-16</div>
+
       <div className="start-card">
-        <h1>🎯 Słowappka</h1>
-        <p className="start-description">Wybierz pakiety słówek, które chcesz ćwiczyć lub wklej własne:</p>
+        <Daily openSession={openSession} toggleTheme={toggleTheme}/>
+        <h2 className="library-title" id="packages">Pakiety słówek</h2>
+        <p className="start-description">Wybierz pakiet, wygeneruj nowy lub wklej własne słówka.</p>
 
         <div className="package-categories">
           {Object.keys(grouped).sort().map(lang => (

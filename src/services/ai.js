@@ -20,7 +20,7 @@ export function saveAISettings(settings) {
   return clean;
 }
 
-export async function generatePackage({ description, language, wordCount, type, level, complexity, packageName }, { signal, onProgress, onPartial } = {}) {
+export async function generatePackage({ description, language, wordCount, type, level, complexity, lessonMode, packageName }, { signal, onProgress, onPartial } = {}) {
   const { endpoint, accessToken, provider } = getAISettings();
   if (!endpoint || !accessToken) throw new Error('Skonfiguruj adres i kod dostępu w ustawieniach AI.');
   const url = new URL(endpoint);
@@ -50,7 +50,7 @@ export async function generatePackage({ description, language, wordCount, type, 
       response = await fetch(new URL('/generate', url), {
         method: 'POST',
         headers: { Authorization: 'Bearer ' + accessToken, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ description, language, wordCount: count, type, level, complexity, provider, acceptPartial: true, exclude: words.map(w => w.answer) }),
+        body: JSON.stringify({ description, language, wordCount: count, type, level, complexity, lessonMode, provider, acceptPartial: true, exclude: words.map(w => w.answer) }),
         signal: controller.signal,
       });
       result = await response.json();
@@ -74,6 +74,7 @@ export async function generatePackage({ description, language, wordCount, type, 
       words.push({ hint: item.hint.trim(), answer: item.answer.trim(), type });
     }
     usedProviders.add(result.provider === 'groq' ? 'Groq' : 'OpenRouter');
+    if (lessonMode) break;
     if (words.length < wordCount) onPartial?.(snapshot());
   }
   return snapshot();

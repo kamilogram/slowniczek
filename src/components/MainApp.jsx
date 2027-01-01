@@ -129,6 +129,10 @@ export default function MainApp({
           <option value="es-ES">Hiszpański</option>
           <option value="it-IT">Włoski</option>
           <option value="fr-FR">Francuski</option>
+          <option value="de-DE">Niemiecki</option>
+          <option value="ru-RU">Rosyjski</option>
+          <option value="ja-JP">Japoński</option>
+          <option value="zh-CN">Chiński</option>
         </select>
 
         {autoMode && (

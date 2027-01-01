@@ -77,6 +77,8 @@ function App() {
           remoteSets={gameLogic.remoteSets}
           refreshRemoteSets={gameLogic.refreshRemoteSets}
           onStart={handleStart}
+          openSession={gameLogic.openSession}
+          toggleTheme={toggleDarkMode}
           selectedPackages={gameLogic.selectedPackages}
           setSelectedPackages={gameLogic.setSelectedPackages}
           customWordsInput={gameLogic.customWordsInput}

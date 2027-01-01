@@ -1,3 +1,4 @@
+import { record, locale } from '../services/learning';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { loadFromStorage, saveToStorage } from '../services/storage';
 import { speak, cancel as cancelSpeech, getVoices } from '../services/speech';
@@ -25,6 +26,29 @@ export function useGameLogic() {
   const [current, setCurrent] = useState(null);
   const [previous, setPrevious] = useState(null);
   const [wasSkipped, setWasSkipped] = useState(false);
+
+  const [session, setSession] = useState(null);
+  useEffect(() => {
+    if (gameState !== 'quiz' || !session || session.review) return;
+    saveToStorage('slowkaResume.v1', current ? {
+      title:session.title, language:answerLanguage, used, pool, index:pool.indexOf(current)
+    } : null);
+  }, [gameState, session, current, pool, used, answerLanguage]);
+
+  const openSession = useCallback(({title, language, pool, used = [], index = 0, review = false}) => {
+    if (!pool?.length) return;
+    setSession({title,review});
+    setCombinedWords([...used,...pool]);
+    setUsed(used);
+    setPool(pool);
+    setCurrent(pool[index] || pool[0]);
+    setPrevious(null);
+    setWasSkipped(false);
+    setAnswerLanguage(language);
+    setAutoMode(false);
+    setAutoStep(0);
+    setGameState('quiz');
+  }, []);
 
   // Auto Mode State
   const [autoMode, setAutoMode] = useState(false);
@@ -111,7 +135,7 @@ export function useGameLogic() {
       const pkg = localPackagesConfig.find(p => p.id === id);
       if (pkg) {
         console.log(`Adding local package: ${pkg.name} (${pkg.data.length} words)`);
-        newCombined.push(...pkg.data.map(w => ({ ...w, source: `local-${id}` })));
+        newCombined.push(...pkg.data.map(w => ({ ...w, studyLanguage:locale(pkg.language), source: `local-${id}` })));
         
         // Detect language from first selected package
         if (selectedIds.indexOf(id) === 0) {
@@ -139,7 +163,7 @@ export function useGameLogic() {
         const set = await getSet(name);
         if (set && set.words) {
           console.log(`Adding remote set: ${name} (${set.words.length} words)`);
-          newCombined.push(...set.words.map(w => ({ ...w, source: `remote-${name}` })));
+          newCombined.push(...set.words.map(w => ({ ...w, studyLanguage:locale(set.language), source: `remote-${name}` })));
           
           // Detect language from first remote set if no local packages selected
           if (selectedIds.length === 0 && remoteSetNames.indexOf(name) === 0) {
@@ -195,6 +219,10 @@ export function useGameLogic() {
       return;
     }
 
+    const titles = selectedIds.map(id=>localPackagesConfig.find(p=>p.id===id)?.name).concat(remoteSetNames);
+    setSession({title:titles.filter(Boolean).join(' · ') || 'Własne słówka'});
+    setPrevious(null);
+    detectedLanguage = newCombined[0].studyLanguage || detectedLanguage;
     setCombinedWords(newCombined);
     
     // Set detected language globally
@@ -288,8 +316,9 @@ export function useGameLogic() {
   }, []);
 
   const showAnswer = useCallback(() => {
+    if (!autoMode && !wasSkipped) record(current,current?.studyLanguage || answerLanguage,false);
     setWasSkipped(true);
-  }, []);
+  }, [autoMode, wasSkipped, current, answerLanguage]);
 
   const nextWord = useCallback(() => {
     if (!current) return;
@@ -298,6 +327,7 @@ export function useGameLogic() {
     let newPool = pool;
 
     if (!wasSkipped) {
+      if (!autoMode) record(current,current.studyLanguage || answerLanguage,true);
       newUsed = [...used, current];
       setUsed(newUsed);
       saveToStorage('slowkaUsed', newUsed);
@@ -308,7 +338,7 @@ export function useGameLogic() {
 
     setPrevious(current);
     pickNextWord(newPool, current);
-  }, [current, wasSkipped, used, pool, pickNextWord]);
+  }, [current, wasSkipped, used, pool, pickNextWord, autoMode, answerLanguage]);
 
   const restart = useCallback(() => {
     if (confirm('Czy na pewno chcesz zrestartować?')) {
@@ -339,6 +369,7 @@ export function useGameLogic() {
     // Check if previous is in used
     const idx = used.findIndex(w => w.answer === previous.answer && w.hint === previous.hint);
     if (idx !== -1) {
+      record(previous,previous.studyLanguage || answerLanguage,false,true);
       const newUsed = [...used];
       newUsed.splice(idx, 1);
       setUsed(newUsed);
@@ -354,7 +385,7 @@ export function useGameLogic() {
     // Previous becomes null or we need a history stack for multiple undos (app.js only supported 1 level)
     setPrevious(null);
     setWasSkipped(false);
-  }, [previous, used, pool]);
+  }, [previous, used, pool, answerLanguage]);
 
   // --- Auto Mode Logic ---
   const stopAutoMode = useCallback(() => {
@@ -380,6 +411,7 @@ export function useGameLogic() {
 
   // Auto Mode Effect
   useEffect(() => {
+    if (gameState !== 'quiz') return;
     if (!autoMode || !current) {
       if (autoMode && !current && pool.length === 0) {
         stopAutoMode();
@@ -387,6 +419,7 @@ export function useGameLogic() {
       return;
     }
 
+    let stopped = false;
     const runAutoStep = async () => {
       // Ensure speech synthesis is fully initialized before speaking
       try {
@@ -395,6 +428,7 @@ export function useGameLogic() {
         console.warn('Speech synthesis voices not ready, continuing anyway', e);
       }
 
+      if (stopped) return;
       const multiplier = parseFloat(loadFromStorage('slowkaTimeMultiplier') || 1.0);
       const speechRate = parseFloat(loadFromStorage('slowkaSpeechRate') || 1.0);
 
@@ -411,6 +445,7 @@ export function useGameLogic() {
         // Speak Hint
         await speak(current.hint, 'pl-PL', speechRate); // Assuming hint is PL usually, or detect
 
+        if (stopped) return;
         // Start Timer
         startCountdown(hintDelay);
         autoTimerRef.current = setTimeout(() => {
@@ -419,8 +454,9 @@ export function useGameLogic() {
         }, hintDelay);
       } else {
         // Speak Answer
-        await speak(current.answer, answerLanguage, speechRate);
+        await speak(current.answer, session?.review && current.studyLanguage || answerLanguage, speechRate);
 
+        if (stopped) return;
         // Start Timer
         startCountdown(answerDelay);
         autoTimerRef.current = setTimeout(() => {
@@ -433,11 +469,12 @@ export function useGameLogic() {
     runAutoStep();
 
     return () => {
+      stopped = true;
       if (autoTimerRef.current) clearTimeout(autoTimerRef.current);
       if (countdownIntervalRef.current) clearInterval(countdownIntervalRef.current);
       cancelSpeech();
     };
-  }, [autoMode, current, autoStep, answerLanguage, nextWord, showAnswer, stopAutoMode, pool.length]);
+  }, [gameState, session, autoMode, current, autoStep, answerLanguage, nextWord, showAnswer, stopAutoMode, pool.length]);
 
   const startCountdown = (duration) => {
     if (countdownIntervalRef.current) clearInterval(countdownIntervalRef.current);
@@ -542,6 +579,7 @@ export function useGameLogic() {
     remoteSets,
     refreshRemoteSets,
     startGame,
+    openSession,
 
     current,
     previous,

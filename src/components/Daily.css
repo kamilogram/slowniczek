@@ -1,0 +1,42 @@
+.start-screen:has(.daily) {padding:clamp(8px,3vw,30px);box-sizing:border-box;align-items:flex-start;background:#eeeffa;font-family:system-ui,sans-serif}
+.dark-mode .start-screen:has(.daily){background:#101320}
+.start-screen .start-card:has(.daily){box-sizing:border-box;width:min(100%,760px);max-width:100%;padding:clamp(12px,3vw,24px);box-shadow:0 12px 42px #23285a12;border-radius:22px}
+.start-card .sticky-start-actions{margin:0 -10px -10px;padding:10px 12px max(10px,env(safe-area-inset-bottom))}
+.start-card .sticky-start-actions.hidden,.start-card:has(.teacher-switch[aria-expanded=true]) .sticky-start-actions:not(:has(.start-btn:enabled)){display:none}
+.start-card:has(.daily) textarea{box-sizing:border-box}
+.daily{--ink:#202447;--sub:#515975;--edge:#dbdff1;--panel:#f6f7fe;--accent:#5147bd;color:var(--ink);text-align:left;overflow-wrap:anywhere;line-height:1.45}
+.dark-mode .daily{--ink:#f4f3ff;--sub:#c0c6dd;--edge:#464862;--panel:#282b40;--accent:#b9b3ff}
+.daily header,.daily-row,.daily .teacher-switch,.daily .resume strong{display:flex;align-items:center;gap:10px}
+.daily header{margin:0 0 15px}
+.start-card .daily h1{font-size:1.48rem;letter-spacing:-.055em;margin:0;color:var(--ink)}
+.daily button,.daily a{display:block;box-sizing:border-box;text-decoration:none;min-width:0;min-height:44px;margin:0;border:1px solid var(--edge);border-radius:14px;background:var(--panel);color:var(--ink);box-shadow:none;padding:11px 14px;letter-spacing:normal;font:600 .97rem/1.35 system-ui;white-space:normal}
+.daily button:hover{filter:brightness(.96);transform:none}
+.daily button:focus-visible,.daily a:focus-visible,.daily summary:focus-visible{outline:3px solid #e4982a;outline-offset:2px}
+.daily header button{margin-left:auto;font-size:1.4rem;padding:5px;width:44px}
+.today{border-radius:19px;background:radial-gradient(circle at 110% -10%,#8076fa 0 20%,transparent 20.3% 26%,#ffffff12 26.3% 34%,transparent 34.3%),linear-gradient(125deg,#332d86,#5445c7);color:white;padding:clamp(18px,4vw,27px)}
+.today span{font-size:.87rem;font-weight:600;color:#cefff2}
+.today h2{font-size:clamp(1.42rem,5vw,1.95rem);line-height:1.16;letter-spacing:-.035em;margin:10px 0 8px;max-width:85%;color:white}
+.today p,.tutor p{font-size:.91rem;margin:6px 0 14px;color:var(--sub)}
+.today p{color:#efedff;max-width:42ch}
+.daily .today button,.daily .today a{background:#a7f4df;color:#162d43;border:0;text-align:center;width:fit-content;padding:13px 18px}
+.daily .resume,.daily .teacher-switch{margin-top:12px;width:100%;text-align:left;padding:15px}
+.daily .resume strong,.daily .teacher-switch span:last-child{justify-content:space-between}
+.daily .resume small{display:block;color:var(--sub);margin:5px 0 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.daily progress{display:block;accent-color:var(--accent);height:8px;width:100%}
+.daily .teacher-switch{display:flex;color:var(--accent)}
+.teacher-switch span{font-size:1.2rem}
+.teacher-switch span:last-child{margin-left:auto}
+.tutor fieldset{margin:14px 0 0;border:none;padding:0;min-width:0}
+.tutor label{display:block;font-weight:600;font-size:.92rem;flex:1;min-width:0}
+.daily .tutor select,.daily .tutor textarea{display:block;background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:10px;color:var(--ink);margin:6px 0;width:100%;font:400 1rem/1.45 system-ui;min-width:0;box-sizing:border-box}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px}
+.daily .modes button{font-size:.9rem;padding:9px}
+.daily .daily-action,.daily .modes button[aria-pressed=true]{background:#5147bd;color:white;border-color:#5147bd}
+.daily button:disabled{opacity:.55}
+.daily .daily-action{width:100%;margin:10px 0}
+.daily .reset-terms{background:transparent;color:var(--accent);border:0;font-size:.88rem;padding:0}
+.lesson details{padding:14px 0;border-top:1px solid var(--edge)}
+.lesson summary{cursor:pointer;font-weight:600}
+.lesson p{margin:8px 0 0}
+.library-title{text-align:left;font-size:1.17rem;margin:24px 0 4px;scroll-margin-top:12px}
+.library-title + .start-description{text-align:left;margin:0 0 15px;font-size:.92rem}

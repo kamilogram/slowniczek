@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {history,record,plan,locale} from './learning.js';
+const map = new Map();
+globalThis.localStorage = {getItem:k=>map.get(k),setItem:(k,v)=>map.set(k,v)};
+const card = {hint:'w końcu',answer:'finally'};
+test('review, learning, undo, language isolation and adaptive levels',()=>{
+  const en=locale('Angielski');
+  assert.equal(en,'en-US');
+  record(card,en,false);
+  record(card,en,false);
+  assert.equal(history().length,1);
+  assert.equal(history()[0].due,true);
+  assert.deepEqual(plan(history(),en,'story').terms,[]);
+  record(card,en,true);
+  assert.equal(history()[0].due,false);
+  assert.deepEqual(plan(history(),en,'story').terms,['finally']);
+  record(card,en,false,true);
+  assert.equal(history()[0].hits,0);
+  assert.equal(history()[0].due,true);
+  record({hint:'kot',answer:'Katze'},locale('de'),false);
+  assert.deepEqual(plan(history(),en,'compare').terms,['finally']);
+  for(let i=0;i<5;i++) record(card,en,false);
+  assert.equal(plan(history(),en,'grammar').level,'A1');
+  for(let i=0;i<60;i++) record(card,en,true);
+  assert.equal(plan(history(),en,'grammar').level,'B2');
+});

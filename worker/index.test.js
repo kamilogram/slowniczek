@@ -83,3 +83,19 @@ test('does not present an empty truncated response as success', async t => {
   assert.equal(r.status, 502);
   assert.match((await r.json()).error, /limitu tokenów/);
 });
+
+
+test('teacher modes have distinct tasks and reject arbitrary modes', async t => {
+  const prompts = [];
+  t.mock.method(globalThis,'fetch',async (_,opts)=>{
+    prompts.push(JSON.parse(opts.body).messages[1].content);
+    return success();
+  });
+  for (const lessonMode of ['grammar','story','compare','sentences']) {
+    const response = await worker.fetch(make({...body,lessonMode,provider:'free'}),env);
+    assert.equal(response.status,200);
+  }
+  assert.equal(new Set(prompts).size,4);
+  assert.ok(prompts.every(p=>p.includes(body.description) && p.includes(body.level)));
+  assert.equal((await worker.fetch(make({...body,lessonMode:'constructor'}),env)).status,400);
+});
