@@ -1,16 +1,25 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { generatePackage, getAISettings, saveAISettings } from '../services/ai';
 import './AIPackageGenerator.css';
 
 export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggleGenerator }) {
   const [description, setDescription] = useState('');
   const [language, setLanguage] = useState('angielski');
-  const [wordCount, setWordCount] = useState('30');
+  const [wordCount, setWordCount] = useState('10');
   const [type, setType] = useState('sentence');
   const [level, setLevel] = useState('A1');
   const [complexity, setComplexity] = useState('simple');
   const [packageName, setPackageName] = useState('');
   const [preview, setPreview] = useState(null);
+  const request = useRef(null);
+  const [progress, setProgress] = useState(null);
+  const [now, setNow] = useState(Date.now);
+  useEffect(() => () => request.current?.abort(), []);
+  useEffect(() => {
+    if (!progress) return;
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, [progress]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [showGenerator, setShowGenerator] = useState(false);
@@ -50,9 +59,12 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
       return;
     }
 
+    if (request.current) return;
     setLoading(true);
     setError(null);
     try { saveAISettings(settings); } catch (err) { setLoading(false); setError(err.message); return; }
+    const controller = new AbortController();
+    request.current = controller;
     setPreview(null);
 
     try {
@@ -64,26 +76,14 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
         level,
         complexity,
         packageName: packageName.trim(),
-      });
+      }, { signal: controller.signal, onProgress: setProgress });
 
-      setPreview(generated);
+      if (!controller.signal.aborted) setPreview(generated);
     } catch (err) {
-      const errorMsg = err.message;
-      const parts = errorMsg.split('. Spróbuj zmniejszyć ilość słówek/zdań.');
-      if (parts.length > 1) {
-        setError(
-          <>
-            Błąd: {parts[0]}.<br />
-            <span style={{ fontStyle: 'italic', color: '#ff6b6b', fontWeight: '600' }}>
-              Spróbuj zmniejszyć ilość słówek/zdań.
-            </span>
-          </>
-        );
-      } else {
-        setError(`Błąd: ${errorMsg}`);
-      }
-      console.error(err);
+      if (!controller.signal.aborted) setError('Błąd: ' + err.message);
     } finally {
+      request.current = null;
+      setProgress(null);
       setLoading(false);
     }
   };
@@ -267,6 +267,14 @@ export default function AIPackageGenerator({ onAddPackage, onStartQuiz, onToggle
           >
             {loading ? '⏳ Generuję...' : '✨ Generuj'}
           </button>
+
+          {loading && progress && (
+            <div>
+              <p role="status">Gotowe {progress.done} z {progress.total}. Czekam na pozycje {progress.done + 1}–{progress.done + progress.count}.</p>
+              <p>Czas tej części: {Math.max(0, Math.floor((now - progress.started) / 1000))} s (limit {progress.seconds} s)</p>
+              <button type="button" className="btn-cancel" onClick={() => request.current?.abort()}>Anuluj</button>
+            </div>
+          )}
 
           {preview && (
             <div className="preview-section">
