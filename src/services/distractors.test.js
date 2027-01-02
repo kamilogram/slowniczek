@@ -1,3 +1,4 @@
+import {tenseItems,tenseFor} from './tenseItems.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {choices,normalize} from './arena.js';
@@ -28,7 +29,9 @@ test('placement uses 4 of 8 reviewed items per band with a shared opening',()=>{
   assert.ok(selected.every(c=>reviewed.includes(c)));
   for(const card of reviewed){
     const values=verify(card,cards);
-    assert.ok(values.every(x=>x.split(' ')[0]===card.answer.split(' ')[0]));
+    // An auxiliary can be contracted into the subject (I've / I'd / I'll).
+    const opening=x=>x.replace(/^I'(ve|d|ll) /,"I ").split(' ')[0];
+    assert.ok(values.every(x=>opening(x)===opening(card.answer)));
     assert.deepEqual(values.filter(x=>x!==card.answer).sort(),[...placementItems.get(card.answer)].sort());
   }
 });
@@ -63,4 +66,18 @@ test('an unrelated sentence never supplies a word or creates a spelling exercise
   const words=['cobalt','nickel','copper','Silver is a metal.'];
   const bank=words.map((answer,i)=>({answer,language:'en-US',hint:String(i)}));
   assert.deepEqual(choices(bank[0],bank),[]);
+});
+test('time contrasts are linked to real cards and include context and feedback',()=>{
+  assert.equal(tenseItems.size,24);
+  for(const [answer,item] of tenseItems){
+    const card=cards.find(c=>c.answer===answer);
+    assert.ok(card,answer);
+    assert.equal(tenseFor(card),item);
+    assert.ok(item.context && item.why);
+    assert.equal(tenseFor({...card,language:'fr-FR'}),undefined);
+    assert.deepEqual(verify(card,cards).sort(),[answer,...item.wrong].sort());
+  }
+  const shop='By the time I arrived, the shop had closed.';
+  assert.ok(placementItems.get(shop).some(x=>x.includes('has closed')));
+  assert.ok(tenseItems.get(shop).why.includes('Past Perfect'));
 });

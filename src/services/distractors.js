@@ -1,3 +1,4 @@
+import {tenseFor} from './tenseItems.js';
 import {placementItems} from './placementItems.js';
 
 const groups={
@@ -200,6 +201,8 @@ function related(card,deck,normalize,shuffle){
 export function distractors(card,deck,shuffle,normalize){
   const lang=String(card.language).toLowerCase().split('-')[0];
   const text=card.answer.trim();
+  const tense=tenseFor(card);
+  if(tense)return tense.wrong;
   if(lang==='pl' && normalize(text)==='wizyta adaptacyjna')return ['wizyta kontrolna','wizyta konsultacyjna','wizyta patronażowa'];
   if(lang==='en' && placementItems.has(text))return placementItems.get(text);
   if(lang==='en' && exact.has(text))return exact.get(text);

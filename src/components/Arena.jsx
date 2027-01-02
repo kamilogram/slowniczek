@@ -1,3 +1,4 @@
+import {tenseFor} from '../services/tenseItems';
 import React,{useEffect,useRef,useState} from 'react';
 import {history,record,locale,languages} from '../services/learning';
 import {stats,day,sunday,rank,targets,rewards,mastery,streak,bossDeck,normalize,choices,shuffled,finish,raceBonus} from '../services/arena';
@@ -51,6 +52,7 @@ function Round({mode,source,bank,onUpdate,onClose,week}) {
   const target=Math.ceil(deck.length*.8);
   const card=deck[index];
   const [options,setOptions]=useState(()=>mode==='write'?[]:choices(card,bank));
+  const tense=options.length ? tenseFor(card) : undefined;
   const input=useRef(null);
   const conclude=()=>{
     if(run.done) return;
@@ -113,6 +115,7 @@ function Round({mode,source,bank,onUpdate,onClose,week}) {
     <div className="xp-line"><strong>{modes[mode]}</strong><b>{race?seconds+' s · '+run.score+' pkt':(index+1)+' / '+deck.length}</b></div>
     {boss && <><p>Życie bossa · {Math.max(0,target-run.right)}/{target}</p><progress aria-label="Życie bossa" max={target} value={Math.max(0,target-run.right)}/></>}
     <p>{languages[card.language]} · Seria {run.combo} {race?'· ×'+raceBonus(run.combo).points/10:''}</p>
+    {tense&&<p>{tense.context}</p>}
     <h2>{card.hint}</h2>
     {options.length ? <div className="answers">{options.map(value=>
       <button key={value} disabled={!!result} className={result && normalize(value)===normalize(card.answer)?'correct':''} onClick={()=>answer(value)}>{value}</button>)}</div> :
@@ -123,6 +126,7 @@ function Round({mode,source,bank,onUpdate,onClose,week}) {
     {!result && <button onClick={()=>answer('')}>Nie wiem</button>}
     {result && <div role="status">
       <p><strong>{result.ok?'Dobrze! +'+result.xp+' XP':'Poprawna odpowiedź: '+card.answer}</strong> {result.seconds?' +2 s':''}</p>
+      {tense&&!race&&<p>{tense.why}</p>}
       <p>{stages[grade]}</p>
       {!race && <button className="accent" onClick={advance}>Dalej →</button>}
     </div>}

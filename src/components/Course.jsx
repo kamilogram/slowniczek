@@ -1,3 +1,4 @@
+import {tenseFor} from '../services/tenseItems';
 import React,{useMemo,useRef,useState} from 'react';
 import {catalog,bands,stars,nextStep,unlockedThrough,placement,estimate,lessonDeck} from '../services/course';
 import {choices,normalize} from '../services/arena';
@@ -19,8 +20,10 @@ function Question({card,bank,pick,answer,advance,last}){
     const values=choices(card,same);
     return values.length ? values : choices(card,bank);
   },[card,bank]);
+  const tense=options.length ? tenseFor(card) : undefined;
   const [input,setInput]=useState('');
   return <>
+    {tense&&<p>{tense.context}</p>}
     <h2>{card.hint}</h2>
     {options.length?options.map(value=><button key={value} disabled={!!pick}
       className={pick && value===card.answer?'correct':pick?.value===value?'wrong':''}
@@ -31,6 +34,7 @@ function Question({card,bank,pick,answer,advance,last}){
       </form>}
     {pick?<div role="status">
       <p>{pick.ok?'✓ Dobrze!':'Poprawna odpowiedź: '+card.answer}</p>
+      {tense&&<p>{tense.why}</p>}
       <button className="accent" onClick={advance}>{last?'Zobacz wynik':'Dalej →'}</button>
     </div>:<button onClick={()=>answer('')}>Nie wiem</button>}
   </>;
