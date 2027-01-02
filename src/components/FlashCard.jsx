@@ -48,7 +48,7 @@ export default function FlashCard({ current, showAnswer, previous, onTextSelecte
   if (!current) {
     return (
       <div className="card">
-        <h2>Gratulacje! Wszystkie słówka odgadnięte.</h2>
+        <h2>Koniec rundy! Wszystkie fiszki przerobione.</h2>
       </div>
     );
   }
@@ -61,7 +61,7 @@ export default function FlashCard({ current, showAnswer, previous, onTextSelecte
         </p>
       )}
 
-      <p id="progress"></p> {/* Progress is handled in MainApp usually, but original had it in card */}
+
 
       <h2 id="hint">
         {current.hint}

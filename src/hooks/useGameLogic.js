@@ -1,3 +1,4 @@
+import { takeCard } from '../services/quizPool.js';
 import { record, locale } from '../services/learning';
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { loadFromStorage, saveToStorage } from '../services/storage';
@@ -23,6 +24,7 @@ export function useGameLogic() {
   const [combinedWords, setCombinedWords] = useState([]);
   const [pool, setPool] = useState([]);
   const [used, setUsed] = useState([]);
+  const [missed, setMissed] = useState([]);
   const [current, setCurrent] = useState(null);
   const [previous, setPrevious] = useState(null);
   const [wasSkipped, setWasSkipped] = useState(false);
@@ -31,15 +33,16 @@ export function useGameLogic() {
   const [session, setSession] = useState(null);
   useEffect(() => {
     if (gameState !== 'quiz' || !session || session.review) return;
-    saveToStorage('slowkaResume.v1', current ? {
-      title:session.title, language:answerLanguage, used, pool, index:pool.indexOf(current)
+    saveToStorage('slowkaResume.v1', pool.length ? {
+      title:session.title, language:answerLanguage, used, missed, pool, index:Math.max(0,pool.indexOf(current))
     } : null);
-  }, [gameState, session, current, pool, used, answerLanguage]);
+  }, [gameState, session, current, pool, used, missed, answerLanguage]);
 
-  const openSession = useCallback(({title, language, pool, used = [], index = 0, review = false}) => {
+  const openSession = useCallback(({title, language, pool, used = [], missed = [], index = 0, review = false}) => {
     if (!pool?.length) return;
     setSession({title,review});
-    setCombinedWords([...used,...pool]);
+    setCombinedWords([...used,...missed,...pool]);
+    setMissed(missed);
     setUsed(used);
     setPool(pool);
     setCurrent(pool[index] || pool[0]);
@@ -229,31 +232,11 @@ export function useGameLogic() {
     setAnswerLanguage(detectedLanguage);
     console.log(`Answer language set to: ${detectedLanguage}`);
 
-    // Clear used history when starting new game to avoid mixing old data
     setUsed([]);
+    setMissed([]);
     saveToStorage('slowkaUsed', []);
-    
     const newPool = newCombined;
-    // No filtering by used words - start fresh
-    const relevantUsed = [];
-    
-    /* Old logic that was causing issues:
-    const savedUsed = loadFromStorage('slowkaUsed') || [];
-    const relevantUsed = savedUsed.filter(u => {
-      // If the used word has a source, check if it's in selected sources
-      if (u.source) {
-        return selectedSources.has(u.source);
-      }
-      // For backward compatibility: if no source, check if it matches any word in newCombined
-      // This handles old data that might not have source field
-      return newCombined.some(w => w.answer === u.answer && w.hint === u.hint);
-    });
-    const newPool = newCombined.filter(w => !relevantUsed.some(u => u.answer === w.answer && w.hint === w.hint));
-    */
-
     setPool(newPool);
-    // Only keep used words from currently selected sources
-    setUsed(relevantUsed);
     setGameState('quiz');
 
     // Pick first word directly (avoid circular dependency with pickNextWord)
@@ -316,28 +299,32 @@ export function useGameLogic() {
   }, []);
 
   const showAnswer = useCallback(() => {
-    if (!autoMode && !wasSkipped) record(current,current?.studyLanguage || answerLanguage,false);
+    if (!current || wasSkipped) return;
+    if (!autoMode) {
+      record(current, current.studyLanguage || answerLanguage, false);
+      // Keep the revealed answer visible until Dalej, even on the last card.
+      const {remaining, taken} = takeCard(pool, current, answerLanguage);
+      setPool(remaining);
+      setMissed(items => [...items, ...taken]);
+    }
     setWasSkipped(true);
-  }, [autoMode, wasSkipped, current, answerLanguage]);
+  }, [autoMode, wasSkipped, current, answerLanguage, pool]);
 
   const nextWord = useCallback(() => {
     if (!current) return;
-
-    let newUsed = used;
-    let newPool = pool;
-
-    if (!wasSkipped) {
-      if (!autoMode) record(current,current.studyLanguage || answerLanguage,true);
-      newUsed = [...used, current];
+    let remaining = pool;
+    if (!wasSkipped && !autoMode) {
+      record(current, current.studyLanguage || answerLanguage, true);
+      const result = takeCard(pool, current, answerLanguage);
+      remaining = result.remaining;
+      const newUsed = [...used, ...result.taken];
       setUsed(newUsed);
       saveToStorage('slowkaUsed', newUsed);
-
-      newPool = pool.filter(w => w !== current);
-      setPool(newPool);
+      setPool(remaining);
     }
-
     setPrevious(current);
-    pickNextWord(newPool, current);
+    setWasSkipped(false);
+    pickNextWord(remaining, current);
   }, [current, wasSkipped, used, pool, pickNextWord, autoMode, answerLanguage]);
 
   const restart = useCallback(() => {
@@ -356,6 +343,7 @@ export function useGameLogic() {
       
       saveToStorage('slowkaUsed', remainingUsed);
       setUsed([]);
+      setMissed([]);
       setPool([...combinedWords]);
       setPrevious(null);
       setWasSkipped(false);
@@ -363,29 +351,16 @@ export function useGameLogic() {
     }
   }, [combinedWords, pickNextWord]);
 
+  const canUndo = !!previous && used.includes(previous);
   const undo = useCallback(() => {
-    if (!previous) return;
-
-    // Check if previous is in used
-    const idx = used.findIndex(w => w.answer === previous.answer && w.hint === previous.hint);
-    if (idx !== -1) {
-      record(previous,previous.studyLanguage || answerLanguage,false,true);
-      const newUsed = [...used];
-      newUsed.splice(idx, 1);
-      setUsed(newUsed);
-      saveToStorage('slowkaUsed', newUsed);
-
-      // Add back to pool if not present
-      if (!pool.some(w => w.answer === previous.answer && w.hint === previous.hint)) {
-        setPool([...pool, previous]);
-      }
-    }
-
-    setCurrent(previous);
-    // Previous becomes null or we need a history stack for multiple undos (app.js only supported 1 level)
-    setPrevious(null);
-    setWasSkipped(false);
-  }, [previous, used, pool, answerLanguage]);
+    if (!canUndo) return;
+    // Correct only the rating. The next card may already be on screen.
+    record(previous, previous.studyLanguage || answerLanguage, false, true);
+    const {remaining, taken} = takeCard(used, previous, answerLanguage);
+    setUsed(remaining);
+    setMissed(items => [...items, ...taken]);
+    saveToStorage('slowkaUsed', remaining);
+  }, [canUndo, previous, used, answerLanguage]);
 
   // --- Auto Mode Logic ---
   const stopAutoMode = useCallback(() => {
@@ -492,9 +467,11 @@ export function useGameLogic() {
 
   // --- Helpers ---
   const clearUsedHistory = useCallback(() => {
-    if (confirm('Czy na pewno chcesz wyczyścić historię?')) {
+    if (confirm('Zacząć rundę od początku? Historia powtórek zostanie zachowana.')) {
       saveToStorage('slowkaUsed', []);
       setUsed([]);
+      setMissed([]);
+      setPrevious(null);
       // If in game, reset pool
       if (gameState === 'quiz') {
         setPool([...combinedWords]);
@@ -584,7 +561,8 @@ export function useGameLogic() {
     current,
     previous,
     wasSkipped,
-    usedCount: used.length,
+    canUndo,
+    usedCount: used.length + missed.length,
     combinedWords,
     totalCount: combinedWords.length,
 

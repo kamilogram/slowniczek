@@ -93,7 +93,7 @@ export default function Daily({openSession,toggleTheme,revision}) {
   const [last] = useState(resumeData);
   const [expanded,setExpanded] = useState(false);
   const due = rows.filter(r=>r.due);
-  const progress = last?.used?.length || 0;
+  const progress = (last?.used?.length || 0) + (last?.missed?.length || 0);
   const total = progress + (last?.pool?.length || 0);
   const review = () => openSession({review:true,title:'Powtórka',language:due[0].language,
     pool:due.map(({hint,answer,type,language})=>({hint,answer,type,studyLanguage:language}))});

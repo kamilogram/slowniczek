@@ -19,6 +19,7 @@ export default function Controls({
   if (gameFinished) {
     return (
       <div className="buttons">
+        {hasPrevious && <button id="undo-known-btn" onClick={onUndo}>Jednak nie wiedziałem</button>}
         <button id="restart-btn" onClick={onRestart}>Jeszcze raz</button>
         <div className="center-buttons margin-top-small">
           <button className="change-packages-btn" onClick={onChangePackages}>📦 Zmień pakiety</button>
@@ -44,7 +45,7 @@ export default function Controls({
   return (
     <>
       <div className="buttons">
-        <button id="skip-word-btn" onClick={onSkip}>Pokaż</button>
+        <button id="skip-word-btn" disabled={showAnswer} onClick={onSkip}>Pokaż</button>
         <button id="next-word-btn" onClick={onNext}>{showAnswer ? 'Dalej' : 'Wiem'}</button>
       </div>
 
@@ -62,7 +63,7 @@ export default function Controls({
       </div>
 
       <div className="center-buttons margin-top-small">
-        <button id="clear-used-btn" onClick={onClearUsed}>Wyczyść odgadnięte słówka</button>
+        <button id="clear-used-btn" onClick={onClearUsed}>Wyczyść postęp rundy</button>
       </div>
     </>
   );
@@ -78,3 +79,4 @@ export function MemoryButtons({ onSaveCurrent, onSavePrevious, onShowMemory, onS
     </div>
   );
 }
+

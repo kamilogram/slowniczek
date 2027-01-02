@@ -119,7 +119,7 @@ export default function MainApp({
           onToggleDarkMode={toggleDarkMode}
           onChangePackages={onChangePackages}
           onClearUsed={clearUsedHistory}
-          hasPrevious={!!previous}
+          hasPrevious={gameLogic.canUndo}
           gameFinished={!current}
           onSaveCurrent={handleSaveCurrent}
           onSavePrevious={handleSavePrevious}
