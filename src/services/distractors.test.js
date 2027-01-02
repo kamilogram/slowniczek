@@ -34,16 +34,33 @@ test('placement uses 4 of 8 reviewed items per band with a shared opening',()=>{
 });
 test('days and phrasal verbs have close distractors across decks',()=>{
   const get=answer=>verify({language:'en-US',answer,hint:'test'},cards);
-  assert.deepEqual(get('Tuesday').sort(),['Tuesday','Thursday','Tomand','Thorday'].sort());
+  assert.ok(get('Tuesday').every(x=>['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'].includes(x)));
   const options=get('We go out every Friday.');
   assert.ok(options.includes('We go down every Friday.'));
   assert.ok(options.every(v=>/^We go \w+ every Friday\.$/.test(v)));
 });
-test('other languages, punctuation and spelling fallback',()=>{
+test('semantic options across languages',()=>{
   for(const [language,answer] of [['es-ES','¿Dónde está la estación?'],['fr-FR','La fille est ici.'],['it-IT','martedì'],['pl-PL','pacyfista']]){
     const bank=cards.slice(0,5).map(c=>({...c,language}));
     const values=verify({language,answer,hint:'test'},bank);
     if(answer.includes(' '))assert.ok(values.every(v=>v.startsWith(answer.split(' ')[0]+' ')));
     else assert.ok(values.every(v=>!v.includes(' ')));
   }
+});
+test('meaning changes inside a grammatically stable sentence',()=>{
+  const question=cards.find(c=>c.answer==='He goes to school by bus.');
+  const bank=cards.map(c=>({...c,language:'en-US'}));
+  assert.deepEqual(verify({...question,language:'en-US'},bank).sort(),
+    ['by bus','by train','on foot','by bike'].map(mode=>'He goes to school '+mode+'.').sort());
+});
+test('unknown words use intact answers from the same subject and language',()=>{
+  const words=['boarding pass','flight attendant','departure gate','luggage claim','data center','file system'];
+  const bank=words.map((answer,i)=>({language:'en-US',answer,hint:'definicja '+i,topic:i<4?'Airport':'Computers'}));
+  bank.push({...bank[0],answer:'travel document'},{...bank[1],answer:'bilet',language:'pl-PL'});
+  assert.deepEqual(verify(bank[0],bank).sort(),words.slice(0,4).sort());
+});
+test('an unrelated sentence never supplies a word or creates a spelling exercise',()=>{
+  const words=['cobalt','nickel','copper','Silver is a metal.'];
+  const bank=words.map((answer,i)=>({answer,language:'en-US',hint:String(i)}));
+  assert.deepEqual(choices(bank[0],bank),[]);
 });

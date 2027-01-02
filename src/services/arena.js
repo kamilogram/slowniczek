@@ -93,7 +93,7 @@ export function choices(card,deck) {
     if(seen.size===4)break;
   }
   if(seen.size<4)return [];
-  const wrong=distractors(card,shuffled,normalize);
+  const wrong=distractors(card,deck,shuffled,normalize);
   return wrong.length===3?shuffled([card.answer,...wrong]):[];
 }
 export function raceBonus(combo) {
